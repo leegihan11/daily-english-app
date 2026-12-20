@@ -169,7 +169,7 @@ document.addEventListener('visibilitychange', async () => {
   if (route.view === 'home') home.render(route, null, { quiet: true });
 });
 
-/* 영어 음성이 있을 때만 듣기 버튼이 보인다(style.css의 .can-speak). 설정 화면은 목소리 목록을 다시 그린다. */
+/* 듣기를 쓸 수 있을 때만 듣기 버튼이 보인다(style.css의 .can-speak). 설정 화면은 목소리 목록을 다시 그린다. */
 function syncSpeech() {
   document.documentElement.classList.toggle('can-speak', speech.available());
   if (route.view === 'settings') settings.render(route, null, { quiet: true });

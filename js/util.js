@@ -1,4 +1,4 @@
-/* 날짜·문자열·배열 도우미. 화면과 저장소에 기대지 않는 순수 함수만 둔다. */
+/* 날짜·문자열·배열·기기 도우미. 화면과 저장소에 기대지 않는 함수만 둔다. */
 
 const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
 const KST = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' });
@@ -6,6 +6,9 @@ const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '
 
 export const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ENTITIES[c]);
 export const safeUrl = url => (/^https?:\/\//i.test(url) ? url : '#');
+
+/** 아이폰·아이패드. 이 기기의 브라우저는 모두 WebKit이고, 아이패드는 Mac처럼 자신을 밝힌다. */
+export const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 /** 한국 날짜 'YYYY-MM-DD'. 콘텐츠 날짜와 학습 기록이 모두 이 기준을 쓴다. */
 export const todayKey = () => KST.format(new Date());

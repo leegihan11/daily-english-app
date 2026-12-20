@@ -1,7 +1,7 @@
 /* 설정: 듣기(목소리·속도·따라 말하기), 글자 크기, 퀴즈, 앱 설치, 학습 기록 백업·복원·초기화. */
 import * as store from '../store.js';
 import * as speech from '../speech.js';
-import { esc, todayKey } from '../util.js';
+import { esc, todayKey, isIos } from '../util.js';
 import { app, ICON, seg, toast, applySettings, updateBadge, speakTexts } from '../ui.js';
 import { animateIn } from '../motion.js';
 
@@ -14,7 +14,15 @@ window.addEventListener('beforeinstallprompt', event => { installPrompt = event;
 window.addEventListener('appinstalled', () => { installPrompt = null; });
 
 const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-const isIos = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+/* 앱의 듣기를 못 쓸 때(speech.blocker()) 그 까닭마다 보여 줄 안내. */
+const LISTEN_BLOCKED = {
+  ios: ['아이폰의 말하기 기능으로 들어요',
+    '아이폰에서는 앱의 듣기 버튼이 소리를 내지 못해 아이폰에 들어 있는 기능을 써요. 설정 › 손쉬운 사용 › 읽기 및 말하기에서 \'선택 항목 말하기\'를 켜고, 영어 문장을 길게 눌러 선택한 뒤 \'말하기\'를 누르세요. \'화면 말하기\'도 켜면 화면 맨 위에서 두 손가락으로 쓸어내려 화면 전체를 들을 수 있어요.'],
+  unsupported: ['이 브라우저는 음성 합성을 지원하지 않아요', 'Microsoft Edge나 Chrome으로 열면 들을 수 있어요.'],
+  'no-english': ['이 기기에는 영어 음성이 없어요',
+    '영어 음성이 생기면 듣기 버튼이 바로 나타나요. Windows는 설정 › 시간 및 언어 › 음성 › 음성 추가에서 English (United States)를 설치하거나 Microsoft Edge로 열어 주세요.'],
+};
 
 const section = (title, body) => `<section class="settings-section" data-anim><h2>${title}</h2>${body}</section>`;
 
@@ -27,13 +35,10 @@ function settingRow(name, help = '') {
 }
 
 function listenSection() {
-  if (!speech.supported()) {
-    return section('듣기', '<div class="setting"><p class="setting-help">이 브라우저는 음성 합성을 지원하지 않아 듣기를 쓸 수 없어요.</p></div>');
-  }
-  if (!speech.available()) {
+  const blocked = LISTEN_BLOCKED[speech.blocker()];
+  if (blocked) {
     return section('듣기', `<div class="setting"><div class="setting-text">
-      <p class="setting-name">이 기기에는 영어 음성이 없어요</p>
-      <p class="setting-help">영어 음성이 생기면 듣기 버튼이 바로 나타나요. Windows는 설정 › 시간 및 언어 › 음성 › 음성 추가에서 English (United States)를 설치하거나 Microsoft Edge로 열어 주세요. 아이폰과 대부분의 안드로이드 폰은 바로 들을 수 있어요.</p>
+      <p class="setting-name">${blocked[0]}</p><p class="setting-help">${blocked[1]}</p>
     </div></div>`);
   }
   const chosen = store.setting('voice');

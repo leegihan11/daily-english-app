@@ -1,9 +1,14 @@
 /* 영어 듣기: 브라우저 음성 합성(Web Speech API).
-   기기에 영어 음성이 있을 때만 쓸 수 있다. 없으면 available()이 false이고, 화면은 듣기 버튼을 감춘다
-   (영어 음성이 없는 기기는 영어 문장을 한국어 음성으로 읽거나 아무 소리도 내지 않기 때문이다). */
+   실제로 들리는 기기에서만 쓴다. 못 쓰면 available()이 false이고, 화면은 듣기 버튼을 감춘다.
+   - 영어 음성이 없는 기기는 영어 문장을 한국어 음성으로 읽거나 아무 소리도 내지 않는다.
+   - 아이폰·아이패드는 이벤트는 정상으로 오는데 소리가 나지 않을 수 있다(무음 모드 등, 웹페이지는 알아낼 수도 바꿀 수도 없다).
+     iOS 27 홈 화면 앱에서 이 API는 소리가 없었고, 같은 문장을 iOS의 '선택 항목 말하기'로는 들을 수 있었다.
+     그래서 아이폰에서는 쓰지 않고, 설정 화면이 그 기능을 안내한다. */
 import { setting } from './store.js';
+import { isIos } from './util.js';
 
-const synth = window.speechSynthesis ?? null;
+const IOS = isIos();
+const synth = IOS ? null : window.speechSynthesis ?? null;
 const ENGLISH = /^en([-_]|$)/i;
 const NATURAL = /natural|neural|enhanced|premium/i;
 const KNOWN_GOOD = /samantha|ava|aria|jenny|emma|andrew|brian|guy|zira|david|mark|google us english/i;
@@ -25,8 +30,9 @@ if (synth) {
   refresh();
 }
 
-export const supported = () => Boolean(synth);
 export const available = () => voices.length > 0;
+/** 듣기를 못 쓰는 까닭: 'ios' | 'unsupported' | 'no-english'. 쓸 수 있으면 ''. */
+export const blocker = () => (IOS ? 'ios' : !synth ? 'unsupported' : available() ? '' : 'no-english');
 /** 영어 음성 목록, 자동 선택이 고를 순서대로(미국 영어·자연스러운 음성이 먼저). */
 export const englishVoices = () => [...voices].sort((a, b) => rank(b) - rank(a));
 
