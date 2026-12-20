@@ -42,6 +42,12 @@ export function shake(el) {
   window.anime.animate(el, { x: [0, -9, 8, -5, 3, 0], duration: 460, ease: 'outQuad', onComplete: () => clearInline([el]) });
 }
 
+/** 아래에서 올라온다(낱말 사전 창). */
+export function slideUp(el) {
+  if (!motionOn() || !el) return;
+  window.anime.animate(el, { opacity: { from: 0 }, y: { from: 28 }, duration: 320, ease: 'outQuart', onComplete: () => clearInline([el]) });
+}
+
 export function fadeIn(el) {
   if (!motionOn() || !el) return;
   window.anime.animate(el, { opacity: { from: 0 }, duration: 380, ease: 'outQuad', onComplete: () => clearInline([el]) });

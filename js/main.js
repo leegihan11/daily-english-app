@@ -21,6 +21,7 @@ import * as store from './store.js';
 import * as speech from './speech.js';
 import { app, ICON, resetLines, lineFor, selectSeg, toast, updateBadge, applySettings, speakLines } from './ui.js';
 import { shortDate } from './util.js';
+import * as wordSheet from './word-sheet.js';
 import home from './views/home.js';
 import read from './views/read.js';
 import quiz from './views/quiz.js';
@@ -92,6 +93,7 @@ async function render() {
   const id = ++renderId;
   const next = parseRoute(location.hash);
   speech.stop();
+  wordSheet.close();
   if (TOP_LEVEL.has(route.view)) scrollByHash.set(route.hash, window.scrollY);
   if (TOP_LEVEL.has(next.view)) topHash = next.hash;
   route = next;

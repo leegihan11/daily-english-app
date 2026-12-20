@@ -1,4 +1,4 @@
-/* 설정: 듣기(목소리·속도·따라 말하기), 글자 크기, 퀴즈, 앱 설치, 학습 기록 백업·복원·초기화. */
+/* 설정: 듣기(목소리·속도·따라 말하기), 글자 크기, 사전 안내, 퀴즈, 앱 설치, 학습 기록 백업·복원·초기화. */
 import * as store from '../store.js';
 import * as speech from '../speech.js';
 import { esc, todayKey, isIos } from '../util.js';
@@ -98,6 +98,10 @@ const view = {
       <h1 class="page-title" data-anim>설정</h1>
       ${listenSection()}
       ${section('읽기', settingRow('textSize', '영어 문장, 뜻, 퀴즈 글자에 적용돼요.'))}
+      ${section('사전', `<div class="setting"><div class="setting-text">
+        <p class="setting-name">영어 낱말을 길게 누르면 뜻이 나와요</p>
+        <p class="setting-help">PC에서는 낱말을 두 번 누르세요. 한국어·영어 위키낱말사전(<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a>)의 뜻과 번역을 보여 줘요. 한 번 찾아본 낱말은 오프라인에서도 볼 수 있어요.</p>
+      </div></div>`)}
       ${section('퀴즈', settingRow('quizSize') + settingRow('quizMode', '복습 문장이 하나뿐이면 입력형으로 나와요.'))}
       ${installSection()}
       ${recordSection()}`;
