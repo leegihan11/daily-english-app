@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-21",
+  "title": "Day 20 · Part 2 이야기형 — 헨리 포드의 일당 5달러",
+  "day": 20,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 출퇴근·아침 일과",
+      "en": "Leaving home twenty minutes earlier lets me grab a seat on the subway and catch up on industry news before my first meeting.",
+      "ko": "20분 일찍 집을 나서면 지하철에서 자리에 앉아 첫 회의 전에 업계 소식을 챙겨 볼 수 있어요.",
+      "key": "lets me grab a seat",
+      "frame": "let + 사람 + 동사원형",
+      "examples": [
+        { "tag": "Part 4 · 미래 예측", "en": "If remote work becomes the norm, it will let more people live outside Seoul, which could ease the pressure on the city’s housing market.", "ko": "재택근무가 보편화되면 서울 밖에 사는 사람이 늘 테고, 그러면 서울 집값 상승 압력이 좀 줄어들 수도 있어요.", "key": "let more people live outside Seoul" },
+        { "tag": "Part 5 · 판매하기", "en": "The detachable keyboard lets you turn this tablet into a laptop in seconds, which is perfect for business trips.", "ko": "분리형 키보드로 이 태블릿을 몇 초 만에 노트북으로 바꿀 수 있어서 출장용으로 딱이에요.", "key": "lets you turn this tablet into a laptop" },
+        { "tag": "Part 3 · Follow-up — 과거", "en": "During my first year, my manager let me participate in contract negotiations, and that trust made me work twice as hard.", "ko": "입사 첫해에 팀장님이 저를 계약 협상에 참여시켜 주셨는데, 그 믿음 덕분에 두 배로 열심히 일했어요.", "key": "let me participate in contract negotiations" }
+      ]
+    },
+    {
+      "tag": "Part 1 · 스트레스 해소·주말",
+      "en": "I find cooking on weekends surprisingly relaxing, because it’s the only part of my week when I’m not staring at a screen.",
+      "ko": "주말에 요리하면 의외로 마음이 편해져요. 일주일 중 화면을 안 보는 유일한 시간이거든요.",
+      "key": "find cooking on weekends surprisingly relaxing",
+      "frame": "find + 대상 + 형용사",
+      "examples": [
+        { "tag": "Part 4 · 원인·이유", "en": "Many new employees find open-plan offices more distracting than they expected, which is why so many of them wear noise-canceling headphones at their desks.", "ko": "신입 직원 중에는 개방형 사무실이 생각보다 더 산만하다고 느끼는 사람이 많아요. 그래서 자리에서 노이즈 캔슬링 헤드폰을 쓰는 사람이 많죠.", "key": "find open-plan offices more distracting" },
+        { "tag": "Part 3 · Follow-up — 과거", "en": "When I first moved to Ulsan for work, I found life there a bit boring, but now I can’t imagine living anywhere else.", "ko": "일 때문에 처음 울산에 왔을 땐 생활이 좀 지루했는데, 지금은 다른 데서 사는 건 상상도 못 해요.", "key": "found life there a bit boring" },
+        { "tag": "Part 5 · 사진 2장 선호", "en": "I’d find the café in Picture B more relaxing, since the one in Picture A looks so crowded that it must be noisy.", "ko": "저는 B 사진 속 카페가 더 편할 것 같아요. A 사진 속 카페는 사람이 너무 많아서 분명 시끄러울 거예요.", "key": "find the café in Picture B more relaxing" }
+      ]
+    },
+    {
+      "tag": "Part 2 · 이야기형 요약 첫 문장",
+      "en": "The passage is about how Henry Ford used a surprising strategy to get his workers to stay in jobs they found boring: he more than doubled their pay.",
+      "ko": "이 지문은 헨리 포드가 지루한 일을 하던 직원들을 붙잡아 두려고 쓴 뜻밖의 전략에 관한 이야기예요. 바로 임금을 두 배 넘게 올린 거죠.",
+      "key": "get his workers to stay",
+      "frame": "get + 사람 + to 동사",
+      "examples": [
+        { "tag": "Part 1 · 업무 경험 — 과거", "en": "Last quarter, it took me three weeks of calls to get our supplier to lower its price by five percent.", "ko": "지난 분기에 공급업체가 가격을 5% 내리게 하느라 3주 동안 전화를 붙들고 있었어요.", "key": "get our supplier to lower its price" },
+        { "tag": "Part 4 · 해결책", "en": "The easiest way to get more employees to participate in volunteer programs is to count volunteer hours as regular working hours.", "ko": "더 많은 직원이 봉사 프로그램에 참여하게 하는 가장 쉬운 방법은 봉사 시간을 정규 근무 시간으로 인정해 주는 거예요.", "key": "get more employees to participate in volunteer programs" },
+        { "tag": "Part 5 · 인물 사진", "en": "The woman in the red jacket seems to be getting the whole group to stretch, so they’re probably about to go for a run.", "ko": "빨간 재킷을 입은 여자가 사람들에게 다 같이 스트레칭을 시키고 있는 것 같아요. 아마 곧 달리기를 하려나 봐요.", "key": "getting the whole group to stretch" }
+      ]
+    },
+    {
+      "tag": "Part 2 · 이야기형 요약 — 문제 상황",
+      "en": "Because the assembly-line work was mind-numbing, a steady stream of departures forced the company to replace its entire workforce more than three times in a single year.",
+      "ko": "조립 라인 일이 너무 단조로워서 사람들이 줄줄이 그만뒀고, 그 때문에 회사는 한 해에 전체 인력을 세 번 넘게 새로 채워야 했어요.",
+      "key": "forced the company to replace its entire workforce",
+      "frame": "force + 대상 + to 동사",
+      "examples": [
+        { "tag": "Part 1 · 업무 경험 — 과거", "en": "Last year, a sudden spike in paper prices forced my team to redesign the boxes for three of our products.", "ko": "작년에 종이 값이 갑자기 뛰는 바람에 저희 팀은 제품 세 개의 포장 상자를 다시 디자인해야 했어요.", "key": "forced my team to redesign the boxes" },
+        { "tag": "Part 4 · 해결책 — 환경", "en": "A small fee for plastic bags would force shoppers to think twice before taking one at the checkout.", "ko": "비닐봉지에 적은 돈이라도 받으면, 사람들은 계산대에서 봉지를 집기 전에 한 번 더 생각하게 될 거예요.", "key": "force shoppers to think twice" },
+        { "tag": "Part 5 · 배경 사진 — 추측", "en": "Since the streets are empty and covered in deep snow, the weather must have forced most people to stay indoors.", "ko": "거리가 텅 비어 있고 눈이 수북이 쌓인 걸 보니, 날씨 때문에 사람들 대부분이 집 안에 머문 게 분명해요.", "key": "forced most people to stay indoors" }
+      ]
+    },
+    {
+      "tag": "Part 4 · 원인·이유 — 조기 퇴사",
+      "en": "When young employees quit within their first year, low pay is only part of the story; a lack of clear feedback often leads them to feel stuck.",
+      "ko": "젊은 직원들이 입사 1년 안에 그만두는 건 낮은 연봉 때문만은 아니에요. 명확한 피드백이 없으면 제자리걸음을 하는 기분이 들기 쉽거든요.",
+      "key": "leads them to feel stuck",
+      "frame": "lead + 대상 + to 동사",
+      "examples": [
+        { "tag": "Part 2 · 요약 — 과거", "en": "According to the passage, a string of minor accidents led the city to lower the speed limit near schools to 30 km/h.", "ko": "지문에 따르면 작은 사고가 잇따르자 시는 학교 주변 제한 속도를 시속 30km로 낮췄어요.", "key": "led the city to lower the speed limit" },
+        { "tag": "Part 1 · 업무 습관 — 현재완료", "en": "Working with clients in three different time zones has led me to plan my week much more carefully.", "ko": "시간대가 다른 세 지역의 고객들과 일하다 보니 한 주 계획을 훨씬 더 꼼꼼하게 세우게 됐어요.", "key": "led me to plan my week" },
+        { "tag": "Part 5 · 그래프 원인", "en": "Rising fuel prices probably led many commuters to switch to the subway, which would explain the sharp jump in ridership in 2022.", "ko": "기름값이 오르면서 많은 통근자가 지하철로 갈아탄 것 같아요. 그러면 2022년에 이용객이 급증한 것도 설명이 돼요.", "key": "led many commuters to switch to the subway" }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "Granted, big raises cost a lot up front, but they can save a company the time and money it would otherwise spend on hiring and training replacements.",
+      "ko": "물론 임금을 크게 올리면 당장은 돈이 많이 들어요. 하지만 그 덕분에 회사는 사람을 새로 뽑고 교육하는 데 들었을 시간과 돈을 아낄 수 있어요.",
+      "key": "save a company the time and money",
+      "frame": "save + 대상 + 사물 (4형식)",
+      "examples": [
+        { "tag": "Part 5 · 판매하기", "en": "This robot vacuum empties its own dustbin, which saves you a messy chore after every single use.", "ko": "이 로봇청소기는 먼지통을 알아서 비워 줘서, 쓸 때마다 하던 지저분한 뒷정리를 덜어 줘요.", "key": "saves you a messy chore" },
+        { "tag": "Part 1 · 업무 성과 — 과거", "en": "Switching to a single travel booking platform saved our department nearly twenty million won last year.", "ko": "출장 예약을 플랫폼 하나로 통일했더니 작년에 저희 부서가 2천만 원 가까이 아꼈어요.", "key": "saved our department nearly twenty million won" },
+        { "tag": "Part 2 · 요약", "en": "According to the passage, the new parking app saves drivers an average of ten minutes per trip by guiding them straight to empty spaces.", "ko": "지문에 따르면 새 주차 앱은 빈자리로 바로 안내해 줘서 운전자들이 주차할 때마다 평균 10분을 아끼게 해 줘요.", "key": "saves drivers an average of ten minutes" }
+      ]
+    },
+    {
+      "tag": "Part 5 · 인물 사진 — 행동 추측",
+      "en": "The man standing next to the raised car is probably getting his tires changed for winter, since two mechanics are bringing over what look like snow tires.",
+      "ko": "들어 올린 차 옆에 서 있는 남자는 아마 겨울을 앞두고 타이어를 교체하는 중일 거예요. 정비사 두 명이 스노타이어처럼 보이는 걸 가져오고 있거든요.",
+      "key": "getting his tires changed",
+      "frame": "get + 대상 + 과거분사(p.p.)",
+      "examples": [
+        { "tag": "Part 1 · 생활 습관", "en": "I usually get my groceries delivered before 7 a.m., so I never have to stop by the store after a long day at work.", "ko": "저는 장 본 걸 보통 아침 7시 전에 배송받아서, 퇴근하고 지친 몸으로 마트에 들를 일이 없어요.", "key": "get my groceries delivered" },
+        { "tag": "Part 4 · 해결책 — 보안", "en": "Companies should get every new hire trained on data security before giving them access to any customer files.", "ko": "회사는 신입 사원에게 고객 파일 접근 권한을 주기 전에 반드시 정보 보안 교육부터 받게 해야 해요.", "key": "get every new hire trained on data security" },
+        { "tag": "Part 3 · Follow-up — 과거", "en": "Before my first overseas business trip, I had to get my passport renewed in just three days, which was a real headache.", "ko": "첫 해외 출장 전에 여권을 단 3일 만에 갱신해야 해서 정말 골치 아팠어요.", "key": "get my passport renewed" }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 예측",
+      "en": "Given how steadily hybrid sales have risen since 2022, I’d expect hybrids to close the gap with gas-powered cars within the next two years.",
+      "ko": "2022년부터 하이브리드차 판매가 꾸준히 늘어난 걸 보면, 앞으로 2년 안에 휘발유차를 따라잡을 것 같아요.",
+      "key": "expect hybrids to close the gap",
+      "frame": "expect + 대상 + to 동사",
+      "examples": [
+        { "tag": "Part 4 · 미래 예측", "en": "I fully expect AI tools to take over most routine paperwork within five years, which will give people more time for creative work.", "ko": "AI 도구가 5년 안에 단순 서류 업무 대부분을 맡게 될 거라고 봐요. 그러면 사람들은 창의적인 일에 시간을 더 쓸 수 있겠죠.", "key": "expect AI tools to take over" },
+        { "tag": "Part 1 · 계획", "en": "My manager expects me to lead the new project in Vietnam next year, so I’ve started taking Vietnamese lessons twice a week.", "ko": "팀장님이 내년 베트남 신규 프로젝트를 저한테 맡기실 생각이라서, 일주일에 두 번 베트남어 수업을 듣기 시작했어요.", "key": "expects me to lead the new project" },
+        { "tag": "Part 3 · Follow-up — 과거", "en": "Last year, I expected our leadership workshop to be useless, but it turned out to be the most useful training I’ve ever had.", "ko": "작년에 리더십 워크숍은 쓸모없을 줄 알았는데, 알고 보니 지금까지 받은 교육 중에 가장 유익했어요.", "key": "expected our leadership workshop to be useless" }
+      ]
+    },
+    {
+      "tag": "공통 · 예시 꺼내기 — 지인 이야기",
+      "en": "Last month, a friend of mine who works at a battery maker told me something that completely changed my mind about this.",
+      "ko": "지난달 배터리 회사에 다니는 친구가 해 준 이야기를 듣고 이 문제에 대한 생각이 완전히 바뀌었어요.",
+      "key": "told me something",
+      "frame": "tell + 사람 + 사물 (4형식) + 관계대명사",
+      "examples": [
+        { "tag": "Part 5 · 판매하기", "en": "Let me tell you the best part: if you order this drill by Sunday, we’ll give you a second battery for free.", "ko": "가장 좋은 점을 말씀드릴게요. 이번 일요일까지 이 드릴을 주문하시면 배터리 하나를 더 무료로 드려요.", "key": "tell you the best part" },
+        { "tag": "Part 4 · 해결책 — 소통", "en": "Managers should tell their teams the real reasons behind big decisions, because people work harder when they understand why.", "ko": "관리자는 중요한 결정의 진짜 이유를 팀원들에게 말해 줘야 해요. 왜 그런지 알면 사람들이 더 열심히 일하거든요.", "key": "tell their teams the real reasons" },
+        { "tag": "Part 2 · 이야기형 요약 — 과거", "en": "Near the end, the grandfather told the speaker a secret that explained why the family bakery stayed open through the war.", "ko": "이야기 끝부분에서 할아버지는 가족 빵집이 전쟁 중에도 문을 닫지 않은 이유가 담긴 비밀을 화자에게 털어놓았어요.", "key": "told the speaker a secret" }
+      ]
+    },
+    {
+      "tag": "공통 · 결과로 마무리",
+      "en": "In the end, the move made the company’s workforce far more stable, and its total production costs actually went down.",
+      "ko": "결국 이 조치로 회사 인력은 훨씬 안정됐고, 전체 생산 비용은 오히려 줄었어요.",
+      "key": "made the company’s workforce far more stable",
+      "frame": "make + 대상 + 형용사(비교급)",
+      "examples": [
+        { "tag": "Part 1 · 자기계발 — 현재완료", "en": "Participating in a weekly study group on data analysis has made my reports much more convincing to my manager.", "ko": "데이터 분석 주간 스터디에 참여하면서 제 보고서가 팀장님께 훨씬 설득력 있어졌어요.", "key": "made my reports much more convincing" },
+        { "tag": "Part 4 · 해결책", "en": "A 30-minute limit and a clear agenda would make our Monday meetings a lot more useful than they are now.", "ko": "회의 시간을 30분으로 제한하고 안건을 분명히 하면, 월요일 회의가 지금보다 훨씬 쓸모 있어질 거예요.", "key": "make our Monday meetings a lot more useful" },
+        { "tag": "Part 5 · 배경 사진", "en": "The red and yellow leaves make this quiet temple look even more peaceful, so the photo was probably taken in late autumn.", "ko": "빨갛고 노란 단풍 덕분에 조용한 절이 한층 더 평화로워 보여요. 그러니 아마 늦가을에 찍은 사진일 거예요.", "key": "make this quiet temple look even more peaceful", "note": "변형: make + 대상 + 동사원형" }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 2 · 이야기형(3인칭 인물·회사)",
+    "scope": "Part 2 지문 요약 · 이야기형(3인칭 회사·인물) · 요약 전체 + Check-up 한 줄 — 지문을 두 번 듣고 바로 말하는 요약이에요. 오늘 문장 ③·④·⑩이 들어 있어요.",
+    "question": {
+      "en": "I’m going to read you a short passage twice. Listen carefully, and then summarize it in your own words.",
+      "ko": "짧은 지문을 두 번 읽어 드릴게요. 잘 듣고 자신의 말로 요약해 주세요."
+    },
+    "passage": {
+      "en": "In 1913, Henry Ford’s car factory near Detroit had an unusual problem. Its new moving assembly line could build cars faster than ever, but the work was so repetitive that bored workers kept showing up late or quitting. That year, the company had to hire about 50,000 people just to keep around 14,000 jobs filled. In January 1914, the company announced that it would raise the daily wage from $2.34 to $5 and shorten the workday to eight hours. Some critics called it a publicity stunt, but more than 10,000 job seekers crowded outside the factory. Before long, turnover dropped sharply, and running the factory actually became cheaper.",
+      "ko": "1913년, 디트로이트 근처에 있던 헨리 포드의 자동차 공장에는 특이한 문제가 있었어요. 새로 들인 이동식 조립 라인 덕분에 차를 그 어느 때보다 빨리 만들 수 있었지만, 일이 너무 단조로워서 지루해진 노동자들이 지각하거나 그만두는 일이 끊이지 않았죠. 그해 회사는 일자리 약 1만 4천 개를 채워 두려고 5만 명가량을 뽑아야 했어요. 1914년 1월, 회사는 일당을 2.34달러에서 5달러로 올리고 하루 근무 시간을 8시간으로 줄이겠다고 발표했어요. 일부 비평가들은 홍보용 쇼라고 했지만, 1만 명이 넘는 구직자가 공장 앞에 몰려들었죠. 머지않아 이직률은 크게 떨어졌고, 공장을 돌리는 비용은 오히려 줄었어요."
+    },
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      { "en": "The passage is about how Henry Ford used a surprising strategy to get his workers to stay in jobs they found boring: he more than doubled their pay.", "ko": "이 지문은 헨리 포드가 지루한 일을 하던 직원들을 붙잡아 두려고 쓴 뜻밖의 전략에 관한 이야기예요. 바로 임금을 두 배 넘게 올린 거죠.", "key": "get his workers to stay" },
+      { "en": "Because the assembly-line work was mind-numbing, a steady stream of departures forced the company to replace its entire workforce more than three times in a single year.", "ko": "조립 라인 일이 너무 단조로워서 사람들이 줄줄이 그만뒀고, 그 때문에 회사는 한 해에 전체 인력을 세 번 넘게 새로 채워야 했어요.", "key": "forced the company to replace its entire workforce" },
+      { "en": "In January 1914, Ford promised his workers more than twice their old pay, five dollars for an eight-hour day, which sent over 10,000 job seekers rushing to his factory.", "ko": "1914년 1월 포드는 노동자들에게 8시간 근무에 기존의 두 배가 넘는 일당 5달러를 약속했고, 이 소식에 1만 명이 넘는 구직자가 공장으로 몰려들었어요.", "key": "sent over 10,000 job seekers rushing" },
+      { "en": "In the end, the move made the company’s workforce far more stable, and its total production costs actually went down.", "ko": "결국 이 조치로 회사 인력은 훨씬 안정됐고, 전체 생산 비용은 오히려 줄었어요.", "key": "made the company’s workforce far more stable" }
+    ],
+    "checkup": {
+      "q": {
+        "en": "According to the passage, why did so many workers quit before 1914?",
+        "ko": "지문에 따르면, 1914년 이전에 왜 그렇게 많은 노동자가 그만뒀나요?"
+      },
+      "a": {
+        "en": "Working on the assembly line meant doing the same task over and over, which left many workers too bored to stay.",
+        "ko": "조립 라인 일은 같은 작업을 끝없이 반복하는 거라서, 많은 노동자가 지루함을 못 견디고 떠났어요.",
+        "key": "left many workers too bored to stay"
+      }
+    },
+    "flow": "핵심(임금을 두 배 넘게 올려 직원을 붙잡음) → 문제(단조로운 일 → 줄퇴사 → 1년에 인력 3번 넘게 교체) → 해결 + 반응(1914년 1월 일당 5달러·8시간 → 구직자 1만 명) → 결과(인력 안정 + 생산 비용 감소) → Check-up(퇴사 이유)"
+  },
+  "sources": [
+    { "title": "The Henry Ford — Henry Ford: $5 Day", "url": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-5-day?AssetId=THF94858" },
+    { "title": "EBSCO Research Starters — Ford Announces Five-Dollar, Eight-Hour Workday", "url": "https://ebsco.com/research-starters/history/ford-announces-five-dollar-eight-hour-workday" }
+  ]
+}
