@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-21",
+  "title": "AI가 짠 PLC 코드, 어려운 과제는 25%만 성공 → 가상 시운전 검증이 필수",
+  "source": {
+    "title": "PLCWorld: Benchmarking LLM-Generated PLC Programs in Closed-Loop Plant Simulation",
+    "url": "https://arxiv.org/abs/2610.02982",
+    "publisher": "arXiv (Dongguk University · MOAI technologies)",
+    "published": "2026-10-02"
+  },
+  "script": [
+    {
+      "en": "I'd like to share a brief update on a study about AI-written PLC code.",
+      "ko": "AI가 작성한 PLC 코드에 관한 연구를 간단히 보고드리겠습니다.",
+      "key": "I'd like to share a brief update on"
+    },
+    {
+      "en": "In short, AI writes simple PLC logic fairly well, but it struggles with complex logic.",
+      "ko": "요약하면, AI는 단순한 PLC 로직은 꽤 잘 작성하지만, 복잡한 로직은 아직 어려워합니다.",
+      "key": "but it struggles with"
+    },
+    {
+      "en": "A research team in Seoul asked several AI models to write PLC programs.",
+      "ko": "서울의 한 연구팀이 여러 AI 모델에게 PLC 프로그램 작성을 맡겼습니다.",
+      "key": "asked several AI models to write"
+    },
+    {
+      "en": "Then they ran each program on a virtual plant, much like virtual commissioning.",
+      "ko": "그런 다음 각 프로그램을 가상 공장에서 돌려 보았는데, 가상 시운전과 거의 같은 방식입니다.",
+      "key": "much like virtual commissioning"
+    },
+    {
+      "en": "A leading model completed about 84% of simpler tasks, but only 25% of hard ones.",
+      "ko": "한 주요 모델은 비교적 쉬운 과제의 약 84%를 완수했지만, 어려운 과제는 25%에 그쳤습니다.",
+      "key": "but only 25% of hard ones"
+    },
+    {
+      "en": "For us, this means AI-written logic should pass a virtual test before any line trial.",
+      "ko": "저희에게는, AI가 작성한 로직은 라인 시험 전에 가상 검증을 통과해야 한다는 뜻입니다.",
+      "key": "should pass a virtual test before any line trial"
+    },
+    {
+      "en": "Our virtual commissioning setup could serve as a quality gate for AI code.",
+      "ko": "저희 가상 시운전 환경이 AI 코드의 품질 관문(quality gate) 역할을 할 수 있습니다.",
+      "key": "could serve as a quality gate"
+    },
+    {
+      "en": "That said, the team has not yet compared the virtual plant with real equipment.",
+      "ko": "다만, 연구팀은 이 가상 공장을 아직 실제 설비와 비교하지는 않았습니다.",
+      "key": "has not yet compared"
+    },
+    {
+      "en": "I would suggest a small pilot on our virtual line, starting with one simple station.",
+      "ko": "저희 가상 라인에서 단순한 스테이션 하나부터 소규모 파일럿을 진행할 것을 제안드립니다.",
+      "key": "I would suggest a small pilot"
+    },
+    {
+      "en": "If you agree, I will share a one-page plan by Friday.",
+      "ko": "동의해 주시면, 금요일까지 한 페이지 분량의 계획을 공유드리겠습니다.",
+      "key": "If you agree, I will share"
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "I'd like to share a brief update on ___.",
+      "use": "보고를 시작할 때",
+      "example": {
+        "en": "I'd like to share a brief update on the robot cell schedule.",
+        "ko": "로봇 셀 일정에 관해 간단히 보고드리겠습니다.",
+        "key": "I'd like to share a brief update on"
+      }
+    },
+    {
+      "frame": "In short, ___ works well, but it struggles with ___.",
+      "use": "장단점을 한 줄로 요약할 때",
+      "example": {
+        "en": "In short, the new sensor works well, but it struggles with dust.",
+        "ko": "요약하면, 새 센서는 잘 작동하지만 먼지에 약합니다.",
+        "key": "but it struggles with"
+      }
+    },
+    {
+      "frame": "That said, ___ has not yet ___.",
+      "use": "한계·남은 과제를 말할 때",
+      "example": {
+        "en": "That said, the supplier has not yet confirmed the delivery date.",
+        "ko": "다만, 공급업체가 아직 납기를 확정하지 않았습니다.",
+        "key": "has not yet confirmed"
+      }
+    },
+    {
+      "frame": "I would suggest ___, starting with ___.",
+      "use": "단계적으로 제안할 때",
+      "example": {
+        "en": "I would suggest a phased rollout, starting with one assembly line.",
+        "ko": "조립 라인 하나부터 단계적으로 도입할 것을 제안드립니다.",
+        "key": "I would suggest a phased rollout, starting with"
+      }
+    },
+    {
+      "frame": "If you agree, I will share ___ by ___.",
+      "use": "다음 할 일로 마무리할 때",
+      "example": {
+        "en": "If you agree, I will share the test report by Thursday.",
+        "ko": "동의해 주시면, 목요일까지 시험 보고서를 공유드리겠습니다.",
+        "key": "If you agree, I will share"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "brief update",
+      "ko": "간단한 보고"
+    },
+    {
+      "en": "In short",
+      "ko": "요약하면"
+    },
+    {
+      "en": "struggle with",
+      "ko": "~을 어려워하다"
+    },
+    {
+      "en": "For us, this means",
+      "ko": "저희에겐 ~라는 뜻"
+    },
+    {
+      "en": "line trial",
+      "ko": "실제 라인 시험"
+    },
+    {
+      "en": "quality gate",
+      "ko": "품질 관문(통과 기준)"
+    },
+    {
+      "en": "That said",
+      "ko": "다만, 그렇긴 해도"
+    },
+    {
+      "en": "small pilot",
+      "ko": "소규모 시범 적용"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "제어 로직 검증",
+      "en": "check that the control logic works"
+    },
+    {
+      "ko": "검증 체계 구축",
+      "en": "set up a clear testing process"
+    },
+    {
+      "ko": "정합성 확보",
+      "en": "make sure the virtual plant matches the real line"
+    },
+    {
+      "ko": "적용성 검토",
+      "en": "check if it works for our lines"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "Can we trust AI to write our PLC code?",
+        "ko": "PLC 코드 작성을 AI에게 믿고 맡겨도 될까요?"
+      },
+      "a": {
+        "en": "For simple logic, it may help, but not yet for complex logic. We would always test it on a virtual line first.",
+        "ko": "단순한 로직에는 도움이 될 수 있지만, 복잡한 로직은 아직 아닙니다. 항상 가상 라인에서 먼저 검증하겠습니다.",
+        "key": "test it on a virtual line first"
+      }
+    },
+    {
+      "q": {
+        "en": "How long would the pilot take?",
+        "ko": "파일럿은 얼마나 걸릴까요?"
+      },
+      "a": {
+        "en": "Let me confirm with the team first. I will include a clear timeline in the plan.",
+        "ko": "팀과 먼저 확인해 보겠습니다. 계획서에 명확한 일정을 넣어 드리겠습니다.",
+        "key": "Let me confirm with the team first"
+      }
+    }
+  ]
+}
