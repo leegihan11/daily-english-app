@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-20",
+  "title": "Day 19 · Part 1 선호·의견 — 팀으로 일하기 vs 혼자 일하기",
+  "day": 19,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 선호 질문 첫 문장",
+      "en": "I’d much rather work on a team, because bouncing ideas off my coworkers helps me spot problems that I’d easily miss on my own.",
+      "ko": "저는 팀으로 일하는 게 훨씬 좋아요. 동료들과 아이디어를 주고받다 보면 혼자서는 놓치기 쉬운 문제를 찾아내게 되거든요.",
+      "key": "helps me spot problems",
+      "frame": "help + 사람 + 동사원형",
+      "examples": [
+        { "tag": "Part 4 · 장점 근거", "en": "Regular one-on-one meetings help managers spot burnout early, before their best people start looking for other jobs.", "ko": "정기적인 1:1 면담은 관리자가 번아웃을 일찍 알아채게 해 줘요. 가장 뛰어난 직원들이 이직을 알아보기 전에요.", "key": "help managers spot burnout" },
+        { "tag": "Part 5 · 그래프 해석", "en": "The new booking app seems to have helped the hotel fill more rooms, since occupancy jumped from 60% to 85% after it was introduced.", "ko": "새 예약 앱이 그 호텔이 객실을 더 많이 채우는 데 도움이 된 것 같아요. 앱 도입 후 객실 점유율이 60%에서 85%로 뛰었거든요.", "key": "helped the hotel fill more rooms" },
+        { "tag": "Part 3 · Follow-up — 자기계발", "en": "Last year, an online writing course helped me cut the time I spend on weekly reports almost in half.", "ko": "작년에 온라인 글쓰기 강좌 덕분에 주간 보고서에 쓰는 시간을 거의 절반으로 줄였어요.", "key": "helped me cut the time" }
+      ]
+    },
+    {
+      "tag": "Part 1 · 선호 이유",
+      "en": "Working with people who think differently makes me more open to ideas that I would have rejected a few years ago.",
+      "ko": "생각이 다른 사람들과 일하면, 몇 년 전이었다면 받아들이지 않았을 아이디어에도 마음이 더 열려요.",
+      "key": "makes me more open",
+      "frame": "make + 사람 + 비교급 형용사 (become 아님)",
+      "examples": [
+        { "tag": "Part 4 · 해결책", "en": "Giving employees a say in their own schedules would make them far more loyal to the company.", "ko": "직원들이 자기 근무 일정을 정하는 데 의견을 낼 수 있게 하면, 회사에 대한 충성도가 훨씬 높아질 거예요.", "key": "make them far more loyal" },
+        { "tag": "Part 5 · 사진 묘사", "en": "The big windows and all the plants make this office look a lot more relaxing than most.", "ko": "큰 창과 많은 식물 덕분에 이 사무실은 웬만한 사무실보다 훨씬 편안해 보여요.", "key": "make this office look a lot more relaxing", "note": "변형: make + 대상 + 동사원형" },
+        { "tag": "Part 1 · 경험 — 과거", "en": "Moving to the sales team two years ago made me much more confident about speaking in front of clients.", "ko": "2년 전 영업팀으로 옮기면서 고객 앞에서 말하는 데 훨씬 자신감이 생겼어요.", "key": "made me much more confident" }
+      ]
+    },
+    {
+      "tag": "Part 2 · 요약 첫 문장",
+      "en": "The passage explains how a small change in the ordering system allowed the company to cut delivery times by nearly a third.",
+      "ko": "이 지문은 주문 시스템의 작은 변화로 회사가 어떻게 배송 시간을 3분의 1 가까이 줄였는지 설명해요.",
+      "key": "allowed the company to cut",
+      "frame": "allow + 대상 + to 동사",
+      "examples": [
+        { "tag": "Part 4 · 찬반 근거", "en": "Flexible hours allow parents to pick up their kids from school without feeling guilty about leaving early.", "ko": "유연 근무는 부모가 일찍 나간다는 죄책감 없이 아이를 학교에서 데려올 수 있게 해 줘요.", "key": "allow parents to pick up their kids" },
+        { "tag": "Part 3 · Check-up — 과거", "en": "According to the passage, the new law allowed small shops to stay open until midnight for the first time.", "ko": "지문에 따르면 새 법 덕분에 작은 가게들이 처음으로 자정까지 문을 열 수 있었어요.", "key": "allowed small shops to stay open" },
+        { "tag": "Part 5 · 판매하기", "en": "This compact air purifier allows you to check and control your home’s air quality right from your phone, even when you’re out.", "ko": "이 소형 공기청정기는 외출 중에도 휴대폰으로 집 안 공기 질을 바로 확인하고 조절할 수 있게 해 줘요.", "key": "allows you to check and control" }
+      ]
+    },
+    {
+      "tag": "Part 2 · 이야기형 요약 — 인물의 행동",
+      "en": "When sales kept falling, the CEO encouraged every employee to share one idea a week, and one of those ideas eventually became the company’s best-selling product.",
+      "ko": "매출이 계속 떨어지자 CEO는 전 직원에게 매주 아이디어를 하나씩 내 보라고 독려했고, 그중 하나가 결국 회사 최고 인기 상품이 됐어요.",
+      "key": "encouraged every employee to share",
+      "frame": "encourage + 사람 + to 동사",
+      "examples": [
+        { "tag": "Part 1 · 상사 묘사", "en": "My team leader always encourages us to speak up in meetings, even when our ideas sound a little half-baked.", "ko": "저희 팀장님은 아이디어가 좀 설익어 보여도 회의에서 꼭 말해 보라고 늘 독려하세요.", "key": "encourages us to speak up" },
+        { "tag": "Part 4 · 해결책", "en": "To cut energy costs, companies should encourage employees to turn off their monitors before they leave for the day.", "ko": "에너지 비용을 줄이려면 회사는 직원들이 퇴근 전에 모니터를 끄도록 독려해야 해요.", "key": "encourage employees to turn off their monitors" },
+        { "tag": "Part 3 · Follow-up — 과거", "en": "My first manager encouraged me to participate in an overseas training program, which completely changed my career path.", "ko": "첫 상사가 해외 연수 프로그램에 참여해 보라고 권해 주셨는데, 그게 제 커리어 방향을 완전히 바꿔 놨어요.", "key": "encouraged me to participate in" }
+      ]
+    },
+    {
+      "tag": "Part 4 · 찬반 근거",
+      "en": "Rigid nine-to-six schedules force employees to sit in rush-hour traffic, which leaves them drained before the workday even starts.",
+      "ko": "융통성 없는 9시~6시 근무 때문에 직원들은 꽉 막힌 출근길에 갇혀, 일을 시작하기도 전에 진이 빠져요.",
+      "key": "force employees to sit",
+      "frame": "force + 사람 + to 동사",
+      "examples": [
+        { "tag": "Part 1 · 경험 — 과거", "en": "A last-minute schedule change forced me to rewrite the entire proposal while I was on the KTX to Busan.", "ko": "막판 일정 변경 때문에 부산 가는 KTX 안에서 제안서 전체를 다시 써야 했어요.", "key": "forced me to rewrite the entire proposal" },
+        { "tag": "Part 2 · 요약", "en": "According to the passage, rising rents have forced many small cafés to move out of the city center.", "ko": "지문에 따르면 오르는 임대료 때문에 많은 작은 카페가 도심 밖으로 밀려났어요.", "key": "forced many small cafés to move out" },
+        { "tag": "Part 5 · 그래프 해석", "en": "The sharp drop in 2020 suggests that the pandemic forced airlines to cancel most of their international flights.", "ko": "2020년에 급락한 걸 보면, 팬데믹 때문에 항공사들이 국제선 대부분을 취소해야 했던 것 같아요.", "key": "forced airlines to cancel" }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "Admittedly, remote work saves commuting time, but it often leaves junior employees feeling cut off from the coworkers they could learn the most from.",
+      "ko": "재택근무가 출퇴근 시간을 아껴 주는 건 인정해요. 하지만 신입 직원들은 가장 많이 배울 수 있는 동료들과 단절된 느낌을 받기 쉬워요.",
+      "key": "leaves junior employees feeling cut off",
+      "frame": "leave + 사람 + -ing/형용사",
+      "examples": [
+        { "tag": "Part 5 · 인물 사진", "en": "The man is staring blankly at a pile of paperwork, so a long night at the office must have left him completely exhausted.", "ko": "남자가 서류 더미를 멍하니 보고 있는 걸 보니, 밤늦게까지 야근하느라 완전히 녹초가 된 게 틀림없어요.", "key": "left him completely exhausted" },
+        { "tag": "Part 1 · 경험 — 과거", "en": "Our year-end workshop left everyone feeling closer, because we finally talked about something other than work.", "ko": "연말 워크숍 덕분에 모두 더 가까워진 느낌이었어요. 드디어 일 말고 다른 얘기를 나눴거든요.", "key": "left everyone feeling closer" },
+        { "tag": "Part 3 · Follow-up — 습관", "en": "Skipping breakfast usually leaves me struggling to focus by eleven, so I always grab something on my way to work.", "ko": "아침을 거르면 보통 11시쯤 집중이 잘 안 돼서, 출근길에 꼭 뭔가 챙겨 먹어요.", "key": "leaves me struggling to focus" }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 묘사 첫 문장",
+      "en": "In this picture, I can see a young woman giving a presentation while three of her coworkers take notes at a long table.",
+      "ko": "이 사진에서 한 젊은 여성이 발표하고 있고, 긴 테이블에서 동료 세 명이 메모하는 모습이 보여요.",
+      "key": "see a young woman giving",
+      "frame": "see + 대상 + -ing",
+      "examples": [
+        { "tag": "Part 2 · 이야기형 요약", "en": "One day, the manager noticed a new employee eating lunch alone at her desk, so he started a weekly team lunch.", "ko": "어느 날 그 매니저는 신입 직원이 자기 자리에서 혼자 점심을 먹는 걸 보고, 매주 팀 점심을 시작했어요.", "key": "noticed a new employee eating lunch alone", "note": "변형: notice + 대상 + -ing" },
+        { "tag": "Part 1 · 경험 — 과거", "en": "Last spring, I watched my team present our first overseas project to the board, and I’ve never felt prouder.", "ko": "작년 봄 저희 팀이 첫 해외 프로젝트를 이사회에 발표하는 걸 지켜봤는데, 그렇게 뿌듯했던 적이 없어요.", "key": "watched my team present", "note": "변형: watch + 대상 + 동사원형" },
+        { "tag": "Part 4 · 원인·이유", "en": "These days, you often see office workers listening to podcasts on the subway, mainly because they want to make the most of every spare minute.", "ko": "요즘 지하철에서 팟캐스트를 듣는 직장인을 자주 볼 수 있는데, 대부분 자투리 시간을 알차게 쓰고 싶어서 그래요.", "key": "see office workers listening to podcasts" }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 큰 변화",
+      "en": "The graph shows that online sales more than doubled over five years, which made e-commerce the company’s largest sales channel by 2025.",
+      "ko": "그래프를 보면 온라인 매출이 5년 만에 두 배 넘게 늘어, 2025년에는 온라인이 회사의 최대 판매 채널이 됐어요.",
+      "key": "made e-commerce the company’s largest sales channel",
+      "frame": "make + 대상 + 명사",
+      "examples": [
+        { "tag": "Part 1 · 자기 평가", "en": "My attention to detail has made me the person my team turns to whenever a report needs a final check.", "ko": "꼼꼼한 성격 덕분에 저는 보고서 최종 검토가 필요할 때마다 팀이 찾는 사람이 됐어요.", "key": "made me the person my team turns to" },
+        { "tag": "Part 2 · 이야기형 요약 — 결과", "en": "Her simple idea of putting a 30-minute limit on every meeting made the company a model of efficiency.", "ko": "모든 회의를 30분으로 제한하자는 그녀의 단순한 아이디어로 그 회사는 효율의 본보기가 됐어요.", "key": "made the company a model of efficiency" },
+        { "tag": "Part 5 · 판매하기", "en": "The long battery life and light weight make this laptop the perfect choice for anyone who travels a lot for work.", "ko": "오래가는 배터리와 가벼운 무게 덕분에 이 노트북은 출장이 잦은 분께 딱 맞는 선택이에요.", "key": "make this laptop the perfect choice" }
+      ]
+    },
+    {
+      "tag": "공통 · 경험 뒤 교훈",
+      "en": "That experience taught me that small daily habits make a bigger difference than any big plan.",
+      "ko": "그 경험으로 매일의 작은 습관이 어떤 거창한 계획보다 더 큰 차이를 만든다는 걸 배웠어요.",
+      "key": "taught me that",
+      "frame": "teach + 사람 + that절 (4형식)",
+      "examples": [
+        { "tag": "Part 4 · 예시 마무리", "en": "That article showed me that even a five-minute walk after lunch can make people noticeably more productive.", "ko": "그 기사를 보고 점심 후 5분 산책만으로도 업무 효율이 눈에 띄게 오를 수 있다는 걸 알게 됐어요.", "key": "showed me that", "note": "show + 사람 + that절" },
+        { "tag": "Part 2 · 요약 마무리", "en": "The story teaches us that a company’s worst failure can sometimes lead to its next big success.", "ko": "이 이야기는 회사의 최악의 실패가 때로는 다음 큰 성공으로 이어질 수 있다는 걸 알려 줘요.", "key": "teaches us that" },
+        { "tag": "Part 1 · 경험 — 과거", "en": "Working in Germany for a year taught me how to stay calm when nothing goes according to plan.", "ko": "독일에서 1년 일하면서 계획대로 되는 게 하나도 없을 때 침착함을 유지하는 법을 배웠어요.", "key": "taught me how to stay calm", "note": "teach + 사람 + how to" }
+      ]
+    },
+    {
+      "tag": "공통 · 결론 문장",
+      "en": "In the end, that sense of shared success is what keeps me motivated, even on the most stressful days.",
+      "ko": "결국, 함께 해냈다는 그 성취감 덕분에 아무리 힘든 날에도 의욕을 잃지 않아요.",
+      "key": "what keeps me motivated",
+      "frame": "keep + 사람 + 형용사",
+      "examples": [
+        { "tag": "Part 4 · 결론", "en": "In the end, fair pay and real recognition are what keep talented employees loyal to a company.", "ko": "결국 공정한 보상과 진심 어린 인정이 유능한 직원을 회사에 머물게 해요.", "key": "keep talented employees loyal", "note": "복수 주어 + are" },
+        { "tag": "Part 5 · 인물 사진 — 추측", "en": "Thick blankets and a small heater are keeping the two campers warm, even though there’s snow all around them.", "ko": "주변이 온통 눈인데도, 두꺼운 담요와 작은 난로 덕분에 두 캠퍼는 따뜻하게 지내고 있어요.", "key": "keeping the two campers warm" },
+        { "tag": "Part 1 · 경험 — 과거", "en": "During my first year, weekly calls with my mentor kept me motivated whenever I felt like giving up.", "ko": "입사 첫해에는 포기하고 싶을 때마다 멘토와의 주간 통화 덕분에 의욕을 잃지 않았어요.", "key": "kept me motivated" }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 1 · 선호·의견",
+    "scope": "Part 1 개인질문 · 두 조각 선호 질문(선호 + 이유 / 가장 힘든 점) · 전체 답변 — 오늘 문장 ①·⑨·⑩이 들어 있어요.",
+    "question": {
+      "en": "Do you prefer working on a team or working on your own? And what’s the hardest part of working that way?",
+      "ko": "팀으로 일하는 것과 혼자 일하는 것 중 어느 쪽을 선호하나요? 그리고 그 방식으로 일할 때 가장 힘든 점은 무엇인가요?"
+    },
+    "lines": [
+      { "en": "I’d much rather work on a team, because bouncing ideas off my coworkers helps me spot problems that I’d easily miss on my own.", "ko": "저는 팀으로 일하는 게 훨씬 좋아요. 동료들과 아이디어를 주고받다 보면 혼자서는 놓치기 쉬운 문제를 찾아내게 되거든요.", "key": "helps me spot problems" },
+      { "en": "Last year, a coworker suggested a ten-minute check-in every morning, and that one habit cut our order-processing time in half.", "ko": "작년에 한 동료가 매일 아침 10분 점검 회의를 하자고 제안했는데, 그 습관 하나로 주문 처리 시간이 절반으로 줄었어요." },
+      { "en": "That experience taught me that small daily habits make a bigger difference than any big plan.", "ko": "그 경험으로 매일의 작은 습관이 어떤 거창한 계획보다 더 큰 차이를 만든다는 걸 배웠어요.", "key": "taught me that" },
+      { "en": "The hardest part of teamwork is that decisions take longer, since we have to get everyone to agree first.", "ko": "팀으로 일할 때 가장 힘든 점은 모두의 동의를 먼저 얻어야 해서 결정이 오래 걸린다는 거예요.", "key": "get everyone to agree" },
+      { "en": "But in the end, shared success is what keeps me motivated.", "ko": "그래도 결국, 함께 해낸 성취감 덕분에 의욕을 잃지 않아요.", "key": "what keeps me motivated" }
+    ],
+    "flow": "선호(팀) + 이유(아이디어 주고받기 → 문제 발견) → 예시(동료 제안 → 매일 10분 점검 → 처리 시간 절반) → 교훈 → 조각 2 가장 힘든 점(결정이 느림 + 이유) → 결론(함께 이룬 성과가 동기)"
+  },
+  "sources": []
+}

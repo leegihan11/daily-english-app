@@ -1,0 +1,195 @@
+#!/usr/bin/env python3
+"""content/ 의 JSON이 content/README.md 형식을 지키는지 검사한다.
+
+문제가 있으면 목록을 출력하고 종료 코드 1로 끝난다. 앱이 기대는 구조만 검사하고,
+문장 수 같은 편집 기준은 각 예약 작업의 지침이 정한다.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+CONTENT = Path(__file__).resolve().parent.parent / "content"
+TYPES = ("report", "spa")
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+errors = []
+
+
+def fail(where, message):
+    errors.append(f"{where}: {message}")
+
+
+def has_text(where, obj, field):
+    value = obj.get(field) if isinstance(obj, dict) else None
+    if isinstance(value, str) and value.strip():
+        return True
+    fail(where, f"'{field}' 문자열이 없거나 비어 있음")
+    return False
+
+
+def check_pair(where, obj):
+    """{"en", "ko"} 쌍."""
+    if not isinstance(obj, dict):
+        fail(where, "객체가 아님")
+        return
+    has_text(where, obj, "en")
+    has_text(where, obj, "ko")
+
+
+def check_line(where, obj, key_required=True):
+    """{"en", "ko", "key"} 문장. key는 en 안에 글자 그대로 있어야 한다."""
+    if not isinstance(obj, dict):
+        fail(where, "객체가 아님")
+        return
+    has_en = has_text(where, obj, "en")
+    has_text(where, obj, "ko")
+    if "key" not in obj or obj["key"] is None:
+        if key_required:
+            fail(where, "'key' 없음")
+        return
+    if has_text(where, obj, "key") and has_en and obj["key"] not in obj["en"]:
+        fail(where, f"key '{obj['key']}'가 en 안에 그대로 없음")
+
+
+def check_list(where, obj, field):
+    value = obj.get(field)
+    if isinstance(value, list) and value:
+        return value
+    fail(where, f"'{field}' 배열이 없거나 비어 있음")
+    return []
+
+
+def check_report(where, doc):
+    if not isinstance(doc.get("source"), dict):
+        fail(where, "'source' 객체 없음")
+    else:
+        has_text(f"{where} source", doc["source"], "title")
+        has_text(f"{where} source", doc["source"], "url")
+    for i, line in enumerate(check_list(where, doc, "script"), 1):
+        check_line(f"{where} script[{i}]", line)
+    for i, pattern in enumerate(check_list(where, doc, "patterns"), 1):
+        has_text(f"{where} patterns[{i}]", pattern, "frame")
+        check_line(f"{where} patterns[{i}].example", pattern.get("example") if isinstance(pattern, dict) else None)
+    for i, word in enumerate(check_list(where, doc, "words"), 1):
+        check_pair(f"{where} words[{i}]", word)
+    for i, plain in enumerate(check_list(where, doc, "plain"), 1):
+        check_pair(f"{where} plain[{i}]", plain)
+    for i, qa in enumerate(check_list(where, doc, "qa"), 1):
+        qa = qa if isinstance(qa, dict) else {}
+        check_pair(f"{where} qa[{i}].q", qa.get("q"))
+        check_line(f"{where} qa[{i}].a", qa.get("a"))
+
+
+def check_chart(where, chart):
+    labels = chart.get("labels") if isinstance(chart, dict) else None
+    if not isinstance(labels, list) or not labels or not all(isinstance(x, str) for x in labels):
+        fail(where, "'labels' 문자열 배열 없음")
+        return
+    has_text(where, chart, "title")
+    series = chart.get("series")
+    if not isinstance(series, list) or not 1 <= len(series) <= 3:
+        fail(where, "'series'는 1~3개여야 함")
+        return
+    for i, s in enumerate(series, 1):
+        values = s.get("values") if isinstance(s, dict) else None
+        has_text(f"{where} series[{i}]", s, "name")
+        if not isinstance(values, list) or len(values) != len(labels) or not all(
+            isinstance(v, (int, float)) and not isinstance(v, bool) for v in values
+        ):
+            fail(f"{where} series[{i}]", "'values'는 labels와 개수가 같은 숫자 배열이어야 함")
+
+
+def check_spa(where, doc):
+    for i, sentence in enumerate(check_list(where, doc, "sentences"), 1):
+        check_line(f"{where} sentences[{i}]", sentence)
+        if isinstance(sentence, dict):
+            has_text(f"{where} sentences[{i}]", sentence, "frame")
+            for j, example in enumerate(check_list(f"{where} sentences[{i}]", sentence, "examples"), 1):
+                check_line(f"{where} sentences[{i}].examples[{j}]", example)
+    answer = doc.get("answer")
+    if not isinstance(answer, dict):
+        fail(where, "'answer' 객체 없음")
+        return
+    has_text(f"{where} answer", answer, "label")
+    check_pair(f"{where} answer.question", answer.get("question"))
+    for i, line in enumerate(check_list(f"{where} answer", answer, "lines"), 1):
+        check_line(f"{where} answer.lines[{i}]", line, key_required=False)
+    if answer.get("passage") is not None:
+        check_pair(f"{where} answer.passage", answer["passage"])
+    if answer.get("checkup") is not None:
+        checkup = answer["checkup"] if isinstance(answer["checkup"], dict) else {}
+        check_pair(f"{where} answer.checkup.q", checkup.get("q"))
+        check_line(f"{where} answer.checkup.a", checkup.get("a"), key_required=False)
+    if answer.get("scenes") is not None:
+        for i, scene in enumerate(check_list(f"{where} answer", answer, "scenes"), 1):
+            has_text(f"{where} answer.scenes[{i}]", scene, "label")
+            has_text(f"{where} answer.scenes[{i}]", scene, "text")
+    if answer.get("chart") is not None:
+        check_chart(f"{where} answer.chart", answer["chart"])
+    sources = doc.get("sources", [])
+    if not isinstance(sources, list):
+        fail(where, "'sources'는 배열이어야 함")
+    for i, source in enumerate(sources if isinstance(sources, list) else [], 1):
+        has_text(f"{where} sources[{i}]", source, "title")
+        has_text(f"{where} sources[{i}]", source, "url")
+
+
+def load(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        fail(str(path.relative_to(CONTENT.parent)), f"JSON을 읽을 수 없음 ({error})")
+        return None
+
+
+def check_type(kind):
+    folder = CONTENT / kind
+    where = f"content/{kind}/index.json"
+    index = load(folder / "index.json")
+    if not isinstance(index, list):
+        if index is not None:
+            fail(where, "배열이 아님")
+        return
+    dates = [entry.get("date") if isinstance(entry, dict) else None for entry in index]
+    if dates != sorted(dates, reverse=True, key=str):
+        fail(where, "최신 날짜가 맨 앞에 오도록 정렬되어 있지 않음")
+    if len(set(dates)) != len(dates):
+        fail(where, "같은 날짜가 두 번 이상 있음")
+    for entry in index:
+        if not isinstance(entry, dict) or not DATE.match(str(entry.get("date"))):
+            fail(where, f"항목 {entry!r}의 date가 YYYY-MM-DD가 아님")
+            continue
+        has_text(where, entry, "title")
+        path = folder / f"{entry['date']}.json"
+        file_where = f"content/{kind}/{path.name}"
+        if not path.exists():
+            fail(where, f"{path.name} 파일이 없음")
+            continue
+        doc = load(path)
+        if not isinstance(doc, dict):
+            continue
+        if doc.get("date") != entry["date"]:
+            fail(file_where, "'date'가 파일 이름과 다름")
+        if has_text(file_where, doc, "title") and doc["title"] != entry.get("title"):
+            fail(file_where, "'title'이 index.json의 title과 다름")
+        (check_report if kind == "report" else check_spa)(file_where, doc)
+    listed = {f"{d}.json" for d in dates}
+    for path in folder.glob("*.json"):
+        if path.name != "index.json" and path.name not in listed:
+            fail(f"content/{kind}/{path.name}", "index.json에 없는 파일")
+
+
+def main():
+    for kind in TYPES:
+        check_type(kind)
+    if errors:
+        print("\n".join(errors))
+        print(f"\n오류 {len(errors)}개")
+        return 1
+    print("콘텐츠 형식 이상 없음")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
