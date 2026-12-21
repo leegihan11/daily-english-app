@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-21",
+  "title": "Poverty 자막에서 — 이유·확장·비례·결과·눈에 띄는 점 패턴 5개",
+  "from": "영상 자막 'Part of what makes poverty so difficult to tackle' + 기억나던 'What I … stand out the most is …'",
+  "patterns": [
+    {
+      "frame": "Part of what makes ___ so ___ (to V) is that ~",
+      "meaning": "~가 그렇게 ~한 이유 중 하나는 ~야",
+      "use": "Part 4 원인·이유, Part 1 업무가 힘든 점 · 이유를 하나 꺼내고 하나 더 붙일 때",
+      "tip": "Part of를 붙이면 '여러 이유 중 하나'가 돼서, 뒤에 'Another part of it is that ~'으로 이유를 하나 더 붙이기 쉬워요. Part of를 빼면 'What makes ~ is ~' 단정형이에요.",
+      "more": [
+        "뼈대: [Part of what makes A so 형용사]가 통째로 주어예요. 주어가 길어도 동사는 is 하나뿐이에요.",
+        "형용사 뒤 to부정사는 '~하기에'라는 뜻이에요: so difficult to tackle(해결하기 어려운), so hard to explain(설명하기 어려운).",
+        "말할 때 'is that' 앞에서 살짝 쉬면 주어 덩어리가 또렷하게 들려요."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 4 사회 이슈",
+          "en": "Part of what makes poverty so difficult to tackle is that it's passed down from one generation to the next.",
+          "ko": "빈곤을 해결하기가 그렇게 어려운 이유 중 하나는 그게 세대에서 세대로 대물림된다는 거예요.",
+          "key": "Part of what makes poverty so difficult",
+          "more": [
+            "pass down: (재산·전통·가난 등을) 물려주다. 수동태 be passed down = 대물림되다.",
+            "from one generation to the next(세대에서 세대로)는 통째로 외워 두면 가족·전통·문화 얘기에 두루 써요."
+          ]
+        },
+        {
+          "tag": "SPA · Part 1 업무",
+          "en": "Part of what makes my job so stressful is that I have to deal with suppliers and the production line at the same time.",
+          "ko": "제 일이 그렇게 스트레스가 큰 이유 중 하나는 공급업체와 생산 라인을 동시에 상대해야 한다는 거예요.",
+          "key": "Part of what makes my job so stressful"
+        },
+        {
+          "tag": "회화",
+          "en": "Part of what makes this café so popular is that you can stay as long as you want.",
+          "ko": "이 카페가 그렇게 인기 있는 이유 중 하나는 원하는 만큼 오래 있어도 된다는 거야.",
+          "key": "Part of what makes this café so popular"
+        }
+      ]
+    },
+    {
+      "frame": "It's not just (about) A. It's (also) B.",
+      "meaning": "단순히 A의 문제가 아니라 B의 문제이기도 해",
+      "use": "Part 4 의견·원인 · 누구나 떠올릴 답을 한 단계 깊게 넓힐 때",
+      "tip": "A에는 누구나 떠올릴 답, B에는 내 관점을 넣어요. 평가자에게 '생각이 한 단계 더 나간다'는 인상을 줘요.",
+      "more": [
+        "문장을 통째로 넣어도 돼요: It's not just that it's expensive. It's that nobody uses it.(비싸서만이 아니라 아무도 안 써서야)",
+        "격식 있는 짝은 Not only A but also B지만, 말할 땐 It's not just A가 훨씬 자연스러워요.",
+        "흔한 실수: 한 문장에 'not only ~ but also ~'를 길게 끌면 꼬여요. 두 문장으로 끊는 게 안전해요."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 4 사회 이슈",
+          "en": "Poverty isn't just about not having enough money. It's about not having access to education, healthcare, or a stable job.",
+          "ko": "빈곤은 단순히 돈이 부족한 문제가 아니에요. 교육, 의료, 안정적인 일자리를 누리지 못하는 문제예요.",
+          "key": "isn't just about not having enough money",
+          "more": [
+            "have access to ~: ~를 이용할 수 있다, ~에 접근할 수 있다. 사회 이슈 답변에서 자주 써요: access to healthcare, access to the internet."
+          ]
+        },
+        {
+          "tag": "SPA · Part 1 회사",
+          "en": "Working at a big company isn't just about the salary. It's also about stability and the people you work with.",
+          "ko": "대기업에 다니는 건 단순히 연봉 때문만은 아니에요. 안정성과 함께 일하는 사람들도 중요하죠.",
+          "key": "isn't just about the salary"
+        },
+        {
+          "tag": "회화",
+          "en": "It's not just the price. It's the quality, too.",
+          "ko": "가격만 문제가 아니야. 품질도 그래.",
+          "key": "It's not just the price"
+        }
+      ]
+    },
+    {
+      "frame": "The + 비교급 ~, the + 비교급 ~",
+      "meaning": "~하면 할수록 더 ~해",
+      "use": "Part 4 원인·결과, Part 5 그래프 추세 · 두 가지가 함께 늘거나 줄 때",
+      "tip": "가운데서 한 번 쉬어 주세요. 'The longer people stay in poverty, / the harder it is…' 하고 끊으면 리듬이 살아서 유창하게 들려요.",
+      "more": [
+        "두 쪽 모두 'the + 비교급'으로 시작하고, 주어와 동사는 그 뒤에 와요: the harder it is (✗ it is the harder).",
+        "흔한 실수: The more I study, more I learn ✗ → 뒤쪽에도 the를 꼭 붙여요.",
+        "짧게 굳은 말: The more, the merrier.(많을수록 좋지) / The sooner, the better.(빠를수록 좋아)"
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 4 원인·결과",
+          "en": "The longer people stay in poverty, the harder it is for them to get out.",
+          "ko": "가난한 상태가 오래갈수록 거기서 빠져나오기가 더 어려워져요.",
+          "key": "the harder it is"
+        },
+        {
+          "tag": "SPA · Part 1 경력",
+          "en": "The more experience I get, the more I realize how much I still have to learn.",
+          "ko": "경험이 쌓일수록 아직 배울 게 얼마나 많은지 더 깨닫게 돼요.",
+          "key": "the more I realize"
+        },
+        {
+          "tag": "회화",
+          "en": "The sooner we leave, the better.",
+          "ko": "빨리 나갈수록 좋아.",
+          "key": "The sooner we leave, the better"
+        }
+      ]
+    },
+    {
+      "frame": "~, which is (partly) why ~",
+      "meaning": "그래서 ~인 거야 (원인에서 결과로 한 문장에 넘어가기)",
+      "use": "Part 4 원인·결과, Part 1 업무 설명 · 답변을 결론으로 마무리할 때",
+      "tip": "문장이 뚝 끊기지 않고 결론으로 자연스럽게 넘어가요. 문장을 끊고 싶으면 'That's (partly) why ~'로 새로 시작해도 돼요.",
+      "more": [
+        "which는 앞 문장 전체를 받아요. 그래서 앞에 쉼표가 꼭 있고, 말할 땐 쉼표 자리에서 쉬어요.",
+        "partly(부분적으로)를 넣으면 '그게 이유의 전부는 아니지만'이라는 뉘앙스가 생겨서 단정이 줄고 세련돼 보여요.",
+        "비슷한 연결: That's one of the reasons (why) ~ / That explains why ~"
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 4 사회 이슈",
+          "en": "Housing prices in Seoul have gone up so much, which is partly why young people are putting off marriage.",
+          "ko": "서울 집값이 너무 많이 올랐어요. 젊은 사람들이 결혼을 미루는 이유 중 하나가 그거예요.",
+          "key": "which is partly why",
+          "more": [
+            "put off: 미루다(= postpone). 뒤에 동사가 오면 -ing: put off getting married."
+          ]
+        },
+        {
+          "tag": "SPA · Part 1 업무",
+          "en": "Our team works with overseas clients a lot, which is why English is so important in my job.",
+          "ko": "저희 팀은 해외 고객과 일을 많이 해요. 그래서 제 업무에서 영어가 그렇게 중요해요.",
+          "key": "which is why English is so important"
+        },
+        {
+          "tag": "회화",
+          "en": "I barely slept last night. That's why I'm so out of it today.",
+          "ko": "어젯밤에 거의 못 잤어. 그래서 오늘 정신이 하나도 없어.",
+          "key": "That's why I'm so out of it",
+          "note": "변형: 문장을 끊고 That's why로 시작",
+          "more": [
+            "out of it: 정신이 멍한, 컨디션이 영 아닌 (회화용).",
+            "barely: 거의 ~ 못 하다. 그 자체로 부정 뜻이라 not을 또 붙이지 않아요: I barely slept (✗ I didn't barely sleep)."
+          ]
+        }
+      ]
+    },
+    {
+      "frame": "What stands out (to me) the most is ~",
+      "meaning": "(나한테) 제일 눈에 띄는 건 / 제일 기억에 남는 건 ~야",
+      "use": "Part 5 사진·그래프 첫 문장, Part 1·3 경험 · 핵심 하나를 먼저 꺼낼 때",
+      "tip": "사진·그래프 문제의 첫 문장으로 최고예요. 과거 얘기는 'What stood out to me the most … was ~'로 시제를 맞춰요.",
+      "more": [
+        "stand out: 눈에 띄다, 돋보이다. 사람에게도 써요: She really stands out in meetings.(회의에서 정말 돋보여)",
+        "What I think stands out the most is ~ 에서 I think는 끼워 넣은 말이라 동사는 stands 그대로예요 (✗ stand).",
+        "변형: What makes A stand out is ~ (A를 돋보이게 하는 건 ~야). make + A + 동사원형 뼈대라 1번 패턴과 짝이에요."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 5 사진",
+          "en": "What stands out the most in this picture is the long line of people waiting outside the bakery.",
+          "ko": "이 사진에서 가장 눈에 띄는 건 빵집 앞에 길게 줄 서 있는 사람들이에요.",
+          "key": "What stands out the most in this picture"
+        },
+        {
+          "tag": "SPA · Part 5 그래프",
+          "en": "What stands out the most in this graph is how sharply EV sales jumped in 2024.",
+          "ko": "이 그래프에서 가장 눈에 띄는 건 2024년에 전기차 판매가 얼마나 가파르게 뛰었는지예요.",
+          "key": "What stands out the most in this graph",
+          "more": [
+            "how + 부사 + 주어 + 동사(how sharply sales jumped)로 '얼마나 ~했는지'를 한 덩어리로 말해요. 그래프 문제에서 is 뒤에 붙이기 좋아요."
+          ]
+        },
+        {
+          "tag": "SPA · Part 3 경험 — 과거",
+          "en": "What stood out to me the most about my first business trip was how direct the American engineers were in meetings.",
+          "ko": "첫 출장에서 가장 기억에 남는 건 미국 엔지니어들이 회의에서 얼마나 직설적이었는지예요.",
+          "key": "What stood out to me the most"
+        },
+        {
+          "tag": "회화 · 변형 (I think 끼워 넣기)",
+          "en": "What I think stands out the most about this place is the food. Honestly, I'd come back just for that.",
+          "ko": "내 생각에 여기서 제일 괜찮은 건 음식이야. 솔직히 그거 하나만으로도 또 올 거야.",
+          "key": "What I think stands out the most"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "poverty",
+      "ko": "가난, 빈곤",
+      "more": [
+        "발음은 '파-버r-티'예요. 강세는 첫 음절 PA에 있고, 미국식으로 빨리 말하면 t가 굴러 '파버리'처럼 들려요.",
+        "형용사 poor ↔ 명사 poverty. 같은 짝: rich ↔ wealth, safe ↔ safety."
+      ]
+    },
+    {
+      "en": "tackle (a problem)",
+      "ko": "(문제를) 정면으로 해결하려 하다",
+      "more": [
+        "원래 축구·럭비의 태클이에요. 문제에 몸을 던져 달려드는 느낌이라 deal with(다루다)보다 적극적이에요.",
+        "같이 쓰는 말: tackle a problem / an issue / climate change / the backlog(밀린 일)."
+      ]
+    },
+    { "en": "live in poverty", "ko": "가난하게 살다" },
+    { "en": "lift people out of poverty", "ko": "사람들을 빈곤에서 벗어나게 하다" },
+    { "en": "the cycle of poverty", "ko": "가난의 대물림, 빈곤의 악순환" },
+    { "en": "below the poverty line", "ko": "빈곤선 이하" },
+    {
+      "en": "struggle to make ends meet",
+      "ko": "근근이 먹고살다",
+      "more": [
+        "사회 문제를 말할 땐 poverty, 내 얘기를 할 땐 'We were pretty broke'나 이 표현이 자연스러워요."
+      ]
+    },
+    { "en": "stand out", "ko": "눈에 띄다, 돋보이다" }
+  ],
+  "answer": {
+    "label": "Part 4 · 사회 이슈 (패턴 4개 조합)",
+    "question": {
+      "en": "What do you think is a serious social problem these days?",
+      "ko": "요즘 심각한 사회 문제가 뭐라고 생각하세요?"
+    },
+    "lines": [
+      {
+        "en": "I think one of the biggest issues is the gap between the rich and the poor.",
+        "ko": "가장 큰 문제 중 하나는 빈부 격차라고 생각해요.",
+        "key": "the gap between the rich and the poor",
+        "more": [
+          "the + 형용사 = ~한 사람들: the rich(부자들), the poor(가난한 사람들), the elderly(어르신들).",
+          "비슷한 말: income inequality(소득 불평등), the wealth gap(부의 격차)."
+        ]
+      },
+      {
+        "en": "Part of what makes it so difficult to tackle is that poverty tends to be passed down.",
+        "ko": "이 문제를 해결하기 어려운 이유 중 하나는 가난이 대물림되는 경향이 있다는 거예요.",
+        "key": "Part of what makes it so difficult"
+      },
+      {
+        "en": "It's not just about money. It's about access to good education and opportunities.",
+        "ko": "단순히 돈 문제가 아니에요. 좋은 교육과 기회를 누릴 수 있느냐의 문제예요.",
+        "key": "It's not just about money"
+      },
+      {
+        "en": "The longer people stay poor, the harder it gets to climb out.",
+        "ko": "가난한 상태가 오래갈수록 빠져나오기가 더 어려워지죠.",
+        "key": "the harder it gets"
+      },
+      {
+        "en": "That's partly why I think the government needs to step in early, especially with education.",
+        "ko": "그래서 저는 정부가 특히 교육 쪽에서 일찍 나서야 한다고 생각해요.",
+        "key": "That's partly why",
+        "more": [
+          "step in: (문제 해결에) 나서다, 개입하다. 회사 얘기에도 써요: My manager stepped in and solved it."
+        ]
+      }
+    ]
+  }
+}

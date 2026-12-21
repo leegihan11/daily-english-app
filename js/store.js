@@ -112,7 +112,9 @@ export function recentDays(length, today = todayKey()) {
 
 /* ---------- 복습 문장 ---------- */
 
-const copyLine = ({ en, ko, key, tag }) => ({ en, ko, ...(key ? { key } : {}), ...(tag ? { tag } : {}) });
+const copyLine = ({ en, ko, key, tag, more }) => ({
+  en, ko, ...(key ? { key } : {}), ...(tag ? { tag } : {}), ...(Array.isArray(more) && more.length ? { more } : {}),
+});
 const newestFirst = collection => Object.values(collection).sort((a, b) => b.at - a.at);
 
 /** 퀴즈에서 틀린 문장. 같은 문장을 다시 틀리면 횟수만 늘어난다. from은 'type/YYYY-MM-DD'. */

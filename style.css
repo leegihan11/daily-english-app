@@ -28,6 +28,11 @@
   --spa: #31568c;
   --spa-strong: #274674;
   --spa-tint: #e7edf6;
+  --mine: #7b4a91;
+  --mine-strong: #653a78;
+  --mine-tint: #f3ebf6;
+  --tip-bg: #fbf1d6;
+  --tip-accent: #9a6400;
   --chart-0: #1f201d;
   --chart-1: #1b6e66;
   --chart-2: #9a9a95;
@@ -67,6 +72,11 @@
     --spa: #97b7ec;
     --spa-strong: #b5cdf2;
     --spa-tint: #1c2840;
+    --mine: #d1a6e6;
+    --mine-strong: #e1c2f0;
+    --mine-tint: #2c2134;
+    --tip-bg: #33290f;
+    --tip-accent: #f2c14e;
     --chart-0: #ecebe6;
     --chart-1: #6cc8bb;
     --chart-2: #77766f;
@@ -81,6 +91,7 @@
 /* 종류별 색 */
 [data-type="report"] { --type: var(--report); --type-strong: var(--report-strong); --type-tint: var(--report-tint); }
 [data-type="spa"] { --type: var(--spa); --type-strong: var(--spa-strong); --type-tint: var(--spa-tint); }
+[data-type="mine"] { --type: var(--mine); --type-strong: var(--mine-strong); --type-tint: var(--mine-tint); }
 
 *,
 *::before,
@@ -151,7 +162,7 @@ html:not(.can-speak) [data-speech] { display: none !important; }
 /* 아래쪽 메뉴: 휴대폰은 화면 아래, 넓은 화면은 위쪽 막대 오른쪽. 공부 화면에서는 감춘다. */
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 21;
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(4, 1fr);
   padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   background: var(--ground);
   border-top: 1px solid var(--border);
@@ -296,6 +307,15 @@ html:not(.can-speak) [data-speech] { display: none !important; }
 .review-prompt b { color: var(--negative); }
 .review-prompt .go { display: inline-flex; align-items: center; gap: 2px; font-weight: 700; }
 
+.patterns-prompt {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px;
+  margin-top: 12px; padding: 16px 18px; border-radius: var(--radius-line); background: var(--type-tint);
+  font-size: 15px; text-decoration: none; transition: background-color 0.15s ease;
+}
+.patterns-prompt:hover { background: var(--surface-strong); }
+.patterns-prompt b { color: var(--type); }
+.patterns-prompt .go { display: inline-flex; align-items: center; gap: 2px; font-weight: 700; color: var(--type); }
+
 .archive { margin-top: 40px; }
 .block-head {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px;
@@ -411,6 +431,55 @@ mark {
 .qa { display: grid; gap: 4px; }
 .line.q .en { font-weight: 700; }
 .line.a { background: var(--type-tint); }
+
+/* 내 패턴 */
+.meaning { margin-top: 4px; font-size: calc(16px * var(--scale)); font-weight: 600; }
+.use b, .tip b, .scope.from b { margin-right: 6px; color: var(--text); font-weight: 700; }
+.pattern.mine .lines { margin-top: 12px; }
+.pattern.mine .line { margin-top: 0; background: var(--ground); }
+.pattern.mine .examples .lines { margin-top: 8px; }
+.tip { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.pattern-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 6px; font-size: 13px; color: var(--muted); }
+.pattern-num { font-weight: 700; color: var(--type); font-variant-numeric: tabular-nums; }
+.pattern-meta a { color: inherit; text-underline-offset: 3px; }
+.scope.from { margin-top: 20px; font-weight: 500; }
+.search {
+  display: block; width: 100%; min-height: 48px; margin-top: 16px; padding: 0 18px;
+  border: 2px solid var(--border); border-radius: 999px; background: var(--ground);
+  font: inherit; font-size: 16px; color: var(--text);
+}
+.search:focus { outline: none; border-color: var(--type, var(--accent)); }
+.bank { margin-top: 16px; }
+
+/* 💡 더 알기: 칩을 누르면 바로 아래에 말풍선이 열리고, 꼬리가 칩을 가리킨다. */
+.more-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  min-height: 32px; margin-top: 10px; padding: 0 12px 0 9px; border: 0; border-radius: 999px;
+  background: var(--tip-bg); color: var(--tip-accent);
+  font-size: 13px; font-weight: 700; cursor: pointer; transition: filter 0.15s ease;
+}
+.more-chip svg { width: 16px; height: 16px; }
+.more-chip:hover { filter: brightness(0.97); }
+.more-chip[aria-expanded="true"] svg { fill: currentColor; fill-opacity: 0.3; }
+.more-count {
+  min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+  background: var(--tip-accent); color: var(--tip-bg); font-size: 11px; line-height: 18px; text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.more {
+  position: relative; margin-top: 10px; padding: 12px 14px;
+  border-radius: 14px; background: var(--tip-bg); color: var(--text);
+}
+.more[hidden] { display: none; }
+.more:not(.open)::before {
+  content: ""; position: absolute; top: -6px; left: 22px;
+  width: 12px; height: 12px; border-radius: 2px; background: inherit; transform: rotate(45deg);
+}
+.more-head { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: var(--tip-accent); }
+.more-head svg { width: 16px; height: 16px; }
+.more-list { margin: 0; padding-left: 18px; font-size: calc(14.5px * var(--scale)); line-height: 1.6; }
+.more-list li + li { margin-top: 4px; }
+.feedback .more { margin-top: 14px; text-align: left; }
 
 /* SPA 답변 */
 .scope { padding: 12px 16px; border-radius: var(--radius-line); background: var(--type-tint); font-size: 15px; font-weight: 600; }

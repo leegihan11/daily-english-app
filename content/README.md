@@ -1,6 +1,6 @@
 # 콘텐츠 형식
 
-앱(`index.html`)은 이 폴더의 JSON만 읽는다. 클라우드 예약 작업이 매일 아래 형식으로 파일을 추가하고 `main`에 푸시한다.
+앱(`index.html`)은 이 폴더의 JSON만 읽는다. 클라우드 예약 작업이 매일 아래 형식으로 파일을 추가하고 `main`에 푸시한다. `mine/`은 예약 작업이 아니라, 사용자가 대화에서 패턴을 물어볼 때마다 Claude가 더한다(저장소 맨 위 `CLAUDE.md`).
 
 ```
 content/
@@ -8,6 +8,8 @@ content/
   report/YYYY-MM-DD.json    그날의 상무님 보고 스크립트
   spa/index.json            SPA 매일 패턴 목록
   spa/YYYY-MM-DD.json       그날의 SPA 매일 패턴
+  mine/index.json           내 패턴 자산 목록 (항목마다 count)
+  mine/YYYY-MM-DD.json      그날 대화에서 모은 패턴
 ```
 
 - 날짜는 한국 날짜(Asia/Seoul)다. 파일 이름, `date`, 목록의 `date`가 모두 같아야 한다.
@@ -24,7 +26,22 @@ content/
 ```
 
 - `key`: 퀴즈에서 빈칸이 되는 표현. `en` 안에 글자 그대로(대소문자·아포스트로피 포함) 들어 있어야 한다. 외울 가치가 있는 2~8단어의 패턴·연어·업무 표현을 고른다. 문장 전체, 관사·전치사 한 단어는 고르지 않는다.
-- 선택: `tag`(예: `"Part 1 · 출퇴근"`), `note`(예: `"변형: notice + 대상 + -ing"`).
+- 선택: `tag`(예: `"Part 1 · 출퇴근"`), `note`(예: `"변형: notice + 대상 + -ing"`), `more`(아래).
+
+## 💡 더 알기 (more)
+
+문장(line)·단어 쌍(words·plain의 `{en, ko}`)·패턴(`patterns[]`)에 붙일 수 있는 선택 필드. 앱에서 뜻 아래 '💡 더 알면 좋은 것' 칩이 되고, 누르면 말풍선으로 열린다. 빈칸 퀴즈에서는 답한 뒤에 펼쳐 보여 준다.
+
+```json
+"more": [
+  "발음은 '파-버r-티'예요. 강세는 첫 음절 PA에 있어요.",
+  "형용사 poor ↔ 명사 poverty. 같은 짝: rich ↔ wealth, safe ↔ safety."
+]
+```
+
+- 비어 있지 않은 문자열 배열, 항목 1~3개. 한 항목은 한두 문장의 한국어(영어 예시는 그대로).
+- 본문에 이미 있는 뜻을 되풀이하지 말고 '알면 한 단계 올라가는 것'만 쓴다: 발음·강세, 뉘앙스 차이, 비슷한 표현, 흔한 실수(✗ 표시), 같이 쓰는 말, 시제·어순 주의.
+- 모든 줄에 달지 않는다. 정말 도움이 되는 줄에만.
 
 ## report — 상무님 보고 스크립트
 
@@ -84,3 +101,35 @@ content/
 - `passage`·`checkup`은 Part 2 날만, `scenes`는 Part 5 사진 날만, `chart`는 Part 5 그래프 날만 넣고, 그 밖의 날은 키를 빼거나 `null`로 둔다.
 - `chart.series`는 1~3개, 각 `values`는 `labels`와 개수가 같은 숫자 배열.
 - `sources`: 실제 사실·통계를 쓴 날의 출처. 없으면 `[]`.
+
+## mine — 내 패턴 자산
+
+사용자가 대화에서 물어본 패턴. 하루에 한 파일이고, 같은 날 또 물어보면 그 파일의 `patterns`에 이어 붙인다. 앱의 '패턴' 탭(`#/patterns`)이 모든 날을 합쳐 한 목록으로 보여 준다.
+
+`index.json` 항목에는 그날 패턴 수 `count`가 더 있다: `{ "date": "2026-12-21", "title": "...", "count": 5 }`.
+
+```json
+{
+  "date": "2026-12-21",
+  "title": "Poverty 자막에서 — 이유·확장·비례·결과·눈에 띄는 점 패턴 5개",
+  "from": "영상 자막 'Part of what makes poverty so difficult to tackle'",
+  "patterns": [
+    {
+      "frame": "Part of what makes ___ so ___ (to V) is that ~",
+      "meaning": "~가 그렇게 ~한 이유 중 하나는 ~야",
+      "use": "Part 4 원인·이유, Part 1 업무가 힘든 점 · 이유를 하나 꺼내고 하나 더 붙일 때",
+      "tip": "...",
+      "more": ["..."],
+      "examples": [ { "tag": "SPA · Part 4 사회 이슈", "en": "...", "ko": "...", "key": "...", "more": ["..."] } ]
+    }
+  ],
+  "words": [ { "en": "poverty", "ko": "가난, 빈곤", "more": ["..."] } ],
+  "answer": { "label": "Part 4 · 사회 이슈", "question": { "en": "...", "ko": "..." }, "lines": [ { "en": "...", "ko": "...", "key": "..." } ] }
+}
+```
+
+- `title`: 그날 출발점과 패턴 수(한국어 40자 안팎). 같은 날 패턴을 더하면 제목과 `count`를 함께 고친다.
+- `from`(선택): 사용자가 가져온 자막·문장·질문.
+- `patterns`: `frame`(틀, `___`·`~`로 빈자리), `meaning`(뜻), `use`(선택, 언제 쓰나), `tip`(선택, 고득점 요령), `more`(선택), `examples`(SPA 예문 2~3개 + 회화 1개, 모두 `key`).
+- 같은 패턴은 한 번만 모은다. `frame`이 이미 다른 날에 있으면(대소문자·문장부호 무시) 검사가 실패한다. 새로 만들지 말고 그 패턴의 `examples`나 `more`에 더한다.
+- `words`(선택): 단어·표현 `{en, ko, more?}`. `answer`(선택): 그날 패턴을 엮은 모범 답변. `lines`의 `key`는 선택.

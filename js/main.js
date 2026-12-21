@@ -4,43 +4,53 @@
    #/                          home      오늘 콘텐츠, 연속 학습, 지난 학습
    #/<종류>/<날짜>             read      읽고 듣기
    #/<종류>/<날짜>/quiz        quiz      그날 빈칸 퀴즈
+   #/patterns                  patterns  내 패턴 자산(대화에서 모은 패턴 전체)
+   #/patterns/quiz             quiz      모은 패턴 전체 퀴즈
    #/review[/saved]            review    틀린 문장 · 저장한 문장
    #/review/<묶음>/quiz        quiz      복습 퀴즈
    #/settings                  settings  설정
 
    화면 모듈(views/*.js)의 모양: {
-     render(route, content),               content는 하루 콘텐츠가 필요한 화면에만 온다
+     render(route, content),               content는 하루 콘텐츠가 필요한 화면에만 온다(내 패턴 화면은 모든 날의 배열)
      actions?: { 이름(target) },            data-action="이름" 클릭
      forms?: { 이름(form) },                data-form="이름" 제출
      changes?: { 이름(input) },             data-change="이름" 값 바뀜
+     inputs?: { 이름(input) },              data-input="이름" 글자 칠 때마다
      onSetting?(name), onLinesChanged?(route), onClick?(event), onKey?(event)
    } */
 import { TYPES } from './types/index.js';
-import { refreshIndexes, indexesLoaded, loadDay, isDayLoaded } from './content.js';
+import { refreshIndexes, indexesLoaded, loadDay, isDayLoaded, loadAll, isAllLoaded } from './content.js';
 import * as store from './store.js';
 import * as speech from './speech.js';
 import { app, ICON, resetLines, lineFor, selectSeg, toast, updateBadge, applySettings, speakLines } from './ui.js';
 import { shortDate } from './util.js';
 import * as wordSheet from './word-sheet.js';
+import { fadeIn } from './motion.js';
 import home from './views/home.js';
 import read from './views/read.js';
 import quiz from './views/quiz.js';
 import review, { REVIEW_SETS } from './views/review.js';
 import settings from './views/settings.js';
+import patterns from './views/patterns.js';
 
-const VIEWS = { home, read, quiz, review, settings };
-const TOP_LEVEL = new Set(['home', 'review', 'settings']);
+const VIEWS = { home, read, quiz, review, settings, patterns };
+const TOP_LEVEL = new Set(['home', 'patterns', 'review', 'settings']);
+const TOP_LABELS = { home: '홈', patterns: '패턴', review: '복습', settings: '설정' };
 const topbar = document.getElementById('topbar');
 const tabbar = document.getElementById('tabbar');
 
 let route = { view: 'home', hash: '#/' };
 let renderId = 0;
-let topHash = '#/';                 // 공부 화면의 '뒤로'가 돌아갈 곳: 마지막으로 본 메뉴 화면
+let top = { view: 'home', hash: '#/' }; // 공부 화면의 '뒤로'가 돌아갈 곳: 마지막으로 본 메뉴 화면
 const scrollByHash = new Map();     // 메뉴 화면으로 돌아오면 보던 자리로
 
 function parseRoute(hash) {
   const [a = '', b = '', c = ''] = hash.replace(/^#\/?/, '').split('/');
   if (a === 'settings') return { view: 'settings', hash: '#/settings' };
+  if (a === 'patterns') {
+    if (b === 'quiz') return { view: 'quiz', bank: true, hash: '#/patterns/quiz' };
+    return { view: 'patterns', bank: true, hash: '#/patterns' };
+  }
   if (a === 'review') {
     const set = REVIEW_SETS[b] ? b : 'mistakes';
     if (c === 'quiz') return { view: 'quiz', set, hash: `#/review/${set}/quiz` };
@@ -55,18 +65,21 @@ function parseRoute(hash) {
 
 function backLink(next) {
   if (next.set) return { href: REVIEW_SETS[next.set].href, label: '복습' };
-  return { href: topHash, label: topHash === '#/' ? '홈' : topHash.startsWith('#/review') ? '복습' : '설정' };
+  if (next.bank) return { href: '#/patterns', label: '패턴' };
+  return { href: top.hash, label: TOP_LABELS[top.view] };
 }
 
 /* 화면 틀: 위쪽 막대, 아래쪽 메뉴, 종류 색. */
 function setChrome(next) {
   document.body.dataset.view = next.view;
-  if (next.type) app.dataset.type = next.type; else delete app.dataset.type;
+  const color = next.type ?? (next.bank ? 'mine' : null);
+  if (color) app.dataset.type = color; else delete app.dataset.type;
   if (TOP_LEVEL.has(next.view)) {
     topbar.innerHTML = '<a class="wordmark" href="#/">Daily English</a>';
   } else {
     const back = backLink(next);
-    const title = next.set ? `${REVIEW_SETS[next.set].label} 퀴즈` : `${TYPES[next.type].name} · ${shortDate(next.date)}`;
+    const title = next.set ? `${REVIEW_SETS[next.set].label} 퀴즈`
+      : next.bank ? '모은 패턴 전체 퀴즈' : `${TYPES[next.type].name} · ${shortDate(next.date)}`;
     topbar.innerHTML = `<a class="back" href="${back.href}">${ICON.back}<span>${back.label}</span></a><span class="topbar-title">${title}</span>`;
   }
   for (const link of tabbar.querySelectorAll('a')) {
@@ -95,14 +108,17 @@ async function render() {
   speech.stop();
   wordSheet.close();
   if (TOP_LEVEL.has(route.view)) scrollByHash.set(route.hash, window.scrollY);
-  if (TOP_LEVEL.has(next.view)) topHash = next.hash;
+  if (TOP_LEVEL.has(next.view)) top = next;
   route = next;
   setChrome(next);
 
   let content = null;
   try {
     if (next.view !== 'review' && next.view !== 'settings' && !indexesLoaded()) await refreshIndexes();
-    if (next.type) {
+    if (next.bank) {
+      if (!isAllLoaded('mine')) app.innerHTML = '<p class="status">불러오는 중…</p>';
+      content = await loadAll('mine');
+    } else if (next.type) {
       if (!isDayLoaded(next.type, next.date)) app.innerHTML = '<p class="status">불러오는 중…</p>';
       content = await loadDay(next.type, next.date);
     }
@@ -139,6 +155,15 @@ const shared = {
     applySettings();
     VIEWS[route.view].onSetting?.(name);
   },
+  /* 💡 더 알기 말풍선 여닫기 */
+  more(target) {
+    const box = document.getElementById(target.getAttribute('aria-controls'));
+    if (!box) return;
+    const open = box.hidden;
+    box.hidden = !open;
+    target.setAttribute('aria-expanded', String(open));
+    if (open) fadeIn(box);
+  },
   retry() { render(); },
 };
 
@@ -161,6 +186,11 @@ app.addEventListener('change', event => {
   if (name) VIEWS[route.view].changes?.[name]?.(event.target);
 });
 
+app.addEventListener('input', event => {
+  const name = event.target.dataset.input;
+  if (name) VIEWS[route.view].inputs?.[name]?.(event.target);
+});
+
 document.addEventListener('keydown', event => VIEWS[route.view].onKey?.(event));
 window.addEventListener('hashchange', render);
 
@@ -169,6 +199,10 @@ document.addEventListener('visibilitychange', async () => {
   if (document.visibilityState !== 'visible') return;
   try { await refreshIndexes(); } catch { return; }
   if (route.view === 'home') home.render(route, null, { quiet: true });
+  if (route.view === 'patterns') {
+    const shown = route;
+    try { const days = await loadAll('mine'); if (route === shown) patterns.render(route, days, { quiet: true }); } catch { /* 지금 목록을 그대로 둔다 */ }
+  }
 });
 
 /* 듣기를 쓸 수 있을 때만 듣기 버튼이 보인다(style.css의 .can-speak). 설정 화면은 목소리 목록을 다시 그린다. */

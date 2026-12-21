@@ -1,11 +1,11 @@
-/* 빈칸 퀴즈: 하루 콘텐츠(#/type/date/quiz) 또는 복습 묶음(#/review/<묶음>/quiz)의 문장으로 문제를 낸다.
+/* 빈칸 퀴즈: 하루 콘텐츠(#/type/date/quiz), 복습 묶음(#/review/<묶음>/quiz), 모은 패턴 전체(#/patterns/quiz)의 문장으로 문제를 낸다.
    틀린 문장은 복습의 '틀린 문장'에 모이고, 어디서든 다시 맞히면 빠진다. */
 import { TYPES } from '../types/index.js';
 import { uniqueQuizLines } from '../content.js';
 import * as store from '../store.js';
 import * as speech from '../speech.js';
 import { esc, shuffle, normalize, shortDate } from '../util.js';
-import { app, ICON, seg, studyTabs, lineHtml, remember, quizzable, updateBadge } from '../ui.js';
+import { app, ICON, seg, studyTabs, lineHtml, moreBox, remember, quizzable, updateBadge } from '../ui.js';
 import { animateIn, moveProgress, fadeIn, pulse, shake, countUp, motionOn } from '../motion.js';
 import { REVIEW_SETS } from './review.js';
 
@@ -14,18 +14,29 @@ const CHOICES = 4;
 let round = null;
 let last = { route: null, content: null };
 
-/* 문제를 낼 문장 묶음. items: [{ line, from }], keys: 오답 선택지로 쓸 표현들. */
+/* 문제를 낼 문장 묶음. items: [{ line, from }], keys: 오답 선택지로 쓸 표현들.
+   review: 점수를 남기지 않는 복습 묶음. showFrom: 문제마다 어느 날 문장인지 보여 준다. */
 function sourceFor(route, content) {
   if (route.set) {
     const set = REVIEW_SETS[route.set];
     const items = set.items().filter(item => quizzable(item.line)).map(({ line, from }) => ({ line, from }));
     const keys = [...store.mistakes(), ...store.savedLines()].map(item => item.line.key).filter(Boolean);
-    return { id: `review/${route.set}`, review: true, items, keys, back: set.href, backLabel: `${set.label} 목록`, perfect: set.perfect };
+    return { id: `review/${route.set}`, review: true, showFrom: true, items, keys, back: set.href, backLabel: `${set.label} 목록`, perfect: set.perfect };
+  }
+  if (route.bank) { // content: 내 패턴의 모든 날(최신부터)
+    const seen = new Set();
+    const items = content
+      .flatMap(day => uniqueQuizLines(TYPES.mine.quizLines(day)).map(line => ({ line, from: `mine/${day.date}` })))
+      .filter(item => !seen.has(item.line.en) && seen.add(item.line.en));
+    return {
+      id: 'mine/all', review: false, showFrom: true, items, keys: items.map(item => item.line.key),
+      back: '#/patterns', backLabel: '패턴 목록으로', perfect: '모두 맞혔어요. 모은 패턴이 이제 내 것이 됐어요.',
+    };
   }
   const id = `${route.type}/${route.date}`;
   const lines = uniqueQuizLines(TYPES[route.type].quizLines(content));
   return {
-    id, review: false, items: lines.map(line => ({ line, from: id })), keys: lines.map(line => line.key),
+    id, review: false, showFrom: false, items: lines.map(line => ({ line, from: id })), keys: lines.map(line => line.key),
     back: `#/${id}`, backLabel: '읽고 듣기로', perfect: '모두 맞혔어요. 내일 콘텐츠로 이어서 공부해요.',
   };
 }
@@ -82,6 +93,7 @@ function questionHtml() {
   const feedback = a ? `<div class="feedback" data-en="${esc(line.en)}" aria-live="polite">
       <p class="verdict ${a.ok ? 'ok' : 'no'}">${a.ok ? '정답이에요' : `정답은 <b lang="en">${esc(line.key)}</b>`}</p>
       ${a.ok ? '' : '<p class="verdict-note">틀린 문장에 담았어요. 복습에서 다시 풀 수 있어요.</p>'}
+      ${line.more?.length ? moreBox(line.more, { open: true }) : ''}
       <div class="feedback-actions">
         <button class="btn" type="button" data-action="say" data-speech>${ICON.speak}문장 듣기</button>
         <button class="btn save-toggle" type="button" data-action="save" aria-pressed="${store.isSaved(line.en)}">${ICON.star}저장</button>
@@ -95,7 +107,7 @@ function questionHtml() {
     </div>
     ${round.canChoose ? `<div class="quiz-mode">${seg({ name: 'quizMode', options: store.SETTINGS.quizMode.options, current: mode(), label: '문제 방식' })}</div>` : ''}
     <article class="q-card" data-from="${esc(from)}">
-      <p class="q-tag">${[round.source.review ? fromLabel(from) : '', line.tag ? esc(line.tag) : ''].filter(Boolean).join(' · ')}</p>
+      <p class="q-tag">${[round.source.showFrom ? fromLabel(from) : '', line.tag ? esc(line.tag) : ''].filter(Boolean).join(' · ')}</p>
       <p class="q-ko">${esc(line.ko)}</p>
       <p class="q-en" lang="en">${esc(line.en.slice(0, at))}${blank}${esc(line.en.slice(at + line.key.length))}</p>
       ${input}
@@ -191,9 +203,9 @@ export default {
     last = { route, content };
     const source = sourceFor(route, content);
     if (!round || round.source.id !== source.id || round.finished) round = newRound(source);
-    const head = route.set
-      ? `<h1 class="page-title">${REVIEW_SETS[route.set].label} 퀴즈</h1>`
-      : `<h1 class="sr-only">${TYPES[route.type].title} 빈칸 퀴즈</h1>${studyTabs(route, 'quiz')}`;
+    const head = route.set ? `<h1 class="page-title">${REVIEW_SETS[route.set].label} 퀴즈</h1>`
+      : route.bank ? '<h1 class="page-title">모은 패턴 전체 퀴즈</h1>'
+        : `<h1 class="sr-only">${TYPES[route.type].title} 빈칸 퀴즈</h1>${studyTabs(route, 'quiz')}`;
     app.innerHTML = `${head}<div id="quiz" class="quiz"></div>`;
     draw('enter');
   },

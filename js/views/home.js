@@ -1,5 +1,5 @@
-/* 홈: 오늘 날짜, 연속 학습, 오늘 콘텐츠 카드, 복습 안내, 지난 학습 목록. */
-import { TYPES, TYPE_IDS } from '../types/index.js';
+/* 홈: 오늘 날짜, 연속 학습, 오늘 콘텐츠 카드(매일 도착하는 종류만), 복습·내 패턴 안내, 지난 학습 목록. */
+import { TYPES, TYPE_IDS, DAILY_IDS } from '../types/index.js';
 import { entries, entry } from '../content.js';
 import * as store from '../store.js';
 import { esc, todayKey, longDate, shortDate, weekday } from '../util.js';
@@ -57,6 +57,15 @@ function reviewPrompt() {
     <span>틀린 문장 <b>${count}개</b>가 복습을 기다려요</span><span class="go">복습 퀴즈${ICON.next}</span></a>`;
 }
 
+/* 내 패턴 자산 바로 가기. 개수는 content/mine/index.json의 count를 더한 값. */
+function patternsPrompt() {
+  const list = entries('mine');
+  const count = list.reduce((sum, item) => sum + (Number(item.count) || 0), 0);
+  const text = count ? `내 패턴 자산 <b>${count}개</b> · 최근: ${esc(list[0].title)}` : '내 패턴 자산 · 대화에서 물어본 패턴이 여기 쌓여요';
+  return `<a class="patterns-prompt" href="#/patterns" data-type="mine" data-anim>
+    <span>${text}</span><span class="go">전체 보기${ICON.next}</span></a>`;
+}
+
 function archiveRows(today) {
   const rows = TYPE_IDS
     .filter(type => state.filter === 'all' || state.filter === type)
@@ -74,9 +83,9 @@ function archiveRows(today) {
 export default {
   render(route, content, { quiet = false } = {}) {
     const today = todayKey();
-    const arrived = TYPE_IDS.filter(type => entry(type, today)).length;
-    const message = arrived === TYPE_IDS.length ? '오늘의 보고 스크립트와 SPA 패턴이 모두 도착했어요.'
-      : arrived ? `오늘 콘텐츠 ${TYPE_IDS.length}편 중 ${arrived}편이 도착했어요.`
+    const arrived = DAILY_IDS.filter(type => entry(type, today)).length;
+    const message = arrived === DAILY_IDS.length ? '오늘의 보고 스크립트와 SPA 패턴이 모두 도착했어요.'
+      : arrived ? `오늘 콘텐츠 ${DAILY_IDS.length}편 중 ${arrived}편이 도착했어요.`
         : '오늘 콘텐츠는 매일 오전 6시쯤 도착해요.';
     const filters = [['all', '전체'], ...TYPE_IDS.map(type => [type, TYPES[type].name])];
 
@@ -86,8 +95,9 @@ export default {
         <p class="sub">${message}</p>
         ${streakHtml(today)}
       </section>
-      <div class="today">${TYPE_IDS.map(type => todayCard(type, today)).join('')}</div>
+      <div class="today">${DAILY_IDS.map(type => todayCard(type, today)).join('')}</div>
       ${reviewPrompt()}
+      ${patternsPrompt()}
       <section class="archive" data-anim>
         <div class="block-head">
           <h2>지난 학습</h2>

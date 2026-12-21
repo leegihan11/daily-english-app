@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 CONTENT = Path(__file__).resolve().parent.parent / "content"
-TYPES = ("report", "spa")
+TYPES = ("report", "spa", "mine")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 errors = []
@@ -28,6 +28,15 @@ def has_text(where, obj, field):
     return False
 
 
+def check_more(where, obj):
+    """선택 'more': 💡 더 알기 말풍선에 들어갈 짧은 설명 문자열 배열."""
+    if not isinstance(obj, dict) or "more" not in obj:
+        return
+    more = obj["more"]
+    if not isinstance(more, list) or not more or not all(isinstance(x, str) and x.strip() for x in more):
+        fail(where, "'more'는 비어 있지 않은 문자열 배열이어야 함")
+
+
 def check_pair(where, obj):
     """{"en", "ko"} 쌍."""
     if not isinstance(obj, dict):
@@ -35,6 +44,7 @@ def check_pair(where, obj):
         return
     has_text(where, obj, "en")
     has_text(where, obj, "ko")
+    check_more(where, obj)
 
 
 def check_line(where, obj, key_required=True):
@@ -44,6 +54,7 @@ def check_line(where, obj, key_required=True):
         return
     has_en = has_text(where, obj, "en")
     has_text(where, obj, "ko")
+    check_more(where, obj)
     if "key" not in obj or obj["key"] is None:
         if key_required:
             fail(where, "'key' 없음")
@@ -70,6 +81,7 @@ def check_report(where, doc):
         check_line(f"{where} script[{i}]", line)
     for i, pattern in enumerate(check_list(where, doc, "patterns"), 1):
         has_text(f"{where} patterns[{i}]", pattern, "frame")
+        check_more(f"{where} patterns[{i}]", pattern)
         check_line(f"{where} patterns[{i}].example", pattern.get("example") if isinstance(pattern, dict) else None)
     for i, word in enumerate(check_list(where, doc, "words"), 1):
         check_pair(f"{where} words[{i}]", word)
@@ -135,6 +147,51 @@ def check_spa(where, doc):
         has_text(f"{where} sources[{i}]", source, "url")
 
 
+frames_seen = {}  # 내 패턴: 정규화한 틀 → 처음 나온 곳. 같은 패턴은 한 번만 모은다
+
+
+def frame_key(frame):
+    return re.sub(r"[^a-z0-9]+", " ", frame.lower().replace("’", "'")).strip()
+
+
+def check_mine(where, doc):
+    if "from" in doc and not (isinstance(doc["from"], str) and doc["from"].strip()):
+        fail(where, "'from'은 비어 있지 않은 문자열이어야 함")
+    for i, pattern in enumerate(check_list(where, doc, "patterns"), 1):
+        at = f"{where} patterns[{i}]"
+        if not isinstance(pattern, dict):
+            fail(at, "객체가 아님")
+            continue
+        if has_text(at, pattern, "frame"):
+            key = frame_key(pattern["frame"])
+            if key in frames_seen:
+                fail(at, f"같은 패턴이 이미 {frames_seen[key]}에 있음 — 새로 만들지 말고 그 패턴에 예문을 더할 것")
+            else:
+                frames_seen[key] = at
+        has_text(at, pattern, "meaning")
+        for field in ("use", "tip"):
+            if field in pattern:
+                has_text(at, pattern, field)
+        check_more(at, pattern)
+        for j, example in enumerate(check_list(at, pattern, "examples"), 1):
+            check_line(f"{at}.examples[{j}]", example)
+    if doc.get("words") is not None:
+        for i, word in enumerate(check_list(where, doc, "words"), 1):
+            check_pair(f"{where} words[{i}]", word)
+    answer = doc.get("answer")
+    if answer is not None:
+        if not isinstance(answer, dict):
+            fail(where, "'answer'는 객체여야 함")
+            return
+        has_text(f"{where} answer", answer, "label")
+        check_pair(f"{where} answer.question", answer.get("question"))
+        for i, line in enumerate(check_list(f"{where} answer", answer, "lines"), 1):
+            check_line(f"{where} answer.lines[{i}]", line, key_required=False)
+
+
+CHECKS = {"report": check_report, "spa": check_spa, "mine": check_mine}
+
+
 def load(path):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -173,7 +230,9 @@ def check_type(kind):
             fail(file_where, "'date'가 파일 이름과 다름")
         if has_text(file_where, doc, "title") and doc["title"] != entry.get("title"):
             fail(file_where, "'title'이 index.json의 title과 다름")
-        (check_report if kind == "report" else check_spa)(file_where, doc)
+        CHECKS[kind](file_where, doc)
+        if kind == "mine" and entry.get("count") != len(doc.get("patterns") or []):
+            fail(where, f"{entry['date']}의 'count'가 그날 patterns 개수({len(doc.get('patterns') or [])})와 다름")
     listed = {f"{d}.json" for d in dates}
     for path in folder.glob("*.json"):
         if path.name != "index.json" and path.name not in listed:

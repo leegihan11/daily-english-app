@@ -34,6 +34,10 @@ export async function loadDay(type, date) {
   return days.get(id);
 }
 
+/** 그 종류의 하루 콘텐츠 전부, 최신 날짜부터(내 패턴 전체 목록·전체 퀴즈). */
+export const loadAll = type => Promise.all(indexes[type].map(item => loadDay(type, item.date)));
+export const isAllLoaded = type => indexes[type].every(item => isDayLoaded(type, item.date));
+
 /** 목록에서 바로 앞뒤 날짜. older는 하루 전 쪽, newer는 하루 뒤 쪽. */
 export function neighbors(type, date) {
   const list = indexes[type];

@@ -1,6 +1,6 @@
 /* 상무님 보고 스크립트 (content/report). 형식은 content/README.md의 report. */
 import { esc } from '../util.js';
-import { lineHtml, pairHtml, block } from '../ui.js';
+import { lineHtml, pairHtml, moreHtml, block } from '../ui.js';
 
 export default {
   id: 'report',
@@ -13,6 +13,7 @@ export default {
     const patterns = c.patterns.map(p => `<li class="pattern">
         <p class="frame" lang="en">${esc(p.frame)}</p>
         ${p.use ? `<p class="use">${esc(p.use)}</p>` : ''}
+        ${moreHtml(p)}
         ${lineHtml(p.example, { tag: 'div', cls: 'ex' })}
       </li>`).join('');
     const qa = c.qa.map(x => `<li class="qa">

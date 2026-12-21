@@ -1,4 +1,4 @@
-/* 여러 화면이 함께 쓰는 조각: 아이콘, 문장 한 줄, 세그먼트 버튼, 탭, 알림, 듣기 연결. */
+/* 여러 화면이 함께 쓰는 조각: 아이콘, 문장 한 줄, 더 알기 말풍선, 세그먼트 버튼, 탭, 알림, 듣기 연결. */
 import { esc, sentences } from './util.js';
 import * as store from './store.js';
 import * as speech from './speech.js';
@@ -19,6 +19,7 @@ export const ICON = {
   close: svg('<path d="M7 7l10 10M17 7 7 17"/>', 18),
   play: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',
   stop: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor"/></svg>',
+  bulb: svg('<path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 0-3.7 10.7c.7.6 1.2 1.4 1.2 2.3h5c0-.9.5-1.7 1.2-2.3A6 6 0 0 0 12 3z"/>'),
 };
 
 /* ---------- 문장 ---------- */
@@ -38,6 +39,26 @@ export function marked(line) {
   return `${esc(line.en.slice(0, at))}<mark>${esc(line.key)}</mark>${esc(line.en.slice(at + line.key.length))}`;
 }
 
+/* ---------- 더 알기 ----------
+   콘텐츠의 more(짧은 설명 배열: 발음, 뉘앙스, 비슷한 표현, 흔한 실수 등)는 '💡 더 알면 좋은 것' 칩으로 여닫는 말풍선이 된다.
+   칩은 설명 글(뜻) 바로 아래에 두어 영어 문장 폭을 줄이지 않고, 말풍선 꼬리가 칩을 가리킨다. 여닫기는 main.js의 공통 동작 'more'. */
+
+let moreCount = 0;
+
+/** 칩 + 접힌 말풍선. more가 없으면 빈 문자열. */
+export function moreHtml(item) {
+  if (!Array.isArray(item?.more) || !item.more.length) return '';
+  const id = `more-${++moreCount}`;
+  return `<button class="more-chip" type="button" data-action="more" aria-expanded="false" aria-controls="${id}">${ICON.bulb}<span>더 알면 좋은 것</span><span class="more-count">${item.more.length}</span></button>
+    ${moreBox(item.more, { id })}`;
+}
+
+/** 더 알기 말풍선. open이면 칩 없이 처음부터 펼친 상자(퀴즈 정답 뒤)이고 제목을 단다. */
+export const moreBox = (notes, { id = '', open = false } = {}) => `<div class="more${open ? ' open' : ''}"${id ? ` id="${id}"` : ''}${open ? '' : ' hidden'}>
+    ${open ? `<p class="more-head">${ICON.bulb}더 알면 좋은 것</p>` : ''}
+    <ul class="more-list">${notes.map(note => `<li>${esc(note)}</li>`).join('')}</ul>
+  </div>`;
+
 export const sayButton = () => `<button class="icon-btn say" type="button" data-action="say" data-speech aria-label="문장 듣기">${ICON.speak}</button>`;
 export const saveButton = en => `<button class="icon-btn save" type="button" data-action="save" aria-pressed="${store.isSaved(en)}" aria-label="복습할 문장으로 저장">${ICON.star}</button>`;
 
@@ -52,7 +73,7 @@ export function lineHtml(line, { tag = 'li', cls = '', extra = '', from = '' } =
     <div class="line-main"><p class="en" lang="en">${marked(line)}</p>
       <div class="line-tools">${sayButton()}${quizzable(line) ? saveButton(line.en) : ''}</div></div>
     <p class="ko">${esc(line.ko)}</p>
-    ${line.note ? `<p class="line-note">${esc(line.note)}</p>` : ''}${extra}
+    ${line.note ? `<p class="line-note">${esc(line.note)}</p>` : ''}${moreHtml(line)}${extra}
   </${tag}>`;
 }
 
@@ -60,7 +81,7 @@ export function lineHtml(line, { tag = 'li', cls = '', extra = '', from = '' } =
 export function pairHtml(pair, { koFirst = false } = {}) {
   const en = `<div class="line-main"><p class="en" lang="en">${esc(pair.en)}</p><div class="line-tools">${sayButton()}</div></div>`;
   const ko = `<p class="ko">${esc(pair.ko)}</p>`;
-  return `<li class="line pair" data-en="${esc(pair.en)}">${koFirst ? ko + en : en + ko}</li>`;
+  return `<li class="line pair" data-en="${esc(pair.en)}">${koFirst ? ko + en : en + ko}${moreHtml(pair)}</li>`;
 }
 
 /* ---------- 묶음·선택 ---------- */
