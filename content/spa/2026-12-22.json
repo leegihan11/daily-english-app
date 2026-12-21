@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-22",
+  "title": "Day 21 · Part 4 찬반 — 서울 도심 출퇴근 시간 혼잡통행료",
+  "day": 21,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 자기 평가",
+      "en": "My coworkers would probably say I’m the one who keeps our meetings moving, since I can’t stand ending an hour-long discussion without clear next steps.",
+      "ko": "동료들은 아마 제가 회의가 늘어지지 않게 끌고 가는 사람이라고 할 거예요. 한 시간이나 얘기해 놓고 다음에 할 일도 안 정하고 끝나는 걸 못 참거든요.",
+      "key": "keeps our meetings moving",
+      "frame": "keep + 대상 + -ing (계속 ~하게 하다)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "Posting every team’s progress on a shared dashboard would keep everyone moving in the same direction without endless status meetings.",
+          "ko": "팀별 진행 상황을 공유 대시보드에 올려 두면, 끝없는 진행 점검 회의 없이도 모두가 같은 방향으로 움직일 수 있을 거예요.",
+          "key": "keep everyone moving in the same direction"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The coach in the red cap seems to be keeping the kids running laps, and given the soccer balls nearby, they’re probably warming up.",
+          "ko": "빨간 모자를 쓴 코치가 아이들에게 운동장을 계속 돌게 하는 것 같아요. 옆에 축구공이 있는 걸 보니 아마 몸을 푸는 중일 거예요.",
+          "key": "keeping the kids running laps"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "When a storm knocked out power at our Gwangju plant, backup generators kept the main production line running, so we didn’t miss a single shipment.",
+          "ko": "폭풍으로 광주 공장에 전기가 나갔을 때 비상 발전기 덕분에 주 생산 라인이 계속 돌아가서, 출하를 한 건도 놓치지 않았어요.",
+          "key": "kept the main production line running"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 건강 관리",
+      "en": "My smartwatch reminds me to get up and stretch every hour, which has done wonders for the back pain I used to get from sitting all day.",
+      "ko": "스마트워치가 한 시간마다 일어나서 스트레칭하라고 알려 주는데, 덕분에 하루 종일 앉아 있느라 생기던 허리 통증이 정말 많이 좋아졌어요.",
+      "key": "reminds me to get up and stretch",
+      "frame": "remind + 사람 + to 동사 (~하라고 일깨워 주다)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책 — 환경",
+          "en": "Putting recycling bins right next to the printers would remind people to recycle paper instead of tossing it in the trash.",
+          "ko": "프린터 바로 옆에 재활용함을 두면, 사람들이 종이를 그냥 쓰레기통에 버리지 않고 재활용할 생각을 하게 될 거예요.",
+          "key": "remind people to recycle paper"
+        },
+        {
+          "tag": "Part 5 · 배경 사진",
+          "en": "The sign by the entrance reminds visitors to take off their shoes, and given the low tables, this looks like a traditional Korean restaurant.",
+          "ko": "입구 옆 안내판에 신발을 벗으라고 쓰여 있고 좌식 테이블이 놓인 걸 보니, 전통 한식당 같아요.",
+          "key": "reminds visitors to take off their shoes"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "Before my first business trip to India, my manager reminded me to pack a travel adapter, and that tip turned out to be a lifesaver.",
+          "ko": "첫 인도 출장 전에 팀장님이 여행용 플러그 어댑터를 꼭 챙기라고 하셨는데, 그 조언이 정말 큰 도움이 됐어요.",
+          "key": "reminded me to pack a travel adapter"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 이야기형 요약 — 1인칭 화자",
+      "en": "The speaker almost turned down a job offer in Dubai, but his mentor persuaded him to give it a try, and that move ended up shaping his whole career.",
+      "ko": "화자는 두바이 일자리 제안을 거절할 뻔했지만 멘토가 한번 해 보라고 설득했고, 그 선택이 결국 그의 커리어 방향을 좌우했어요.",
+      "key": "persuaded him to give it a try",
+      "frame": "persuade + 사람 + to 동사 (설득해서 ~하게 하다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 운동 — 현재완료",
+          "en": "A coworker persuaded me to participate in a 10K charity run last spring, and I’ve been running three times a week ever since.",
+          "ko": "작년 봄에 동료가 10km 자선 달리기 대회에 나가 보라고 설득했는데, 그 뒤로 일주일에 세 번씩 달리고 있어요.",
+          "key": "persuaded me to participate in a 10K charity run"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 건강",
+          "en": "The best way to persuade workers to take the stairs is to make stairwells bright and pleasant, not to plaster them with health posters.",
+          "ko": "직원들이 계단을 이용하게 하는 가장 좋은 방법은 계단에 건강 포스터를 잔뜩 붙이는 게 아니라 계단을 밝고 쾌적하게 만드는 거예요.",
+          "key": "persuade workers to take the stairs"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "If the free two-year warranty doesn’t persuade you to buy it today, our 20% holiday discount definitely will.",
+          "ko": "2년 무상 보증으로도 오늘 사실 마음이 안 생기신다면, 20% 연말 할인이 확실히 마음을 움직일 거예요.",
+          "key": "persuade you to buy it today"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · Check-up",
+      "en": "According to the passage, the company had every new hire spend their first week talking with real customers on the sales floor.",
+      "ko": "지문에 따르면, 그 회사는 신입 사원 모두에게 첫 주를 매장에서 실제 고객과 이야기하며 보내게 했어요.",
+      "key": "had every new hire spend their first week talking with real customers",
+      "frame": "have + 사람 + 동사원형 (~에게 ~하게 하다, 시키다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 경험 — 과거",
+          "en": "Last month, my manager had me brief the sales team on the new model’s key features, since I’d worked on its design.",
+          "ko": "지난달에 팀장님이 저한테 영업팀에 신모델의 핵심 기능을 설명하라고 하셨어요. 제가 디자인 작업을 했었거든요.",
+          "key": "had me brief the sales team"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 고객 서비스",
+          "en": "Instead of only reading survey scores, companies should have their executives answer customer calls for a day each year.",
+          "ko": "회사는 설문 점수만 볼 게 아니라, 임원들이 1년에 하루씩 직접 고객 전화를 받게 해야 해요.",
+          "key": "have their executives answer customer calls"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The woman in the apron seems to be having the kids decorate cookies, since she’s handing out piping bags and showing them how.",
+          "ko": "앞치마를 두른 여자가 아이들에게 쿠키를 꾸미게 하고 있는 것 같아요. 짤주머니를 나눠 주면서 방법을 보여 주고 있거든요.",
+          "key": "having the kids decorate cookies"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 찬반 근거",
+      "en": "Charging drivers at rush hour would encourage more commuters to take the subway, which would make the roads far less crowded for buses and delivery trucks.",
+      "ko": "출퇴근 시간에 차량에 요금을 받으면 지하철을 타는 사람이 늘 테고, 그러면 버스와 배송 트럭이 다니는 도로가 훨씬 덜 막힐 거예요.",
+      "key": "encourage more commuters to take the subway",
+      "frame": "encourage + 사람 + to 동사 (~하도록 이끌다·권하다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 생활",
+          "en": "My company encourages every engineer to participate in at least one overseas trade show a year, and it pays for the whole trip.",
+          "ko": "저희 회사는 엔지니어 모두에게 1년에 한 번 이상 해외 전시회에 참가하라고 권하고, 출장비도 전부 대 줘요.",
+          "key": "encourages every engineer to participate in at least one overseas trade show"
+        },
+        {
+          "tag": "Part 2 · 요약 — 과거",
+          "en": "According to the passage, the city encouraged residents to plant gardens on their rooftops by offering them a small tax break.",
+          "ko": "지문에 따르면, 시는 세금을 조금 깎아 주는 방법으로 주민들이 옥상에 정원을 가꾸도록 이끌었어요.",
+          "key": "encouraged residents to plant gardens on their rooftops"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 현재완료",
+          "en": "Seeing how patiently my mentor guided me through my first year has encouraged me to sign up as a mentor myself.",
+          "ko": "첫해 내내 멘토가 저를 얼마나 참을성 있게 이끌어 줬는지 겪어 보니, 저도 멘토로 지원하게 됐어요.",
+          "key": "has encouraged me to sign up as a mentor"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "I’ll admit the fee would hurt delivery drivers, but the city could offer them a discount, and they’d still come out ahead thanks to emptier roads.",
+      "ko": "요금이 배송 기사들에게 부담이 된다는 건 인정해요. 하지만 시가 할인을 해 줄 수 있고, 도로가 한산해지는 덕분에 그분들도 결국 이득을 볼 거예요.",
+      "key": "offer them a discount",
+      "frame": "offer + 사람 + 사물 (4형식: ~에게 ~를 제공하다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 복지 — 현재완료",
+          "en": "My company offers new parents two extra weeks of paid leave, which is one of the main reasons I’ve stayed there for eight years.",
+          "ko": "저희 회사는 부모가 된 직원에게 유급 휴가를 2주 더 주는데, 그게 제가 8년째 다니고 있는 큰 이유 중 하나예요.",
+          "key": "offers new parents two extra weeks of paid leave"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "Today only, we’re offering new members free delivery for a whole year and 10% off their first order.",
+          "ko": "오늘 하루만 신규 회원께 1년 무료 배송에 첫 주문 10% 할인까지 드려요.",
+          "key": "offering new members free delivery for a whole year and 10% off their first order"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 과거",
+          "en": "When the young engineer fixed a machine nobody else could repair, the factory owner offered him a full-time job on the spot.",
+          "ko": "젊은 엔지니어가 아무도 못 고치던 기계를 고치자, 공장 주인은 그 자리에서 정규직 자리를 제안했어요.",
+          "key": "offered him a full-time job"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 인물 사진 — 세부 묘사",
+      "en": "I also notice a man at the end of the table checking his watch, which suggests the meeting might be running long.",
+      "ko": "테이블 끝에 앉은 남자가 시계를 보고 있는 것도 눈에 띄어요. 회의가 길어지고 있는 건지도 몰라요.",
+      "key": "notice a man at the end of the table checking his watch",
+      "frame": "notice + 대상 + -ing (~가 ~하는 게 눈에 띄다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "On the subway these days, I often notice people my age reading paper books again, which I find kind of refreshing.",
+          "ko": "요즘 지하철에서 제 또래들이 다시 종이책을 읽는 모습이 자주 눈에 띄는데, 왠지 신선하게 느껴져요.",
+          "key": "notice people my age reading paper books"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "Last year, I noticed a new team member staying late every night, so I asked him to flag problems early instead of struggling alone.",
+          "ko": "작년에 새로 온 팀원이 매일 밤늦게까지 남아 있는 게 눈에 띄어서, 혼자 끙끙대지 말고 문제가 생기면 일찍 알려 달라고 했어요.",
+          "key": "noticed a new team member staying late every night"
+        },
+        {
+          "tag": "Part 4 · 원인·이유 — 지인 예시",
+          "en": "My sister, who teaches middle school, has noticed more and more students struggling to focus for even ten minutes, and she blames short-form videos.",
+          "ko": "중학교 교사인 제 여동생은 10분도 집중 못 하는 학생이 점점 늘고 있다면서, 짧은 영상을 원인으로 꼽아요.",
+          "key": "has noticed more and more students struggling to focus"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 첫 문장",
+      "en": "This bar graph gives us a clear picture of how many hours a week office workers spend exercising, broken down by age group.",
+      "ko": "이 막대그래프는 직장인들이 일주일에 몇 시간 운동하는지를 연령대별로 나눠 한눈에 보여 줘요.",
+      "key": "gives us a clear picture",
+      "frame": "give + 사람 + 사물 (4형식: ~에게 ~를 주다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 여가",
+          "en": "Playing futsal with my college friends on Saturday mornings gives me a chance to clear my head after a long week.",
+          "ko": "토요일 아침마다 대학 친구들과 풋살을 하면, 긴 한 주를 보내고 머리를 식힐 수 있어요.",
+          "key": "gives me a chance to clear my head"
+        },
+        {
+          "tag": "Part 4 · 장점",
+          "en": "Rotating new employees through three departments gives them a much better sense of how the whole company works.",
+          "ko": "신입 사원을 세 부서에 돌아가며 배치하면, 회사 전체가 어떻게 돌아가는지 훨씬 잘 알게 돼요.",
+          "key": "gives them a much better sense"
+        },
+        {
+          "tag": "Part 2 · 요약 — 과거",
+          "en": "According to the passage, the summer internship gave the speaker her first real taste of working at a global company.",
+          "ko": "지문에 따르면, 화자는 그 여름 인턴십에서 글로벌 기업에서 일하는 걸 처음으로 제대로 맛봤어요.",
+          "key": "gave the speaker her first real taste"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 두 조각 질문의 두 번째 답",
+      "en": "As for who’d be hit hardest, I’d say delivery drivers, since they can’t take the subway, and a daily fee could easily cost them over 100,000 won a month.",
+      "ko": "누가 가장 큰 타격을 받을지는, 배송 기사들이라고 봐요. 지하철로 갈아탈 수도 없고, 매일 요금을 내면 한 달에 10만 원은 쉽게 넘을 테니까요.",
+      "key": "cost them over 100,000 won a month",
+      "frame": "cost + 사람 + 대가(돈·시간·잃은 것) (4형식: ~에게 ~를 치르게/잃게 하다) · As for ~ = 두 번째 질문으로 넘어가는 말",
+      "examples": [
+        {
+          "tag": "Part 1 · 두 조각 질문 — 단점",
+          "en": "As for the downside, my two-hour daily commute costs me about ten hours a week that I could spend with my family.",
+          "ko": "단점을 말하자면, 하루 두 시간 걸리는 출퇴근 때문에 가족과 보낼 수 있는 시간을 일주일에 10시간쯤 잃어요.",
+          "key": "costs me about ten hours a week"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "Missing a single email from a client once cost my team a three-million-dollar order, so now I have alerts set up for key clients’ emails.",
+          "ko": "예전에 고객 메일 한 통을 놓쳐서 저희 팀이 300만 달러짜리 주문을 날린 적이 있어요. 그래서 지금은 주요 고객 메일에 알림을 걸어 둬요.",
+          "key": "cost my team a three-million-dollar order"
+        },
+        {
+          "tag": "Part 4 · 찬반 근거",
+          "en": "Cutting corners on safety might save money in the short term, but it can cost a company its reputation overnight.",
+          "ko": "안전 기준을 대충 넘기면 당장은 돈을 아낄 수 있겠지만, 회사의 평판은 하룻밤 새 무너질 수 있어요.",
+          "key": "cost a company its reputation"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 결론",
+      "en": "In short, a rush-hour fee would make downtown Seoul much easier to get around for everyone, even the people who pay it.",
+      "ko": "한마디로, 출퇴근 시간 요금 하나로 서울 도심은 모두에게 훨씬 다니기 편한 곳이 될 거예요. 요금을 내는 사람들에게도요.",
+      "key": "make downtown Seoul much easier to get around",
+      "frame": "make + 대상 + 형용사(비교급) + to 동사 (대상 = to 동사의 목적어)",
+      "examples": [
+        {
+          "tag": "Part 1 · 결론 — 업무 도구 — 현재완료",
+          "en": "All in all, that scheduling app has made my workload much easier to manage, especially during the busy year-end season.",
+          "ko": "결국 그 일정 관리 앱 덕분에, 특히 바쁜 연말에 업무량을 훨씬 수월하게 관리하게 됐어요.",
+          "key": "has made my workload much easier to manage"
+        },
+        {
+          "tag": "Part 5 · 사진 2장 선호 — 결론",
+          "en": "So overall, the bigger windows and the park view would make the apartment in Picture B far more pleasant to live in.",
+          "ko": "그래서 종합하면, 더 큰 창과 공원 전망 덕분에 B 사진 속 아파트가 살기에 훨씬 쾌적할 것 같아요.",
+          "key": "make the apartment in Picture B far more pleasant to live in"
+        },
+        {
+          "tag": "Part 4 · 결론 — 건강",
+          "en": "Ultimately, clearer labels on packaged food would make healthy choices much easier to spot for busy office workers.",
+          "ko": "결국 가공식품 표시를 더 알아보기 쉽게 바꾸면, 바쁜 직장인들도 건강한 선택지를 훨씬 쉽게 찾을 수 있을 거예요.",
+          "key": "make healthy choices much easier to spot"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 4 · 찬반",
+    "scope": "Part 4 의견 · 두 조각 찬반 질문(찬반 + 가장 큰 영향을 받을 사람) · 전체 답변 — 오늘 문장 ⑤·⑥·⑨·⑩이 들어 있어요.",
+    "question": {
+      "en": "Some cities charge drivers a fee to enter the city center during rush hour. Do you think Seoul should do the same? And who do you think would be affected the most?",
+      "ko": "일부 도시는 출퇴근 시간에 도심으로 들어오는 차량에 요금을 받습니다. 서울도 그렇게 해야 한다고 생각하나요? 그리고 누가 가장 큰 영향을 받을 거라고 보나요?"
+    },
+    "lines": [
+      {
+        "en": "I’m strongly in favor of a rush-hour fee for downtown Seoul.",
+        "ko": "저는 서울 도심에 출퇴근 시간 요금을 받는 데 적극 찬성해요."
+      },
+      {
+        "en": "First, it would encourage more commuters to take the subway, making the roads far less crowded.",
+        "ko": "첫째, 지하철을 타는 사람이 늘어서 도로가 훨씬 덜 막힐 거예요.",
+        "key": "encourage more commuters to take the subway"
+      },
+      {
+        "en": "Second, the revenue could fund better transit.",
+        "ko": "둘째, 그 수입으로 대중교통을 더 좋게 만들 수 있어요."
+      },
+      {
+        "en": "In its first year, New York’s congestion toll cut traffic into Manhattan’s business district by 11 percent and raised over 550 million dollars.",
+        "ko": "실제로 뉴욕의 혼잡통행료는 시행 첫해에 맨해튼 업무 지구로 들어오는 차량을 11% 줄였고, 5억 5천만 달러가 넘는 돈을 거둬들였어요."
+      },
+      {
+        "en": "As for who’d be hit hardest, I’d say delivery drivers, since they can’t take the subway, and a daily fee could easily cost them over 100,000 won a month.",
+        "ko": "가장 큰 타격을 받을 사람은 배송 기사들이라고 봐요. 지하철로 갈아탈 수도 없고, 매일 요금을 내면 한 달에 10만 원은 쉽게 넘을 테니까요.",
+        "key": "cost them over 100,000 won a month"
+      },
+      {
+        "en": "I’ll admit that’s a real burden, but the city could offer them a discount, and they’d still come out ahead thanks to emptier roads.",
+        "ko": "큰 부담인 건 인정해요. 하지만 시가 할인을 해 줄 수 있고, 도로가 한산해지는 덕분에 그분들도 결국 이득을 볼 거예요.",
+        "key": "offer them a discount"
+      },
+      {
+        "en": "In short, the fee would make downtown Seoul much easier to get around, even for those who pay it.",
+        "ko": "한마디로, 이 요금 하나로 서울 도심은 훨씬 다니기 편한 곳이 될 거예요. 요금을 내는 사람들에게도요.",
+        "key": "make downtown Seoul much easier to get around"
+      }
+    ],
+    "flow": "주장 → 근거 1(지하철 이용↑·도로 한산) → 근거 2(대중교통 재원) → 예시(뉴욕 첫해 11%↓·5.5억 달러) → 두 번째 질문(배송 기사: 지하철 불가·월 10만 원) + 반론 인정 → 재반박(할인·빈 도로) → 결론"
+  },
+  "sources": [
+    {
+      "title": "Governor Hochul: congestion pricing first anniversary — 11% less traffic, over $550M net revenue (2026-01-05)",
+      "url": "https://www.governor.ny.gov/news/less-traffic-better-transit-its-first-anniversary-governor-hochul-celebrates-transformational"
+    },
+    {
+      "title": "amNY: Congestion pricing's first year — 27 million fewer vehicles (2026-01-05)",
+      "url": "https://www.amny.com/news/congestion-pricing-27-million-fewer-vehicles"
+    }
+  ]
+}
