@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "title": "Poverty 자막 패턴 5개 + come up with / come up",
+  "title": "Poverty 자막 패턴 5개 + come up (with) + in cases where",
   "from": "영상 자막 'Part of what makes poverty so difficult to tackle' + 기억나던 'What I … stand out the most is …'",
   "patterns": [
     {
@@ -271,6 +271,46 @@
           "en": "Your name came up at lunch today. All good things, don't worry.",
           "ko": "오늘 점심때 네 얘기 나왔어. 다 좋은 얘기니까 걱정 마.",
           "key": "Your name came up"
+        }
+      ]
+    },
+    {
+      "frame": "in cases where + 주어 + 동사",
+      "meaning": "~인 경우에(는)",
+      "use": "Part 4 의견 · 조건을 달아 균형 있게 말할 때('~인 경우엔 괜찮지만…'), 보고에서 예외 상황을 말할 때",
+      "tip": "Part 4에서 한쪽 편만 들지 말고 'A makes sense in cases where ~, but ~'처럼 조건을 달면 논리적이고 성숙한 답으로 들려요.",
+      "more": [
+        "in case(~할 경우에 대비해)와 완전히 달라요: Take an umbrella in case it rains.(비 올지 모르니 챙겨) — '비가 오면'이 아니에요.",
+        "조금 격식 있는 말이에요. 회화에서는 보통 if나 when으로 충분하고, 대화에서 자주 쓰는 사촌은 In that case(그렇다면)예요.",
+        "비슷한 말: in situations where ~, in some cases(어떤 경우엔). 경우가 하나면 in a case where보다 if가 자연스러워요."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 4 의견 — 재택근무",
+          "en": "Remote work makes sense in cases where the job doesn't require face-to-face meetings.",
+          "ko": "대면 회의가 필요 없는 일이라면 재택근무도 괜찮다고 봐요.",
+          "key": "in cases where the job doesn't require"
+        },
+        {
+          "tag": "SPA · Part 4 의견 — AI·자동화",
+          "en": "In cases where safety is involved, I think a person should always make the final decision.",
+          "ko": "안전이 걸린 경우에는 항상 사람이 최종 결정을 해야 한다고 생각해요.",
+          "key": "In cases where safety is involved"
+        },
+        {
+          "tag": "SPA · Part 1 업무",
+          "en": "In cases where a supplier misses a deadline, I'm the one who has to explain it to the production team.",
+          "ko": "공급업체가 납기를 못 맞추는 경우에는 제가 생산팀에 설명해야 해요.",
+          "key": "In cases where a supplier misses a deadline"
+        },
+        {
+          "tag": "회화 · 사촌 표현 In that case",
+          "en": "The restaurant is fully booked? In that case, let's just order in.",
+          "ko": "식당 예약이 꽉 찼다고? 그럼 그냥 배달시키자.",
+          "key": "In that case",
+          "more": [
+            "order in: (음식을) 배달시키다. eat out(외식하다)의 반대예요."
+          ]
         }
       ]
     }
