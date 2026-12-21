@@ -318,6 +318,24 @@
     {
       "en": "stand out",
       "ko": "눈에 띄다, 돋보이다"
+    },
+    {
+      "en": "bring up (a topic / an issue)",
+      "ko": "(얘기·문제를) 꺼내다 · be brought up in ~ = ~에서 자라다 · (화면에 자료를) 띄우다",
+      "more": [
+        "대명사는 가운데에 와요: bring it up ✓ / bring up it ✗. 사람에게 꺼낼 땐 with: I'll bring it up with my manager.",
+        "come up과 짝이에요: 사람이 bring up(꺼내다) → 얘기가 come up(나오다). I didn't bring it up. It just came up.",
+        "mention은 슬쩍 언급, bring up은 얘기하려고 꺼냄, raise는 격식(보고·회의: I'd like to raise one concern)."
+      ]
+    },
+    {
+      "en": "expertise in ~",
+      "ko": "~에 대한 전문 지식·기술, 전문성 (셀 수 없는 명사)",
+      "more": [
+        "발음은 '엑스퍼-티-즈', 강세가 뒤 TEEZ에 와요. 사람인 expert(엑-스퍼트)는 강세가 앞이에요.",
+        "gain / build / have / lack expertise in + 분야. 분야로 쓸 땐 'digital twin technology'나 'digital twins'가 자연스러워요. an expertise ✗, expertises ✗",
+        "experience(해 본 경험) vs expertise(그 결과 생긴 전문성). 겸손하게 말하려면 'hands-on experience with ~'가 안전해요."
+      ]
     }
   ],
   "answer": {
