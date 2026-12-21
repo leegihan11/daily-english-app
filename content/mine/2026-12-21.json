@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "title": "Poverty 자막에서 — 이유·확장·비례·결과·눈에 띄는 점 패턴 5개",
+  "title": "Poverty 자막 패턴 5개 + come up with (생각해 내다)",
   "from": "영상 자막 'Part of what makes poverty so difficult to tackle' + 기억나던 'What I … stand out the most is …'",
   "patterns": [
     {
@@ -181,6 +181,49 @@
           "key": "What I think stands out the most"
         }
       ]
+    },
+    {
+      "frame": "come up with ___ (an idea / a way to V / a plan)",
+      "meaning": "(고민 끝에 아이디어·방법·계획·답을) 생각해 내다, 내놓다, 마련하다",
+      "use": "Part 1·3 경험(내가 해결한 일), Part 4 해결책 · 문제를 어떻게 풀었는지, 풀어야 하는지 말할 때",
+      "tip": "'come up with a way to + 동사원형'을 한 덩어리로 외워 두세요. 뒤에 어떤 동사든 붙여 문장을 늘릴 수 있어요. 과거 경험에서 'I came up with ~'로 내가 한 일을 구체적으로 말하면 문제 해결 능력이 드러나서 점수에 좋아요.",
+      "more": [
+        "발음: come의 m이 up에 붙어 '커멉윋'처럼 이어지고, 강세는 up에 와요 (come UP with).",
+        "think of와 차이: think of는 머리에 떠오르는 것, come up with는 고민해서 결과물을 내놓는 것이에요. 그래서 돈에도 써요: come up with the money(돈을 마련하다).",
+        "흔한 실수: with를 빼먹으면 안 돼요 (come up an idea ✗). come up만 쓰면 뜻이 달라져요: Something came up.(일이 좀 생겼어) / It came up in the meeting.(회의에서 그 얘기가 나왔어)"
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 업무 — 과거",
+          "en": "Last year, my team came up with a way to cut our packaging costs by about 15 percent.",
+          "ko": "작년에 저희 팀이 포장 비용을 15% 정도 줄이는 방법을 생각해 냈어요.",
+          "key": "came up with a way to cut"
+        },
+        {
+          "tag": "SPA · Part 4 해결책",
+          "en": "I think the government needs to come up with more realistic housing policies for young people.",
+          "ko": "정부가 청년들을 위해 좀 더 현실적인 주택 정책을 내놔야 한다고 생각해요.",
+          "key": "come up with more realistic housing policies"
+        },
+        {
+          "tag": "SPA · Part 3 경험 — 과거",
+          "en": "When our supplier suddenly raised its prices, I had to come up with a backup plan in just two days.",
+          "ko": "공급업체가 갑자기 가격을 올렸을 때, 저는 단 이틀 만에 대안을 마련해야 했어요.",
+          "key": "come up with a backup plan",
+          "more": [
+            "backup plan: 대안, 비상 계획. 회화에선 그냥 'Plan B'라고도 해요."
+          ]
+        },
+        {
+          "tag": "회화",
+          "en": "I couldn't come up with a good excuse, so I just told her the truth.",
+          "ko": "그럴듯한 핑계가 생각이 안 나서 그냥 사실대로 말했어.",
+          "key": "come up with a good excuse",
+          "more": [
+            "excuse는 명사일 땐 끝이 [스] '익스큐스', 동사(Excuse me)일 땐 [즈] '익스큐즈'로 발음해요."
+          ]
+        }
+      ]
     }
   ],
   "words": [
@@ -200,10 +243,22 @@
         "같이 쓰는 말: tackle a problem / an issue / climate change / the backlog(밀린 일)."
       ]
     },
-    { "en": "live in poverty", "ko": "가난하게 살다" },
-    { "en": "lift people out of poverty", "ko": "사람들을 빈곤에서 벗어나게 하다" },
-    { "en": "the cycle of poverty", "ko": "가난의 대물림, 빈곤의 악순환" },
-    { "en": "below the poverty line", "ko": "빈곤선 이하" },
+    {
+      "en": "live in poverty",
+      "ko": "가난하게 살다"
+    },
+    {
+      "en": "lift people out of poverty",
+      "ko": "사람들을 빈곤에서 벗어나게 하다"
+    },
+    {
+      "en": "the cycle of poverty",
+      "ko": "가난의 대물림, 빈곤의 악순환"
+    },
+    {
+      "en": "below the poverty line",
+      "ko": "빈곤선 이하"
+    },
     {
       "en": "struggle to make ends meet",
       "ko": "근근이 먹고살다",
@@ -211,7 +266,17 @@
         "사회 문제를 말할 땐 poverty, 내 얘기를 할 땐 'We were pretty broke'나 이 표현이 자연스러워요."
       ]
     },
-    { "en": "stand out", "ko": "눈에 띄다, 돋보이다" }
+    {
+      "en": "stand out",
+      "ko": "눈에 띄다, 돋보이다"
+    },
+    {
+      "en": "Something came up.",
+      "ko": "일이 좀 생겼어 (약속을 미루거나 취소할 때)",
+      "more": [
+        "come up with(생각해 내다)와 헷갈리기 쉬운 짝이에요. with가 없으면 '생기다, (얘기가) 나오다'예요."
+      ]
+    }
   ],
   "answer": {
     "label": "Part 4 · 사회 이슈 (패턴 4개 조합)",
