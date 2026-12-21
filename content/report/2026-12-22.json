@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-22",
+  "title": "AI가 라인 시뮬레이션을 2분 만에 구축, 단 기준 모델 대조가 필수",
+  "source": {
+    "title": "Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case",
+    "url": "https://arxiv.org/pdf/2611.10602",
+    "publisher": "arXiv (University of A Coruña)",
+    "published": "2026-11-10"
+  },
+  "script": [
+    {
+      "en": "May I give you a short update on a new study about factory simulation?",
+      "ko": "공장 시뮬레이션에 관한 새로운 연구를 간단히 보고드려도 될까요?",
+      "key": "May I give you a short update on"
+    },
+    {
+      "en": "The key point is that AI can now build a line simulation in minutes.",
+      "ko": "핵심은 이제 AI가 라인 시뮬레이션을 몇 분 만에 만들 수 있다는 것입니다.",
+      "key": "The key point is that"
+    },
+    {
+      "en": "A university team in Spain built a 3D factory simulator that AI can operate.",
+      "ko": "스페인의 한 대학 연구팀이 AI가 직접 조작할 수 있는 3D 공장 시뮬레이터를 만들었습니다.",
+      "key": "a 3D factory simulator that AI can operate"
+    },
+    {
+      "en": "They then gave the AI modeling tasks, from one machine to full production lines.",
+      "ko": "그런 다음 설비 한 대부터 전체 생산 라인까지 AI에게 모델링 과제를 맡겼습니다.",
+      "key": "from one machine to full production lines"
+    },
+    {
+      "en": "Overall, the AI built correct models 86% of the time, in about two minutes each.",
+      "ko": "전체적으로 AI는 86%의 경우 정확한 모델을 만들었고, 모델당 약 2분이 걸렸습니다.",
+      "key": "in about two minutes each"
+    },
+    {
+      "en": "For us, this could help our team find line bottlenecks faster.",
+      "ko": "저희에게는, 팀이 라인 병목을 더 빨리 찾는 데 도움이 될 수 있습니다.",
+      "key": "this could help our team"
+    },
+    {
+      "en": "Our engineers could then spend more time on analysis and less on model building.",
+      "ko": "그러면 엔지니어들이 모델 구축보다 분석에 더 많은 시간을 쓸 수 있습니다.",
+      "key": "spend more time on analysis and less on model building"
+    },
+    {
+      "en": "However, the wrong models still ran normally, so the errors were easy to miss.",
+      "ko": "다만, 틀린 모델도 정상적으로 실행되어 오류를 놓치기 쉬웠습니다.",
+      "key": "so the errors were easy to miss"
+    },
+    {
+      "en": "In fact, only a check against a trusted reference model caught them all.",
+      "ko": "실제로, 신뢰할 수 있는 기준 모델과 대조했을 때만 오류를 모두 잡아냈습니다.",
+      "key": "a check against a trusted reference model"
+    },
+    {
+      "en": "Therefore, I would suggest testing it against one of our existing line models.",
+      "ko": "따라서, 저희 기존 라인 모델 하나와 대조해 시험해 볼 것을 제안드립니다.",
+      "key": "I would suggest testing it against"
+    },
+    {
+      "en": "With your approval, I will share a one-page test plan early next week.",
+      "ko": "승인해 주시면, 다음 주 초에 한 페이지 분량의 시험 계획을 공유드리겠습니다.",
+      "key": "With your approval, I will share"
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "May I give you a short update on ___?",
+      "use": "보고를 정중히 시작할 때",
+      "example": {
+        "en": "May I give you a short update on the paint shop trial?",
+        "ko": "도장 공장 시험에 관해 간단히 보고드려도 될까요?",
+        "key": "May I give you a short update on"
+      }
+    },
+    {
+      "frame": "The key point is that ___.",
+      "use": "결론부터 말할 때",
+      "example": {
+        "en": "The key point is that the new layout cuts walking distance.",
+        "ko": "핵심은 새 레이아웃이 작업자 이동 거리를 줄인다는 것입니다.",
+        "key": "The key point is that"
+      }
+    },
+    {
+      "frame": "We could spend more time on ___ and less on ___.",
+      "use": "효과를 대비해 말할 때",
+      "example": {
+        "en": "We could spend more time on root causes and less on paperwork.",
+        "ko": "서류 작업은 줄이고 근본 원인에 더 많은 시간을 쓸 수 있습니다.",
+        "key": "spend more time on root causes"
+      }
+    },
+    {
+      "frame": "However, ___, so ___ are easy to miss.",
+      "use": "숨은 리스크를 짚을 때",
+      "example": {
+        "en": "However, there is no alarm, so small leaks are easy to miss.",
+        "ko": "다만, 경보가 없어 작은 누설은 놓치기 쉽습니다.",
+        "key": "are easy to miss"
+      }
+    },
+    {
+      "frame": "I would suggest testing ___ against ___.",
+      "use": "비교 검증을 제안할 때",
+      "example": {
+        "en": "I would suggest testing the new robot program against last month's data.",
+        "ko": "새 로봇 프로그램을 지난달 데이터와 대조해 시험할 것을 제안드립니다.",
+        "key": "I would suggest testing"
+      }
+    }
+  ],
+  "words": [
+    { "en": "Overall", "ko": "전체적으로" },
+    { "en": "86% of the time", "ko": "86%의 경우에" },
+    { "en": "bottleneck", "ko": "병목 구간" },
+    { "en": "model building", "ko": "모델 구축 작업" },
+    { "en": "easy to miss", "ko": "놓치기 쉬운" },
+    { "en": "In fact", "ko": "실제로, 사실" },
+    { "en": "reference model", "ko": "기준(비교) 모델" },
+    { "en": "With your approval", "ko": "승인해 주시면" }
+  ],
+  "plain": [
+    { "ko": "모델링 자동화", "en": "let AI build the models" },
+    { "ko": "병목 분석", "en": "find where the line slows down" },
+    { "ko": "기준 모델 대비 검증", "en": "check it against a model we trust" },
+    { "ko": "리드타임 단축", "en": "cut the time it takes" }
+  ],
+  "qa": [
+    {
+      "q": { "en": "Can we trust the AI-built models?", "ko": "AI가 만든 모델을 믿어도 될까요?" },
+      "a": {
+        "en": "Not on their own yet. We would always check them against a trusted model.",
+        "ko": "아직 그것만으로는 어렵습니다. 항상 신뢰할 수 있는 모델과 대조해 확인하겠습니다.",
+        "key": "check them against a trusted model"
+      }
+    },
+    {
+      "q": { "en": "Does it work with our current simulation software?", "ko": "지금 저희가 쓰는 시뮬레이션 소프트웨어에서도 되나요?" },
+      "a": {
+        "en": "The study used its own open-source simulator. Let me check with the team and get back to you by Thursday.",
+        "ko": "연구에서는 자체 오픈소스 시뮬레이터를 썼습니다. 팀과 확인해서 목요일까지 말씀드리겠습니다.",
+        "key": "get back to you by Thursday"
+      }
+    }
+  ]
+}
