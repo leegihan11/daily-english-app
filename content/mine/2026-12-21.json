@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "title": "Poverty 자막 패턴 5개 + come up with (생각해 내다)",
+  "title": "Poverty 자막 패턴 5개 + come up with / come up",
   "from": "영상 자막 'Part of what makes poverty so difficult to tackle' + 기억나던 'What I … stand out the most is …'",
   "patterns": [
     {
@@ -224,6 +224,55 @@
           ]
         }
       ]
+    },
+    {
+      "frame": "___ come(s) up (with 없이: 생기다 / 얘기가 나오다)",
+      "meaning": "① (일·문제·기회가) 갑자기 생기다  ② (얘기·주제가) 나오다, 언급되다",
+      "use": "약속을 미루거나 늦은 이유를 말할 때, Part 3 경험, Part 4 사회 이슈('뉴스에 자주 나온다'), 회의에서 나온 얘기를 전할 때",
+      "tip": "구별법: with(~를 가지고)가 있으면 사람이 아이디어를 '가지고' 올라오는 것(생각해 내다), 없으면 일이 저절로 툭 올라오는 것(생기다·나오다)이에요. 약속을 미룰 때 'Something came up.' 한 마디면 원어민도 더 캐묻지 않아요.",
+      "more": [
+        "목적어가 없는 동사라 수동태가 없어요. '언급되다'로 외웠어도 It was come up ✗ → It came up. 사람이 주어도 아니에요: I came up a problem ✗ → A problem came up.",
+        "짝꿍: bring up(사람이 화제를 꺼내다) ↔ come up(화제가 나오다). She brought up the budget. → The budget came up.",
+        "be coming up = 곧 다가오다: I have a big presentation coming up next week.(다음 주에 큰 발표가 있어요) SPA 계획 질문에 딱이에요."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 업무 — 과거 (생기다)",
+          "en": "I was going to leave early yesterday, but an urgent issue came up with one of our suppliers, so I stayed until nine.",
+          "ko": "어제 일찍 퇴근하려고 했는데 공급업체 한 곳에 급한 문제가 생겨서 9시까지 남아 있었어요.",
+          "key": "an urgent issue came up"
+        },
+        {
+          "tag": "SPA · Part 3 경험 — 과거 (생기다)",
+          "en": "A great opportunity came up last year, a six-month assignment at our plant in Alabama, so I jumped at it.",
+          "ko": "작년에 좋은 기회가 생겼어요. 앨라배마 공장 6개월 파견이었는데, 바로 잡았죠.",
+          "key": "A great opportunity came up",
+          "more": [
+            "jump at ~: (기회를) 덥석 잡다. 'I jumped at the chance.'도 통째로 외워 두면 좋아요."
+          ]
+        },
+        {
+          "tag": "SPA · Part 4 사회 이슈 (얘기가 나오다)",
+          "en": "Low birth rates come up in the news almost every day, but I don't think people really feel how serious the problem is.",
+          "ko": "저출산 얘기는 거의 매일 뉴스에 나오지만, 사람들이 그게 얼마나 심각한지 실감하는 것 같지는 않아요.",
+          "key": "come up in the news almost every day"
+        },
+        {
+          "tag": "회화 (생기다)",
+          "en": "Sorry, I can't make it tonight. Something came up.",
+          "ko": "미안, 오늘 밤 못 갈 것 같아. 일이 좀 생겼어.",
+          "key": "Something came up",
+          "more": [
+            "make it: (약속 장소에) 가다, 시간 맞춰 가다. I can't make it = 못 가."
+          ]
+        },
+        {
+          "tag": "회화 (얘기가 나오다)",
+          "en": "Your name came up at lunch today. All good things, don't worry.",
+          "ko": "오늘 점심때 네 얘기 나왔어. 다 좋은 얘기니까 걱정 마.",
+          "key": "Your name came up"
+        }
+      ]
     }
   ],
   "words": [
@@ -269,13 +318,6 @@
     {
       "en": "stand out",
       "ko": "눈에 띄다, 돋보이다"
-    },
-    {
-      "en": "Something came up.",
-      "ko": "일이 좀 생겼어 (약속을 미루거나 취소할 때)",
-      "more": [
-        "come up with(생각해 내다)와 헷갈리기 쉬운 짝이에요. with가 없으면 '생기다, (얘기가) 나오다'예요."
-      ]
     }
   ],
   "answer": {
