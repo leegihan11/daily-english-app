@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "title": "gait·disturb·absorb에서 — 푹 빠지다·방해 없이 패턴 2개",
-  "from": "유튜브 영상에서 들은 단어 gait · disturb · absorb",
+  "title": "걷기 영상에서 — 푹 빠지다·방해 없이·보기엔 ~해도 패턴 3개",
+  "from": "TED-Ed 'How to walk correctly' 영상 (gait · disturb · absorb · As simple as it seems)",
   "patterns": [
     {
       "frame": "be so absorbed in ___ that ~",
@@ -75,6 +75,42 @@
           "key": "Sorry to disturb you, but"
         }
       ]
+    },
+    {
+      "frame": "As + 형용사 + as it seems, ~",
+      "meaning": "보기엔 ~해 보여도, (실은) ~",
+      "use": "Part 4 반론 인정 + 재반박을 한 문장으로, Part 1에서 쉬워 보이는 일이 왜 어려운지 말할 때",
+      "tip": "Part 4에서 'It is convenient, but ~' 대신 'As convenient as it is, ~'로 시작하면 인정과 반박이 한 문장에 들어가고 문장 구조도 다양해져요.",
+      "more": [
+        "여기서 as ~ as는 '~만큼'이 아니라 '비록 ~이지만'(although)이에요: As simple as it seems = Although it seems simple.",
+        "seems 자리만 바꿔 써요: as it sounds(들리기엔), as it looks(보기엔), as it is(~하긴 하지만), as I was(나는 ~했지만)."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 업무",
+          "en": "As simple as it seems, writing a short, clear email takes me more time than writing a long one.",
+          "ko": "간단해 보여도, 짧고 명확한 메일을 쓰는 게 긴 메일을 쓰는 것보다 시간이 더 걸려요.",
+          "key": "As simple as it seems"
+        },
+        {
+          "tag": "SPA · Part 4 온라인 쇼핑",
+          "en": "As convenient as it is, online shopping creates a huge amount of packaging waste.",
+          "ko": "편리하긴 하지만, 온라인 쇼핑은 포장 쓰레기를 엄청나게 만들어요.",
+          "key": "As convenient as it is"
+        },
+        {
+          "tag": "SPA · Part 5 판매하기",
+          "en": "As small as it looks, this suitcase holds enough clothes for a four-day business trip.",
+          "ko": "작아 보여도, 이 여행 가방에는 4일 출장용 옷이 다 들어가요.",
+          "key": "As small as it looks"
+        },
+        {
+          "tag": "회화",
+          "en": "As tired as I was, I couldn't fall asleep last night.",
+          "ko": "그렇게 피곤했는데도 어젯밤에 잠이 안 왔어.",
+          "key": "As tired as I was"
+        }
+      ]
     }
   ],
   "words": [
@@ -110,11 +146,38 @@
       ]
     },
     {
-      "en": "absorb a disturbance",
-      "ko": "외부 충격을 받아 넘기고 균형을 유지하다",
+      "en": "absorb the impact",
+      "ko": "(부딪히는) 충격을 흡수하다",
       "more": [
-        "예: The robot adjusts its gait to absorb disturbances, so it stays on its feet even when someone pushes it.",
-        "stay on one's feet는 '넘어지지 않고 서 있다'예요."
+        "예: Your knees bend slightly to absorb the impact of each step.(걸음마다 무릎이 살짝 굽으며 충격을 흡수해요.)"
+      ]
+    },
+    {
+      "en": "flock to ~",
+      "ko": "~로 떼 지어 몰려들다",
+      "more": [
+        "flock은 원래 새·양의 '떼'예요. Tourists flock to Jeju every summer.처럼 써요."
+      ]
+    },
+    {
+      "en": "stride",
+      "ko": "보폭, 성큼성큼 걷는 걸음",
+      "more": [
+        "gait는 걷는 방식 전체, stride는 한 걸음의 폭이에요. take ~ in stride는 '~을 담담하게 받아들이다'예요."
+      ]
+    },
+    {
+      "en": "hone",
+      "ko": "(기술을) 갈고닦다",
+      "more": [
+        "칼을 가는 데서 온 말이에요. hone my presentation skills처럼 써요."
+      ]
+    },
+    {
+      "en": "seamless coordination",
+      "ko": "빈틈없이 매끄러운 협력·조율",
+      "more": [
+        "seam은 옷의 '솔기'라, seamless는 이음새 없이 매끄럽다는 뜻이에요. 업무에서도 seamless coordination between teams로 써요."
       ]
     }
   ]
