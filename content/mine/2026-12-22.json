@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-22",
+  "title": "gait·disturb·absorb에서 — 푹 빠지다·방해 없이 패턴 2개",
+  "from": "유튜브 영상에서 들은 단어 gait · disturb · absorb",
+  "patterns": [
+    {
+      "frame": "be so absorbed in ___ that ~",
+      "meaning": "~에 푹 빠져서 (그 결과) ~하다",
+      "use": "Part 5 인물 사진에서 집중한 사람을 묘사할 때, Part 1 취미 · 몰입한 정도를 결과로 보여 줄 때",
+      "tip": "Part 5에서 'He is working hard'로 끝내지 말고 so absorbed in ~ that 뒤에 눈에 보이는 증거(커피가 그대로다)를 붙이면 묘사와 추론이 한 문장에 들어가요.",
+      "more": [
+        "전치사는 in이에요: absorbed in a book ✓ / absorbed to a book ✗. '빠져드는' 순간은 get absorbed in.",
+        "사람은 absorbed(푹 빠진), 책·영화는 absorbing(빠져들게 하는). bored / boring과 같은 짝이에요.",
+        "더 편한 말: I'm really into it(푹 빠졌어), glued to one's phone(폰에서 눈을 못 떼는)."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 5 인물 사진",
+          "en": "The man by the window looks so absorbed in his work that he hasn't even touched his coffee.",
+          "ko": "창가에 앉은 남자는 일에 푹 빠져서 커피에 손도 안 댄 것 같아요.",
+          "key": "so absorbed in his work that"
+        },
+        {
+          "tag": "SPA · Part 1 여가",
+          "en": "On weekends, I get so absorbed in cooking that I completely forget to check my phone.",
+          "ko": "주말에는 요리에 푹 빠져서 휴대폰 보는 것도 까맣게 잊어요.",
+          "key": "get so absorbed in cooking that"
+        },
+        {
+          "tag": "SPA · Part 4 스마트폰",
+          "en": "Many people are so absorbed in their phones that they barely talk to each other, even at dinner.",
+          "ko": "많은 사람이 휴대폰에 너무 빠져서 저녁을 먹을 때조차 서로 거의 말을 안 해요.",
+          "key": "are so absorbed in their phones that"
+        },
+        {
+          "tag": "회화",
+          "en": "Sorry, I was so absorbed in the show that I didn't hear you.",
+          "ko": "미안, 드라마에 푹 빠져서 네 말을 못 들었어.",
+          "key": "so absorbed in the show that"
+        }
+      ]
+    },
+    {
+      "frame": "without disturbing ___",
+      "meaning": "~을 방해하지 않고, ~에게 폐를 끼치지 않고",
+      "use": "Part 5 판매하기의 장점, Part 4 해결책 · 좋은 점 뒤에 '남에게 피해도 없다'를 덧붙일 때",
+      "tip": "let you V / allow 사람 to V 뒤에 붙이면 5형식 문장이 자연스럽게 길어져요.",
+      "more": [
+        "disturb는 조용함·집중·잠을 깨뜨리는 것, interrupt는 말이나 일을 중간에 끊는 것, bother는 귀찮게 하는 것이에요.",
+        "disturbing은 '방해되는'보다 '충격적인, 불쾌한'으로 많이 써요: a disturbing video. '방해되는'은 distracting이 맞아요."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 5 판매하기",
+          "en": "These headphones let you watch movies late at night without disturbing the rest of your family.",
+          "ko": "이 헤드폰이 있으면 다른 가족을 방해하지 않고 밤늦게 영화를 볼 수 있어요.",
+          "key": "without disturbing the rest of your family"
+        },
+        {
+          "tag": "SPA · Part 4 해결책 — 개방형 사무실",
+          "en": "Phone booths allow employees to take calls without disturbing their coworkers.",
+          "ko": "전화 부스가 있으면 직원들이 동료를 방해하지 않고 통화할 수 있어요.",
+          "key": "without disturbing their coworkers"
+        },
+        {
+          "tag": "SPA · Part 1 아침 일과",
+          "en": "I get up at five thirty, so I've learned to get ready without disturbing my family.",
+          "ko": "저는 5시 반에 일어나서, 가족을 깨우지 않고 준비하는 데 익숙해졌어요.",
+          "key": "without disturbing my family"
+        },
+        {
+          "tag": "회화 · 사촌 표현 Sorry to disturb you",
+          "en": "Sorry to disturb you, but do you have a minute?",
+          "ko": "방해해서 죄송한데, 잠깐 시간 되세요?",
+          "key": "Sorry to disturb you, but"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "gait",
+      "ko": "걸음걸이, 걷는 방식 (사람·동물·로봇)",
+      "more": [
+        "발음은 '게잇', gate(문)와 똑같아요.",
+        "의학·로봇 분야에서 주로 쓰는 말이에요. 일상에서는 the way he walks가 자연스러워요.",
+        "같이 쓰는 말: a steady gait(안정된 걸음), a walking gait(걷는 동작), gait control(보행 제어)."
+      ]
+    },
+    {
+      "en": "disturb",
+      "ko": "방해하다, (평온·균형을) 흐트러뜨리다",
+      "more": [
+        "발음은 '디스터-브', 강세가 뒤에 와요. 호텔 문고리의 Do Not Disturb(방해하지 마세요)가 이 단어예요."
+      ]
+    },
+    {
+      "en": "disturbance",
+      "ko": "방해, 소란 · (로봇·제어) 외란: 미는 힘처럼 균형을 흔드는 외부 요인",
+      "more": [
+        "로봇 얘기에서는 누가 밀거나 바닥이 울퉁불퉁한 것이 모두 disturbance예요. 쉽게 말하면 a push or a bump."
+      ]
+    },
+    {
+      "en": "absorb",
+      "ko": "흡수하다 (물·충격·정보·비용)",
+      "more": [
+        "발음은 '업조-브' 또는 '업소-브', 강세가 뒤에 와요. 명사는 absorption으로 b가 p로 바뀌어요.",
+        "absorb the shock(충격을 흡수하다), absorb information(정보를 받아들이다), absorb the cost(비용을 떠안다)."
+      ]
+    },
+    {
+      "en": "absorb a disturbance",
+      "ko": "외부 충격을 받아 넘기고 균형을 유지하다",
+      "more": [
+        "예: The robot adjusts its gait to absorb disturbances, so it stays on its feet even when someone pushes it.",
+        "stay on one's feet는 '넘어지지 않고 서 있다'예요."
+      ]
+    }
+  ]
+}
