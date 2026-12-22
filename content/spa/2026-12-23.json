@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-23",
+  "title": "Day 22 · Part 5 추측+선호 — 공항에서 사라진 가방 · 기내용 가방 vs 짐 부치기",
+  "day": 22,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 출장·여행 습관",
+      "en": "Squeezing everything into one carry-on lets me skip baggage claim entirely, so I’m usually on the airport train within fifteen minutes of landing.",
+      "ko": "짐을 기내용 가방 하나에 다 욱여넣으면 짐 찾는 곳에 들를 일이 아예 없어서, 보통 착륙하고 15분 안에 공항철도에 타 있어요.",
+      "key": "lets me skip baggage claim",
+      "frame": "let + 사람 + 동사원형",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책 — 층간소음",
+          "en": "Requiring thicker floors in new apartment buildings would let families relax at home without tiptoeing around for fear of disturbing their downstairs neighbors.",
+          "ko": "새 아파트의 층간 바닥을 더 두껍게 짓도록 의무화하면, 가족들이 아래층 이웃에게 폐를 끼칠까 봐 까치발로 다니지 않고 집에서 편히 쉴 수 있을 거예요.",
+          "key": "let families relax at home"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "When my daughter was born, my company let me work from home three days a week, which I’ll always be grateful for.",
+          "ko": "딸이 태어났을 때 회사가 일주일에 사흘은 재택근무를 하게 해 줬는데, 그건 두고두고 고마울 거예요.",
+          "key": "let me work from home"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The passage describes a new app that lets hospital patients check in from their phones and has cut average wait times by twenty minutes.",
+          "ko": "지문은 병원 환자가 휴대폰으로 접수할 수 있게 해 주는 새 앱을 소개하는데, 이 앱 덕분에 평균 대기 시간이 20분 줄었어요.",
+          "key": "lets hospital patients check in"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 건강·생활 습관",
+      "en": "Ever since I started charging my phone in the living room at night, I’ve found it much easier to fall asleep before midnight.",
+      "ko": "밤에 휴대폰을 거실에서 충전하기 시작한 뒤로 자정 전에 잠들기가 훨씬 쉬워졌어요.",
+      "key": "found it much easier to fall asleep",
+      "frame": "find + it(가목적어) + 형용사 + to 동사",
+      "examples": [
+        {
+          "tag": "Part 4 · 원인·이유 — 내 집 마련",
+          "en": "Many young workers find it nearly impossible to save up for a home in Seoul, so a lot of them are putting off marriage.",
+          "ko": "많은 젊은 직장인이 서울에서 집 장만할 돈을 모으는 게 거의 불가능하다고 느껴서, 상당수가 결혼을 미루고 있어요.",
+          "key": "find it nearly impossible to save up"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "When I first joined the overseas sales team, I found it hard to follow the fast-paced conference calls with our U.S. clients.",
+          "ko": "해외영업팀에 처음 왔을 때는 미국 고객사와의 전화 회의가 너무 빨리 진행돼서 따라가기 힘들었어요.",
+          "key": "found it hard to follow the fast-paced conference calls"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 유모차",
+          "en": "Thanks to the one-touch button, you’ll find it surprisingly easy to fold this stroller with one hand, even while holding your baby.",
+          "ko": "원터치 버튼 덕분에 아기를 안은 채로도 이 유모차를 한 손으로 놀랄 만큼 쉽게 접으실 수 있어요.",
+          "key": "find it surprisingly easy to fold this stroller"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 설명형 요약 첫 문장",
+      "en": "The passage explains how a new AI sorting robot enables a single recycling plant to process twice as much plastic with half as many workers.",
+      "ko": "지문은 새 AI 분류 로봇이 어떻게 재활용 공장 한 곳에서 인원은 절반으로 줄이고도 플라스틱을 두 배나 처리하게 해 주는지 설명해요.",
+      "key": "enables a single recycling plant to process",
+      "frame": "enable + 대상 + to 동사",
+      "examples": [
+        {
+          "tag": "Part 4 · 미래 예측",
+          "en": "Within ten years, translation apps will likely enable most travelers to get by abroad without learning a word of the local language.",
+          "ko": "10년 안에 번역 앱 덕분에 대부분의 여행자가 현지어를 한 마디도 배우지 않고 해외에서 그럭저럭 지낼 수 있게 될 거예요.",
+          "key": "enable most travelers to get by abroad"
+        },
+        {
+          "tag": "Part 1 · 업무 — 현재완료",
+          "en": "Our new video-conferencing system has enabled my team to hold weekly meetings with the Czech plant without anyone having to fly to Europe.",
+          "ko": "새 화상회의 시스템 덕분에 저희 팀은 아무도 유럽에 날아갈 필요 없이 체코 공장과 매주 회의를 할 수 있게 됐어요.",
+          "key": "has enabled my team to hold weekly meetings"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 여행 가방",
+          "en": "The built-in GPS tracker enables you to find this suitcase anywhere in the world, so you’ll never lose track of it at the airport again.",
+          "ko": "내장 GPS 추적기로 이 여행 가방이 세계 어디에 있든 찾을 수 있으니, 이제 공항에서 가방 행방을 놓칠 일이 없어요.",
+          "key": "enables you to find this suitcase"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · Check-up 답 — 과거완료",
+      "en": "According to the passage, the speaker’s boss asked her to fly to Germany the next morning to fix a problem the local team had been struggling with for weeks.",
+      "ko": "지문에 따르면, 화자의 상사는 현지 팀이 몇 주째 씨름하던 문제를 해결하도록 다음 날 아침 독일로 가 달라고 화자에게 부탁했어요.",
+      "key": "asked her to fly to Germany",
+      "frame": "ask + 사람 + to 동사",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 — 과거",
+          "en": "Last spring, my team leader asked me to participate in contract talks with a Vietnamese supplier, since I’d worked with them for two years.",
+          "ko": "작년 봄, 팀장님이 베트남 협력업체와의 계약 협상에 참여해 달라고 하셨어요. 제가 그 업체와 2년 동안 일해 왔거든요.",
+          "key": "asked me to participate in contract talks"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 회의 문화",
+          "en": "Managers should ask everyone to send their updates in writing beforehand, so meetings can focus on decisions instead of status reports.",
+          "ko": "관리자는 회의 전에 모두에게 진행 상황을 글로 미리 보내 달라고 해야 해요. 그래야 회의 시간을 진행 상황 보고가 아니라 결정에 쓸 수 있어요.",
+          "key": "ask everyone to send their updates"
+        },
+        {
+          "tag": "Part 5 · 사진 추측",
+          "en": "Since an ambulance is parked nearby and a police officer seems to be asking drivers to take a detour, there must have been an accident.",
+          "ko": "근처에 구급차가 서 있고 경찰관이 운전자들에게 우회하라고 하는 것 같으니, 사고가 난 게 틀림없어요.",
+          "key": "asking drivers to take a detour"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 찬반 근거 — 퇴근 후 업무 연락",
+      "en": "Banning work messages after 7 p.m. would allow employees to fully switch off in the evening, which would leave them sharper and more focused the next morning.",
+      "ko": "저녁 7시 이후 업무 메시지를 금지하면 직원들이 저녁에 일에서 완전히 벗어날 수 있고, 그러면 다음 날 아침 더 맑은 정신으로 집중할 수 있을 거예요.",
+      "key": "allow employees to fully switch off",
+      "frame": "allow + 사람 + to 동사",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 생활",
+          "en": "My company allows engineers to spend ten percent of their time on side projects, which is how my team built its first chatbot.",
+          "ko": "저희 회사는 엔지니어들이 업무 시간의 10%를 사이드 프로젝트에 쓰도록 허용하는데, 저희 팀의 첫 챗봇도 그렇게 만들어졌어요.",
+          "key": "allows engineers to spend ten percent of their time"
+        },
+        {
+          "tag": "Part 2 · 요약 — 과거",
+          "en": "According to the passage, the museum allowed visitors to touch some of the ancient pottery, which made the exhibit hugely popular with children.",
+          "ko": "지문에 따르면, 박물관은 관람객이 고대 도자기 일부를 직접 만져 볼 수 있게 했고, 덕분에 전시는 아이들에게 엄청난 인기를 끌었어요.",
+          "key": "allowed visitors to touch some of the ancient pottery"
+        },
+        {
+          "tag": "Part 5 · 그래프 원인",
+          "en": "The growth of budget airlines likely allowed more young people to travel abroad, which would explain the steady rise in the graph after 2022.",
+          "ko": "저가 항공사가 늘면서 더 많은 젊은이가 해외여행을 할 수 있게 됐을 거예요. 2022년 이후 그래프가 꾸준히 오르는 것도 아마 그 때문일 거예요.",
+          "key": "allowed more young people to travel abroad"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "There’s no denying that some issues can’t wait until morning, but that’s no reason to keep the entire team glued to their phones until midnight.",
+      "ko": "아침까지 기다릴 수 없는 문제도 있다는 건 부인할 수 없지만, 그렇다고 팀 전체를 자정까지 휴대폰에 붙잡아 둘 이유는 없어요.",
+      "key": "keep the entire team glued to their phones",
+      "frame": "keep + 대상 + 형용사(구)",
+      "examples": [
+        {
+          "tag": "Part 1 · 건강",
+          "en": "Working at a standing desk in the afternoon keeps me alert through long conference calls, so I rarely need a third cup of coffee.",
+          "ko": "오후에 스탠딩 책상에서 일하면 긴 전화 회의 내내 정신이 또렷해서, 커피를 세 잔째 마실 일이 거의 없어요.",
+          "key": "keeps me alert"
+        },
+        {
+          "tag": "Part 5 · 배경 사진 — 현재완료",
+          "en": "It must have snowed heavily, but the snowplows in the background have kept the main road clear, so traffic seems to be moving normally.",
+          "ko": "눈이 많이 온 게 틀림없지만, 뒤쪽 제설차들이 큰길을 계속 치워 둬서 차들은 평소처럼 다니는 것 같아요.",
+          "key": "have kept the main road clear"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 현재완료",
+          "en": "The story is about a fishing village that has kept its traditions alive by holding a festival every spring for over two hundred years.",
+          "ko": "이 이야기는 200년 넘게 매년 봄 축제를 열어 전통을 지켜 온 한 어촌에 관한 거예요.",
+          "key": "has kept its traditions alive"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 추측 첫 문장 — must have p.p.",
+      "en": "The empty carousel and the long line at the lost-baggage counter make me think the man’s suitcase must have gone missing on the flight from Jakarta.",
+      "ko": "텅 빈 수하물 벨트와 분실 신고 카운터 앞의 긴 줄을 보니, 남자의 가방이 자카르타발 비행기에서 없어진 게 틀림없다는 생각이 들어요.",
+      "key": "make me think",
+      "frame": "make + 사람 + 동사원형 (+ must have p.p.)",
+      "examples": [
+        {
+          "tag": "Part 1 · 경험 — 과거",
+          "en": "Participating in a startup pitch competition last year made me realize how much I enjoy presenting ideas to total strangers.",
+          "ko": "작년에 스타트업 피칭 대회에 참가하고 나서, 처음 보는 사람들 앞에서 아이디어를 발표하는 걸 제가 얼마나 좋아하는지 깨달았어요.",
+          "key": "made me realize"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 배달 음식",
+          "en": "Listing calorie counts next to every menu item on delivery apps would make people reconsider their late-night orders.",
+          "ko": "배달앱 메뉴마다 칼로리를 표시하면 사람들이 야식 주문을 다시 생각해 볼 거예요.",
+          "key": "make people reconsider their late-night orders"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 과거",
+          "en": "In the story, a single complaint from a visually impaired customer made the bank rethink the design of its entire mobile app.",
+          "ko": "이야기 속에서, 시각장애인 고객 한 명의 불만 때문에 은행은 모바일 앱 전체 디자인을 다시 고민하게 됐어요.",
+          "key": "made the bank rethink the design"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 추측 — 시간 근거",
+      "en": "Since the Jakarta flight landed at 10:25 and it’s already 11:40, his missing suitcase must have kept him waiting for quite a while.",
+      "ko": "자카르타발 비행기가 10시 25분에 도착했는데 벌써 11시 40분이니, 가방이 안 나와서 한참 기다린 게 틀림없어요.",
+      "key": "must have kept him waiting",
+      "frame": "keep + 사람 + -ing (+ must have p.p.)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근 — 과거",
+          "en": "Last Monday, a signal failure on Line 2 kept me standing in a packed subway car for forty minutes.",
+          "ko": "지난 월요일, 2호선 신호 장애 때문에 꽉 찬 지하철 안에서 40분 동안 서 있어야 했어요.",
+          "key": "kept me standing in a packed subway car"
+        },
+        {
+          "tag": "Part 4 · 장단점 — 멤버십",
+          "en": "Loyalty programs keep customers coming back, but they also push people to buy things they don’t really need just to earn points.",
+          "ko": "멤버십 프로그램은 손님을 계속 다시 오게 하지만, 포인트를 모으려고 꼭 필요하지도 않은 물건을 사게 만들기도 해요.",
+          "key": "keep customers coming back"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 현재완료",
+          "en": "Volunteering at an animal shelter on weekends has kept me going through the toughest months at work.",
+          "ko": "주말마다 동물 보호소에서 봉사한 덕분에 회사에서 가장 힘들었던 몇 달을 버틸 수 있었어요.",
+          "key": "has kept me going"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 경험 → 교훈 연결",
+      "en": "Two of my last three projects fell behind schedule because nobody had the final say, which is exactly why I now name a decision-maker on day one.",
+      "ko": "지난 세 프로젝트 중 두 개가 최종 결정권자가 없어서 일정이 밀렸는데, 바로 그래서 이제는 첫날 결정권자부터 정해요.",
+      "key": "which is exactly why",
+      "frame": "원인 문장, which is exactly why + 결과 (which = 앞 문장 전체)",
+      "examples": [
+        {
+          "tag": "Part 4 · 원인·이유 — 인재",
+          "en": "Young employees today care more about growth than job titles, which is exactly why companies with strong training programs attract the best talent.",
+          "ko": "요즘 젊은 직원들은 직함보다 성장을 더 중요하게 여기고, 바로 그래서 교육 프로그램이 탄탄한 회사가 최고의 인재를 끌어들여요.",
+          "key": "which is exactly why"
+        },
+        {
+          "tag": "Part 5 · 그래프 해석 — 과거",
+          "en": "Many companies switched to remote work in 2020, which is exactly why subway ridership dropped so sharply that year.",
+          "ko": "2020년에 많은 회사가 재택근무로 바꿨고, 바로 그래서 그해 지하철 이용객이 그렇게 급격히 줄었어요.",
+          "key": "which is exactly why"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 과거",
+          "en": "I once lost a day’s work when my laptop crashed, which is exactly why I now back up my files every evening.",
+          "ko": "노트북이 고장 나서 하루 치 작업을 날린 적이 있는데, 바로 그래서 이제는 매일 저녁 파일을 백업해요.",
+          "key": "which is exactly why"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 양보 + 결론",
+      "en": "Packing light does take some discipline, but it spares me the kind of stress that can ruin the start of a trip.",
+      "ko": "짐을 가볍게 싸려면 욕심을 좀 내려놔야 하지만, 덕분에 여행 첫날부터 기분을 망치는 그런 스트레스는 안 받아요.",
+      "key": "spares me the kind of stress",
+      "frame": "spare + 사람 + 사물 (4형식: ~에게 ~를 겪지 않게 해 주다) + 관계대명사 that",
+      "examples": [
+        {
+          "tag": "Part 4 · 장점 — 원격 진료",
+          "en": "Video consultations could spare elderly patients a long trip to the hospital just to renew a prescription.",
+          "ko": "화상 진료를 하면 어르신 환자들이 처방전 하나 갱신하려고 병원까지 먼 길을 오가지 않아도 될 거예요.",
+          "key": "spare elderly patients a long trip"
+        },
+        {
+          "tag": "Part 1 · 업무 — 과거",
+          "en": "Double-checking the shipping documents last week spared my team a costly delay at customs in Rotterdam.",
+          "ko": "지난주에 선적 서류를 한 번 더 확인한 덕분에, 저희 팀은 로테르담 세관에서 통관이 늦어져 큰 비용이 들 뻔한 걸 피했어요.",
+          "key": "spared my team a costly delay"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 소파",
+          "en": "The machine-washable cover spares you the hassle of dry cleaning, so it’s easy to keep this sofa fresh even with kids and pets around.",
+          "ko": "커버를 세탁기에 돌릴 수 있어서 드라이클리닝 맡기는 번거로움이 없으니, 아이나 반려동물이 있어도 소파를 늘 깨끗하게 쓰실 수 있어요.",
+          "key": "spares you the hassle of dry cleaning"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 5 · 추측+선호",
+    "scope": "Part 5 사진 · 추측 + 선호 두 조각 질문 · 전체 답변 — 오늘 문장 ⑦·⑧·①·⑩이 들어 있어요.",
+    "question": {
+      "en": "What do you think has happened to the man in this picture? And when you travel, do you prefer to take only a carry-on bag or to check your luggage? Why?",
+      "ko": "이 사진 속 남자에게 무슨 일이 있었다고 생각하나요? 그리고 여행할 때 기내용 가방만 들고 가는 걸 좋아하나요, 짐을 부치는 걸 좋아하나요? 이유는요?"
+    },
+    "passage": null,
+    "scenes": [
+      {
+        "label": "장면",
+        "text": "밤 11시 40분, 공항 수하물 찾는 곳\n인물: 반팔 셔츠 차림의 30대 남자. 팔에 패딩 점퍼를 걸치고 노트북 가방을 멘 채, 멈춘 수하물 벨트 앞에서 휴대폰을 귀에 대고 얼굴을 찌푸리고 있어요.\n벨트 위 안내 화면: \"자카르타발 22:25 도착 · 수하물 수취 완료\". 벨트는 멈췄고 텅 비었어요.\n오른쪽: '수하물 분실 신고' 카운터 앞에 일곱 명이 줄 서 있어요.\n벽시계는 11:40. 큰 창밖으로 눈이 내려요."
+      }
+    ],
+    "chart": null,
+    "lines": [
+      {
+        "en": "The empty carousel and the long line at the lost-baggage counter make me think the man’s suitcase must have gone missing on the flight from Jakarta.",
+        "ko": "텅 빈 수하물 벨트와 분실 신고 카운터 앞의 긴 줄을 보니, 남자의 가방이 자카르타발 비행기에서 없어진 게 틀림없다는 생각이 들어요.",
+        "key": "make me think"
+      },
+      {
+        "en": "Since the Jakarta flight landed at 10:25 and it’s already 11:40, his missing suitcase must have kept him waiting for quite a while.",
+        "ko": "자카르타발 비행기가 10시 25분에 도착했는데 벌써 11시 40분이니, 가방이 안 나와서 한참 기다린 게 틀림없어요.",
+        "key": "must have kept him waiting"
+      },
+      {
+        "en": "Scenes like this are exactly why I never check a bag if I can help it.",
+        "ko": "이런 일 때문에 저는 웬만하면 짐을 안 부쳐요."
+      },
+      {
+        "en": "Squeezing everything into one carry-on lets me skip baggage claim entirely, so I’m usually on the airport train within fifteen minutes of landing.",
+        "ko": "짐을 기내용 가방 하나에 다 욱여넣으면 짐 찾는 곳에 들를 일이 아예 없어서, 보통 착륙하고 15분 안에 공항철도에 타 있어요.",
+        "key": "lets me skip baggage claim"
+      },
+      {
+        "en": "Packing light does take some discipline, but it spares me the kind of stress that this man is dealing with right now.",
+        "ko": "짐을 가볍게 싸려면 욕심을 좀 내려놔야 하지만, 덕분에 지금 이 남자가 겪는 그런 스트레스는 안 받아요.",
+        "key": "spares me the kind of stress"
+      }
+    ],
+    "checkup": null,
+    "flow": "추측(가방 분실) + 근거(빈 벨트·분실 신고 줄) → 추가 추측 + 근거(10:25 도착·지금 11:40 → 한참 기다림) → 선호(웬만하면 짐을 안 부침) → 이유(짐 찾는 곳을 건너뛰고 15분 안에 공항철도) → 양보 + 마무리(욕심을 내려놔야 하지만 이런 스트레스는 안 받음)"
+  },
+  "sources": []
+}
