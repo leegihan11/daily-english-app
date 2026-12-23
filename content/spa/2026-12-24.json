@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-24",
+  "title": "Day 23 · Part 4 선호(A vs B) — 경험 vs 물건, 어디에 돈을 쓸까",
+  "day": 23,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 돈 쓰는 곳·여가",
+      "en": "I usually spend my bonus on a short family trip, because getting away for a few days makes all of us more patient with each other.",
+      "ko": "저는 보너스를 받으면 보통 짧은 가족 여행에 써요. 며칠 떠나 있으면 가족 모두 서로에게 더 너그러워지거든요.",
+      "key": "makes all of us more patient",
+      "frame": "make + 대상(사람·사물) + 비교급 형용사 (more ~ / -er, become ✗)",
+      "examples": [
+        {
+          "tag": "Part 4 · 재택근무 찬반",
+          "en": "Working from home twice a week makes employees more productive, since on those days they don’t waste two hours on packed subways.",
+          "ko": "일주일에 이틀 재택을 하면 그날만큼은 붐비는 지하철에서 두 시간을 버리지 않으니 직원들이 더 생산적으로 일해요.",
+          "key": "makes employees more productive"
+        },
+        {
+          "tag": "Part 1 · 자기 평가",
+          "en": "Leading a team of six for the first time last year made me far more careful about how I give feedback.",
+          "ko": "작년에 처음 6명 팀을 이끌면서 피드백을 주는 방식에 훨씬 더 신경 쓰게 됐어요.",
+          "key": "made me far more careful"
+        },
+        {
+          "tag": "Part 5 · 그래프 예측",
+          "en": "If battery prices keep falling as this graph shows, they could make electric cars more affordable than gas-powered ones within five years.",
+          "ko": "그래프처럼 배터리 값이 계속 떨어지면, 5년 안에 전기차가 휘발유차보다 더 저렴해질 수도 있어요.",
+          "key": "make electric cars more affordable"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 교육·자기계발 경험",
+      "en": "Last year my team leader had me participate in a three-day negotiation workshop in Singapore, and it turned out to be the most useful training I’ve ever had.",
+      "ko": "작년에 팀장님이 저를 싱가포르에서 열린 3일짜리 협상 워크숍에 참가하게 하셨는데, 지금까지 받은 교육 중 가장 쓸모 있었어요.",
+      "key": "had me participate in a three-day negotiation workshop",
+      "frame": "have + 사람 + 동사원형 (지시해서 ~하게 하다) · participate in (in 꼭)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책 — 신입 적응",
+          "en": "Companies should have new hires shadow a senior coworker for their first month instead of just handing them a stack of manuals.",
+          "ko": "회사는 신입에게 매뉴얼 한 뭉치만 건네지 말고, 첫 한 달은 선배를 따라다니며 일을 배우게 해야 해요.",
+          "key": "have new hires shadow a senior coworker"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 인물",
+          "en": "To test his new folding bike, the inventor had his own children ride it around the neighborhood for a whole summer.",
+          "ko": "그 발명가는 새로 만든 접이식 자전거를 시험하려고, 여름 내내 자기 아이들에게 그걸 타고 동네를 돌게 했어요.",
+          "key": "had his own children ride it"
+        },
+        {
+          "tag": "Part 5 · 인물 사진 — 행동 추측",
+          "en": "The man with the whistle is probably having the runners warm up, since they’re all lined up in front of him, stretching.",
+          "ko": "호루라기를 든 남자가 선수들에게 몸을 풀게 하는 것 같아요. 다들 그 앞에 줄지어 서서 스트레칭을 하고 있거든요.",
+          "key": "having the runners warm up"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 이야기형 요약 — 회사",
+      "en": "The passage tells the story of a furniture company that asked its customers to send back their old chairs, which it repaired and resold at half the original price.",
+      "ko": "이 지문은 고객들에게 쓰던 의자를 돌려보내 달라고 한 뒤, 그 의자를 고쳐서 원래 가격의 절반에 다시 판 한 가구 회사의 이야기예요.",
+      "key": "asked its customers to send back their old chairs",
+      "frame": "ask + 사람 + to 동사 (~해 달라고 하다, to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 소개",
+          "en": "My manager often asks me to review our contracts with Vietnamese suppliers, since I spent three years at our Hanoi office.",
+          "ko": "제가 하노이 사무소에서 3년 일해서, 팀장님이 베트남 협력사와 맺는 계약서 검토를 자주 맡기세요.",
+          "key": "asks me to review our contracts"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 일회용품",
+          "en": "To cut plastic waste, cities could ask restaurants to offer reusable delivery containers for a small deposit.",
+          "ko": "플라스틱 쓰레기를 줄이려면 시에서 음식점들에 소액 보증금을 받고 다회용 배달 용기를 제공해 달라고 요청할 수 있어요.",
+          "key": "ask restaurants to offer reusable delivery containers"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 비슷한 내 경험",
+          "en": "Last year, our HR team asked everyone to bring in laptops they no longer used, and we ended up donating eighty to local schools.",
+          "ko": "작년에 인사팀이 다들 안 쓰는 노트북을 가져와 달라고 했고, 결국 80대를 지역 학교에 기부했어요.",
+          "key": "asked everyone to bring in laptops they no longer used"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · Check-up 답 — 결과",
+      "en": "Within a year, the company saw its sales jump by 20 percent, mostly because the half-price chairs drew in younger customers who had never bought from the brand before.",
+      "ko": "1년 만에 그 회사 매출이 20% 뛰었는데, 반값 의자가 그 브랜드 제품을 한 번도 사 본 적 없는 젊은 고객들을 끌어들인 덕이 컸어요.",
+      "key": "saw its sales jump",
+      "frame": "see + 대상 + 동사원형 (회사·도시·우리가 주어: ~가 ~하는 변화를 맞다)",
+      "examples": [
+        {
+          "tag": "Part 5 · 그래프 큰 변화",
+          "en": "Between 2021 and 2025, the city saw its bike-sharing trips triple, while bus ridership barely changed.",
+          "ko": "2021년부터 2025년 사이 이 도시는 공유 자전거 이용이 세 배로 늘었지만, 버스 이용객은 거의 그대로였어요.",
+          "key": "saw its bike-sharing trips triple"
+        },
+        {
+          "tag": "Part 1 · 사는 곳·동네 변화",
+          "en": "My hometown, Ulsan, has seen dozens of new cafés open along the river over the past few years.",
+          "ko": "제 고향 울산은 지난 몇 년 사이 강변을 따라 카페가 수십 곳 새로 생겼어요.",
+          "key": "has seen dozens of new cafés open"
+        },
+        {
+          "tag": "Part 4 · 미래 예측 — 기술",
+          "en": "Within ten years, we’ll probably see self-driving shuttles replace most late-night buses in big cities.",
+          "ko": "10년 안에 대도시에서는 아마 자율주행 셔틀이 심야버스 대부분을 대신하게 될 거예요.",
+          "key": "see self-driving shuttles replace most late-night buses"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 근거 1 — 경험 vs 물건",
+      "en": "A new phone feels outdated within months, but a good trip keeps paying off, since looking back on it makes you happy all over again.",
+      "ko": "새 휴대폰은 몇 달만 지나도 구식처럼 느껴지지만, 좋은 여행은 두고두고 남는 장사예요. 돌아볼 때마다 다시 행복해지니까요.",
+      "key": "makes you happy",
+      "frame": "make + 대상(사람·사물) + 형용사 원급 (happy ○, happily ✗)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "Listening to podcasts makes even my crowded seventy-minute commute bearable, so I’ve stopped dreading Monday mornings.",
+          "ko": "팟캐스트를 들으면 사람 많은 70분 출근길도 견딜 만해서, 이제 월요일 아침이 무섭지 않아요.",
+          "key": "makes even my crowded seventy-minute commute bearable"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The passage describes how bright colors and soft lighting can make hospital waiting rooms cheerful and calming for young patients.",
+          "ko": "이 지문은 밝은 색과 은은한 조명이 어린 환자들에게 병원 대기실을 밝고 편안한 곳으로 만들어 준다는 내용이에요.",
+          "key": "make hospital waiting rooms cheerful and calming"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 내 경험",
+          "en": "The first time I gave a presentation in English, the audience’s warm reaction made me confident enough to volunteer for the next one.",
+          "ko": "처음 영어로 발표했을 때 청중 반응이 따뜻해서, 다음 발표에 자원할 만큼 자신감이 생겼어요.",
+          "key": "made me confident enough to volunteer",
+          "note": "변형: make + 사람 + 형용사 + enough to 동사"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "To be fair, a good laptop can save you hours of frustration, but it rarely gives you a story you’ll still be telling a decade from now.",
+      "ko": "물론 좋은 노트북이 있으면 속 터지며 버리는 시간을 몇 시간씩 아낄 수 있죠. 하지만 10년 뒤에도 계속 꺼낼 이야깃거리를 주는 일은 드물어요.",
+      "key": "save you hours of frustration",
+      "frame": "To be fair, A, but B (반론 인정 → 재반박) · save / give + 사람 + 사물 (4형식)",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 소개 — 복지",
+          "en": "Our company gives every employee a 500,000-won wellness allowance each year, and most of us spend it on short trips.",
+          "ko": "저희 회사는 매년 직원마다 50만 원씩 복지 포인트를 주는데, 다들 대부분 짧은 여행에 써요.",
+          "key": "gives every employee a 500,000-won wellness allowance"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The main point of the passage is that sharing a warehouse saves small online sellers the cost of renting their own storage space.",
+          "ko": "지문의 요점은 창고를 같이 쓰면 작은 온라인 판매자들이 각자 보관 공간을 빌리는 비용을 아낄 수 있다는 거예요.",
+          "key": "saves small online sellers the cost of renting their own storage space"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 내 경험",
+          "en": "Switching to a budget phone plan last year saved me about 300,000 won, which I put toward a weekend trip to Busan.",
+          "ko": "작년에 알뜰 요금제로 바꿔서 30만 원쯤 아꼈고, 그 돈을 부산 주말여행에 보탰어요.",
+          "key": "saved me about 300,000 won"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 인물 사진 — 행동 + 근거",
+      "en": "The woman at the counter is having her phone set up by a store employee, and judging by the empty box beside her, she probably just bought it.",
+      "ko": "카운터에 있는 여자가 직원에게 휴대폰 설정을 맡기고 있어요. 옆에 빈 상자가 있는 걸 보니 방금 산 것 같아요.",
+      "key": "having her phone set up",
+      "frame": "have + 사물 + 과거분사(p.p.) (남에게 맡겨 ~되게 하다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 건강 관리",
+          "en": "I have my blood pressure checked every six months, since heart problems run in my family.",
+          "ko": "저는 6개월마다 병원에서 혈압을 재요. 집안에 심장병 내력이 있거든요.",
+          "key": "have my blood pressure checked"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 환경",
+          "en": "Instead of throwing out broken appliances, people should have them repaired, and the government could cover part of the cost.",
+          "ko": "고장 난 가전제품은 버리지 말고 수리를 맡겨 고쳐 써야 하고, 수리비 일부는 정부가 지원해 줄 수도 있어요.",
+          "key": "have them repaired"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 1인칭 화자",
+          "en": "Before opening her bakery, the speaker had her recipes taste-tested by fifty strangers to see which ones people would actually pay for.",
+          "ko": "화자는 빵집을 열기 전에, 사람들이 실제로 돈 주고 살 메뉴를 알아보려고 낯선 사람 50명에게 레시피 시식 평가를 받았어요.",
+          "key": "had her recipes taste-tested by fifty strangers"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 판매하기 — 기능",
+      "en": "This down jacket keeps you warm even at minus fifteen degrees Celsius, yet it’s light and folds down into a pouch the size of a water bottle.",
+      "ko": "이 패딩은 영하 15도에서도 몸을 따뜻하게 지켜 주는데, 가볍고 물병만 한 파우치에 쏙 접혀 들어가요.",
+      "key": "keeps you warm",
+      "frame": "keep + 대상 + 형용사 (계속 ~한 상태로 유지시키다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 습관",
+          "en": "A shared to-do list keeps my whole team accountable, since we can all see who’s behind on what.",
+          "ko": "다 같이 보는 할 일 목록 덕분에 팀 전체가 책임감 있게 움직여요. 누가 뭘 밀리고 있는지 다 보이니까요.",
+          "key": "keeps my whole team accountable"
+        },
+        {
+          "tag": "Part 4 · 찬반 근거",
+          "en": "Strict limits on overtime keep employees healthier in the long run, even if some projects take a little longer to finish.",
+          "ko": "야근을 엄격히 제한하면 일부 프로젝트가 조금 늦어지더라도 길게 보면 직원들이 더 건강해져요.",
+          "key": "keep employees healthier"
+        },
+        {
+          "tag": "Part 3 · Check-up 답",
+          "en": "The speaker said that participating in a weekly study group kept her focused while she was preparing for the bar exam.",
+          "ko": "화자는 변호사 시험을 준비하는 동안 매주 스터디 모임에 참여한 덕분에 집중을 유지할 수 있었다고 했어요.",
+          "key": "kept her focused"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 두 번째 질문으로 넘어가기 — 원인",
+      "en": "As to why young Koreans prefer experiences, sky-high housing prices have led many to give up on owning a home, so a trip feels like a reward within reach.",
+      "ko": "한국 젊은이들이 왜 경험을 더 좋아하느냐 하면, 치솟는 집값 때문에 많은 사람이 내 집 마련을 포기했고, 그래서 여행이 손에 닿는 보상처럼 느껴지는 거예요.",
+      "key": "led many to give up on owning a home",
+      "frame": "As to why ~, (두 번째 질문을 되받아 넘어가기) + lead + 사람 + to 동사 (결국 ~하게 만들다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "Watching my coworkers present so confidently in English led me to sign up for a weekend speaking class last spring.",
+          "ko": "동료들이 영어로 자신 있게 발표하는 걸 보고, 지난봄 주말 스피킹 수업에 등록하게 됐어요.",
+          "key": "led me to sign up for a weekend speaking class"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The passage explains how longer heat waves are leading farmers in southern Europe to switch to crops that need less water.",
+          "ko": "이 지문은 길어진 폭염 때문에 남유럽 농부들이 물이 덜 드는 작물로 바꾸고 있다는 내용이에요.",
+          "key": "leading farmers in southern Europe to switch to crops"
+        },
+        {
+          "tag": "Part 5 · 그래프 이유 추측",
+          "en": "On this graph, trips to Japan spiked in 2023 while Jeju visits dipped, probably because a weak yen led many families to choose Japan instead.",
+          "ko": "이 그래프에서 2023년에 일본 여행은 치솟고 제주 방문은 줄었는데, 아마 엔화 약세로 많은 가족이 일본을 택했기 때문일 거예요.",
+          "key": "led many families to choose Japan"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 결론 — 추천으로 마무리",
+      "en": "That’s why I’d encourage anyone who’s torn between a gadget and a trip to book the trip; the gadget can wait, but the chance might not.",
+      "ko": "그래서 기기와 여행 사이에서 고민하는 사람에게는 여행을 예약하라고 권하고 싶어요. 기기는 기다려 주지만, 그 기회는 기다려 주지 않을 수도 있으니까요.",
+      "key": "encourage anyone who’s torn between a gadget and a trip to book the trip",
+      "frame": "encourage + 사람(+ who 관계절) + to 동사 (~하라고 권하다, to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "My first mentor encouraged me to keep a notebook of every mistake I made, and I still flip through it before big meetings.",
+          "ko": "제 첫 멘토가 제가 한 실수를 전부 노트에 적어 두라고 권해 주셨는데, 지금도 중요한 회의 전에 그 노트를 훑어봐요.",
+          "key": "encouraged me to keep a notebook"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 소비·환경",
+          "en": "Tax breaks could encourage more people to buy refurbished phones instead of brand-new ones, which would cut down on electronic waste.",
+          "ko": "세금 혜택을 주면 더 많은 사람이 새 폰 대신 리퍼폰을 사게 될 거고, 그러면 전자 폐기물도 줄어들 거예요.",
+          "key": "encourage more people to buy refurbished phones"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 혜택",
+          "en": "We offer free returns for 30 days to encourage you to sleep on the mattress at home before you decide.",
+          "ko": "부담 없이 집에서 직접 주무셔 보고 결정하시라고 30일 무료 반품을 해 드려요.",
+          "key": "encourage you to sleep on the mattress"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 4 · 선호(A vs B)",
+    "scope": "Part 4 의견 · 두 조각 선호(A vs B) 질문 · 전체 답변 — 오늘 문장 ⑤⑥⑨⑩이 들어 있어요.",
+    "question": {
+      "en": "Some people like to spend their money on experiences, such as travel or concerts, while others prefer to buy things they can keep, like gadgets or a nice car. Which do you think is a better way to spend money? And why do you think so many young Koreans are choosing experiences these days?",
+      "ko": "어떤 사람은 여행이나 공연 같은 경험에 돈 쓰는 걸 좋아하고, 어떤 사람은 전자기기나 좋은 차처럼 계속 가질 수 있는 물건 사는 걸 더 좋아합니다. 어느 쪽이 돈을 더 잘 쓰는 방법이라고 생각하나요? 그리고 요즘 왜 그렇게 많은 한국 젊은이들이 경험을 택한다고 생각하나요?"
+    },
+    "passage": null,
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      {
+        "en": "The way I see it, experiences beat possessions.",
+        "ko": "제가 보기엔 물건보다 경험이 나아요."
+      },
+      {
+        "en": "A new phone feels outdated within months, but a good trip keeps paying off, since looking back on it makes you happy all over again.",
+        "ko": "새 휴대폰은 몇 달만 지나도 구식처럼 느껴지지만, 좋은 여행은 두고두고 남는 장사예요. 돌아볼 때마다 다시 행복해지니까요.",
+        "key": "makes you happy"
+      },
+      {
+        "en": "Experiences also bring people closer; my family still laughs about our Jeju trip for my parents’ fortieth anniversary.",
+        "ko": "경험은 사람 사이도 더 가깝게 해 줘요. 저희 가족은 부모님 결혼 40주년에 다녀온 제주 여행 얘기로 지금도 웃어요."
+      },
+      {
+        "en": "To be fair, a good laptop can save you hours of frustration, but it rarely gives you a story you’ll still be telling a decade from now.",
+        "ko": "물론 좋은 노트북이 있으면 속 터지며 버리는 시간을 몇 시간씩 아낄 수 있죠. 하지만 10년 뒤에도 계속 꺼낼 이야깃거리를 주는 일은 드물어요.",
+        "key": "save you hours of frustration"
+      },
+      {
+        "en": "As to why young Koreans prefer experiences, sky-high housing prices have led many to give up on owning a home, so a trip feels like a reward within reach.",
+        "ko": "한국 젊은이들이 왜 경험을 더 좋아하느냐 하면, 치솟는 집값 때문에 많은 사람이 내 집 마련을 포기했고, 그래서 여행이 손에 닿는 보상처럼 느껴지는 거예요.",
+        "key": "led many to give up on owning a home"
+      },
+      {
+        "en": "Plus, trips simply make better Instagram posts.",
+        "ko": "게다가 인스타그램에 올리기에도 여행이 훨씬 좋고요."
+      },
+      {
+        "en": "Overall, I’d encourage anyone who’s torn between a gadget and a trip to book the trip.",
+        "ko": "종합하면, 기기와 여행 사이에서 고민하는 사람에게는 여행을 예약하라고 권하고 싶어요.",
+        "key": "encourage anyone who’s torn between a gadget and a trip to book the trip"
+      }
+    ],
+    "checkup": null,
+    "flow": "주장 → 근거 1(오래 남는 행복) → 근거 2 + 예시(가족 제주 여행) → 반론 인정 + 재반박 → 두 번째 질문: 원인 1(집값) + 원인 2(SNS) → 결론(추천)"
+  },
+  "sources": []
+}
