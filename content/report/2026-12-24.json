@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-24",
+  "title": "도구가 정확해도 AI 에이전트는 틀린다 — 오류는 모두 처리 단계에서",
+  "source": {
+    "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+    "url": "https://arxiv.org/abs/2611.41691",
+    "publisher": "arXiv (University of Michigan · GM R&D)",
+    "published": "2026-11-30"
+  },
+  "script": [
+    {
+      "en": "I'd like to brief you on a recent AI study co-authored by GM researchers.",
+      "ko": "GM 연구진이 공동 참여한 최근 AI 연구에 관해 보고드리겠습니다.",
+      "key": "I'd like to brief you on",
+      "more": [
+        "brief A on B는 'A에게 B를 요점 보고하다'예요. ✗ brief to you → ✓ brief you on."
+      ]
+    },
+    {
+      "en": "The main finding is that AI agents can make mistakes even with reliable tools.",
+      "ko": "주요 결과는 도구가 정확해도 AI 에이전트는 실수할 수 있다는 점입니다.",
+      "key": "can make mistakes even with reliable tools"
+    },
+    {
+      "en": "In the study, six AI agents answered questions about weld quality and equipment wear.",
+      "ko": "이 연구에서는 AI 에이전트 6개가 용접 품질과 설비 마모에 관한 질문에 답했습니다.",
+      "key": "answered questions about weld quality",
+      "more": [
+        "논문의 tool wear(용접 공구 마모)를 equipment wear로 바꿨어요. 소프트웨어 'tool'과 헷갈리지 않게 하려는 거예요."
+      ]
+    },
+    {
+      "en": "To do this, each agent pulled data from a monitoring tool, step by step.",
+      "ko": "이를 위해 각 에이전트는 모니터링 도구에서 데이터를 단계별로 가져왔습니다.",
+      "key": "pulled data from a monitoring tool"
+    },
+    {
+      "en": "The results varied widely, from about 40% to 100% correct, depending on the model.",
+      "ko": "결과는 모델에 따라 정답률 약 40%에서 100%까지 크게 차이가 났습니다.",
+      "key": "The results varied widely",
+      "more": [
+        "vary는 '베어리'[ˈveri]로 읽어요. ✗ '바리'."
+      ]
+    },
+    {
+      "en": "More importantly, every error came from how the agents handled these steps.",
+      "ko": "더 중요한 점은, 모든 오류가 에이전트가 이 단계들을 처리하는 방식에서 나왔다는 것입니다.",
+      "key": "every error came from how the agents handled"
+    },
+    {
+      "en": "For us, this means testing the whole agent, not just the tools it uses.",
+      "ko": "저희에게는 사용하는 도구만이 아니라 에이전트 전체를 시험해야 한다는 뜻입니다.",
+      "key": "testing the whole agent, not just the tools",
+      "more": [
+        "말할 때는 not only보다 not just가 더 자연스러워요."
+      ]
+    },
+    {
+      "en": "Our digital twin environment could be a safe place to run these tests.",
+      "ko": "저희 디지털 트윈 환경이 이런 시험을 안전하게 해 볼 수 있는 곳이 될 수 있습니다.",
+      "key": "a safe place to run these tests"
+    },
+    {
+      "en": "That said, the study covered only one welding process and two AI vendors.",
+      "ko": "다만 이 연구는 용접 공정 하나와 AI 업체 두 곳만 다뤘습니다.",
+      "key": "That said, the study covered only"
+    },
+    {
+      "en": "With your approval, we would like to pilot one agent and log every step.",
+      "ko": "승인해 주시면 에이전트 하나를 시범 적용하면서 모든 단계를 기록해 보고자 합니다.",
+      "key": "we would like to pilot one agent",
+      "more": [
+        "pilot·log는 여기서 동사예요: pilot a new tool(시범 적용하다), log every step(기록하다)."
+      ]
+    },
+    {
+      "en": "I'll share a one-page plan after the holiday, if that works for you.",
+      "ko": "괜찮으시다면 연휴가 지난 뒤 한 장짜리 계획안을 공유드리겠습니다.",
+      "key": "if that works for you",
+      "more": [
+        "상대 사정을 묻는 공손한 마무리예요. 더 격식을 갖추려면 if that is convenient for you."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "I'd like to brief you on ___.",
+      "use": "보고를 시작할 때",
+      "example": {
+        "en": "I'd like to brief you on this week's line trial.",
+        "ko": "이번 주 라인 시험 결과를 보고드리겠습니다.",
+        "key": "I'd like to brief you on"
+      }
+    },
+    {
+      "frame": "___ varied widely, depending on ___.",
+      "use": "결과 편차를 말할 때",
+      "example": {
+        "en": "Cycle times varied widely, depending on the shift.",
+        "ko": "사이클 타임은 근무조에 따라 크게 달랐습니다.",
+        "key": "varied widely, depending on"
+      }
+    },
+    {
+      "frame": "More importantly, ___.",
+      "use": "더 중요한 점을 강조할 때",
+      "example": {
+        "en": "More importantly, there were no safety issues during the test.",
+        "ko": "더 중요한 것은 시험 중 안전 문제가 없었다는 점입니다.",
+        "key": "More importantly, there were no safety issues"
+      }
+    },
+    {
+      "frame": "For us, this means ___, not just ___.",
+      "use": "우리에게 주는 의미",
+      "example": {
+        "en": "For us, this means checking the whole line, not just one station.",
+        "ko": "저희에게는 한 공정이 아니라 라인 전체를 점검해야 한다는 뜻입니다.",
+        "key": "the whole line, not just one station"
+      }
+    },
+    {
+      "frame": "I'll share ___, if that works for you.",
+      "use": "후속 일정을 정중히 제안",
+      "example": {
+        "en": "I'll share the draft on Monday morning, if that works for you.",
+        "ko": "괜찮으시다면 월요일 오전에 초안을 공유드리겠습니다.",
+        "key": "if that works for you"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "co-authored by",
+      "ko": "~가 공동 저자인"
+    },
+    {
+      "en": "main finding",
+      "ko": "주요 결과"
+    },
+    {
+      "en": "pull data from",
+      "ko": "~에서 데이터를 가져오다"
+    },
+    {
+      "en": "step by step",
+      "ko": "단계별로"
+    },
+    {
+      "en": "depending on",
+      "ko": "~에 따라"
+    },
+    {
+      "en": "handle",
+      "ko": "처리하다, 다루다"
+    },
+    {
+      "en": "pilot",
+      "ko": "(동사) 시범 적용하다"
+    },
+    {
+      "en": "log",
+      "ko": "(동사) 기록하다"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "추적성 확보",
+      "en": "be able to trace every step"
+    },
+    {
+      "ko": "오류 원인 분석",
+      "en": "find out why the errors happened"
+    },
+    {
+      "ko": "운영 비용 최적화",
+      "en": "keep running costs low"
+    },
+    {
+      "ko": "단계적 확대 적용",
+      "en": "roll it out step by step"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "Would this be expensive to run?",
+        "ko": "운영 비용이 많이 들까요?"
+      },
+      "a": {
+        "en": "It depends on the model. In the study, costs per task differed by up to 16 times.",
+        "ko": "모델에 따라 다릅니다. 연구에서는 작업당 비용이 최대 16배까지 차이 났습니다.",
+        "key": "It depends on the model"
+      }
+    },
+    {
+      "q": {
+        "en": "What kind of mistakes did the agents make?",
+        "ko": "에이전트들은 어떤 실수를 했나요?"
+      },
+      "a": {
+        "en": "Most errors came from skipping the data that decided the answer. A few came from combining the results incorrectly.",
+        "ko": "대부분은 답을 좌우하는 데이터를 건너뛴 데서 나왔고, 일부는 결과를 잘못 종합한 데서 나왔습니다.",
+        "key": "skipping the data that decided the answer"
+      }
+    }
+  ]
+}
