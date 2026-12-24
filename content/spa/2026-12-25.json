@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-25",
+  "title": "Day 24 · Part 5 그래프(라인) — 유아용품 vs 반려동물 용품 매출",
+  "day": 24,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 올해의 성과",
+      "en": "What I’m proudest of this year is getting our plant in India to switch from paper checklists to tablets, which has nearly eliminated data entry errors.",
+      "ko": "올해 제일 뿌듯한 건 인도 공장이 종이 점검표를 버리고 태블릿으로 바꾸게 만든 거예요. 덕분에 입력 실수가 거의 사라졌어요.",
+      "key": "getting our plant in India to switch",
+      "frame": "get + 대상 + to 동사 (설득해서 ~하게 만들다)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책 — 건강",
+          "en": "The best way to get office workers to move more is to put printers and water coolers at the far end of each floor.",
+          "ko": "직장인을 더 움직이게 하는 가장 좋은 방법은 프린터와 정수기를 층마다 맨 끝에 두는 거예요.",
+          "key": "get office workers to move"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 인물",
+          "en": "To get local farmers to trust his new seeds, the scientist planted them on his own land and asked the farmers to compare harvests.",
+          "ko": "그 과학자는 동네 농부들이 새 씨앗을 믿게 하려고 자기 땅에 직접 심고, 농부들에게 수확을 비교해 보라고 했어요.",
+          "key": "get local farmers to trust"
+        },
+        {
+          "tag": "Part 1 · 가족",
+          "en": "It took months, but I finally got my dad to participate in a weekly walking program at his community center.",
+          "ko": "몇 달 걸렸지만, 결국 아버지가 동네 복지관의 주간 걷기 프로그램에 참여하시게 만들었어요.",
+          "key": "got my dad to participate in"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 영어 공부·업무",
+      "en": "Participating in English-only meetings with our Frankfurt office every Thursday has made me much more comfortable speaking off the cuff.",
+      "ko": "매주 목요일 프랑크푸르트 사무소와 영어로만 하는 회의에 참여하면서, 준비 없이 즉석에서 말하는 게 훨씬 편해졌어요.",
+      "key": "has made me much more comfortable",
+      "frame": "make + 대상 + 형용사(비교급 much more ~) · participate in (in 꼭)",
+      "examples": [
+        {
+          "tag": "Part 4 · 찬반 근거 — 야간 근무",
+          "en": "A short nap break would make night-shift workers far more alert, since even a moment of drowsiness can cause a serious accident.",
+          "ko": "짧은 낮잠 시간을 주면 야간 근무자들의 정신이 훨씬 또렷해질 거예요. 잠깐 조는 것만으로도 큰 사고가 날 수 있으니까요.",
+          "key": "make night-shift workers far more alert"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 장점",
+          "en": "The extra-large screen makes this tablet perfect for older customers who struggle to read small text on their phones.",
+          "ko": "화면이 아주 커서, 이 태블릿은 휴대폰의 작은 글씨를 읽기 힘든 어르신 고객에게 딱이에요.",
+          "key": "makes this tablet perfect"
+        },
+        {
+          "tag": "Part 3 · Check-up 답",
+          "en": "According to the passage, the redesigned app made first-time users far more willing to shop online, and sales doubled within a year.",
+          "ko": "지문에 따르면 앱을 새로 디자인하자 처음 쓰는 사용자들이 온라인 쇼핑을 훨씬 적극적으로 하게 됐고, 1년 만에 매출이 두 배가 됐어요.",
+          "key": "made first-time users far more willing"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 설명형 요약 — 용어",
+      "en": "The passage is about “shrinkflation,” which happens when rising costs lead companies to quietly shrink their products instead of raising prices.",
+      "ko": "이 지문은 ‘슈링크플레이션’에 관한 내용이에요. 원가가 오르면 기업이 가격을 올리는 대신 제품 크기를 슬그머니 줄이는 현상이죠.",
+      "key": "lead companies to quietly shrink",
+      "frame": "lead + 대상 + to 동사 (결국 ~하게 만들다, to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 4 · 원인·이유 — 생활 변화",
+          "en": "Delivery apps have led many young people to cook at home far less than their parents did.",
+          "ko": "배달 앱이 생기면서 많은 젊은 사람이 부모 세대보다 집에서 요리를 훨씬 덜 하게 됐어요.",
+          "key": "have led many young people to cook"
+        },
+        {
+          "tag": "Part 1 · 건강 — 과거 경험",
+          "en": "A painful knee injury two years ago led me to swap running for swimming, and I’ve never felt better.",
+          "ko": "2년 전 무릎을 심하게 다치면서 달리기를 수영으로 바꿨는데, 지금이 제일 컨디션이 좋아요.",
+          "key": "led me to swap"
+        },
+        {
+          "tag": "Part 5 · 그래프 이유 추측",
+          "en": "Space heater sales probably jumped that year because higher gas bills led many families to heat only the room they were using.",
+          "ko": "그해 전기난로 판매가 뛴 건 아마 가스비가 올라서 많은 가정이 쓰는 방만 데웠기 때문일 거예요.",
+          "key": "led many families to heat"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · Follow-up — 비슷한 내 경험",
+      "en": "Come to think of it, I’ve noticed bags of my favorite chips getting lighter over the past year, even though the price hasn’t gone up at all.",
+      "ko": "생각해 보니 지난 1년 사이 제가 좋아하는 과자 봉지가 점점 가벼워지는 게 느껴졌어요. 가격은 하나도 안 올랐는데도요.",
+      "key": "noticed bags of my favorite chips getting lighter",
+      "frame": "notice + 대상 + -ing (~가 ~하는 게 눈에 띄다)",
+      "examples": [
+        {
+          "tag": "Part 5 · 배경 사진 — 계절 추측",
+          "en": "In the background, I notice a few joggers wearing shorts, and the trees are full of green leaves, so it’s probably early summer.",
+          "ko": "뒤쪽에 반바지 차림으로 달리는 사람이 몇 명 보이고 나무에 초록 잎이 무성한 걸 보니, 아마 초여름인 것 같아요.",
+          "key": "notice a few joggers wearing shorts"
+        },
+        {
+          "tag": "Part 1 · 사는 곳 — 동네 변화",
+          "en": "When I moved back to my hometown last year, I noticed a lot of people pushing their dogs around in strollers.",
+          "ko": "작년에 고향으로 다시 이사 왔을 때, 강아지를 유모차에 태워 다니는 사람이 많은 게 눈에 띄었어요.",
+          "key": "noticed a lot of people pushing their dogs"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 조직 관리",
+          "en": "Managers who notice an employee struggling should step in early, before a small problem turns into a resignation letter.",
+          "ko": "직원이 힘들어하는 게 보이면 관리자는 일찍 나서야 해요. 작은 문제가 사직서로 번지기 전에요.",
+          "key": "notice an employee struggling"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 원인·이유 — 저출산",
+      "en": "Long working hours force many young couples to choose between building a career and raising a family, and a growing number of them are putting their careers first.",
+      "ko": "긴 근무 시간 때문에 많은 젊은 부부가 커리어와 육아 중 하나를 골라야 하고, 커리어를 먼저 택하는 부부가 점점 늘고 있어요.",
+      "key": "force many young couples to choose",
+      "frame": "force + 대상 + to 동사 (어쩔 수 없이 ~하게 만들다) · a growing number of + 복수명사 + are",
+      "examples": [
+        {
+          "tag": "Part 1 · 위기 극복 경험",
+          "en": "A sudden system outage last March forced our team to process over 300 orders by hand in a single weekend.",
+          "ko": "지난 3월 갑자기 시스템이 멈추는 바람에, 저희 팀은 주말 단 이틀 만에 300건 넘는 주문을 수작업으로 처리해야 했어요.",
+          "key": "forced our team to process"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 회사",
+          "en": "A fire that destroyed the toy maker’s only factory forced the company to outsource production, which, surprisingly, ended up lowering its costs.",
+          "ko": "하나뿐인 공장이 불에 타면서 그 장난감 회사는 생산을 외주로 돌려야 했는데, 놀랍게도 오히려 비용이 줄었어요.",
+          "key": "forced the company to outsource"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 비교",
+          "en": "Most brands force you to buy the charger separately, but this phone comes with a fast charger right in the box.",
+          "ko": "대부분의 브랜드는 충전기를 따로 사야 하지만, 이 폰은 상자 안에 고속 충전기가 들어 있어요.",
+          "key": "force you to buy"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박 — 사내 AI 도구",
+      "en": "Data leaks are a valid concern, but banning AI tools altogether would only make us less competitive than rivals who use them every day.",
+      "ko": "정보 유출 걱정은 충분히 일리 있어요. 하지만 AI 도구를 아예 금지하면, 매일 그걸 쓰는 경쟁사보다 뒤처지기만 할 거예요.",
+      "key": "make us less competitive",
+      "frame": "~ is/are a valid concern, but ~ (반론 인정 → 재반박) · make + 대상 + 비교급(less ~ than)",
+      "examples": [
+        {
+          "tag": "Part 4 · 찬반 — 사내 CCTV",
+          "en": "Privacy is a valid concern, but cameras in the parking garage would make the garage far safer for employees who work late.",
+          "ko": "사생활 걱정도 맞는 말이지만, 주차장에 카메라가 있으면 늦게까지 일하는 직원들에게 주차장이 훨씬 안전해질 거예요.",
+          "key": "make the garage far safer"
+        },
+        {
+          "tag": "Part 1 · 사는 곳 — 선택 이유",
+          "en": "The rent was a real concern, but living close to the office has made my evenings much more relaxing.",
+          "ko": "월세가 정말 걱정이었지만, 회사 근처에 살면서 저녁 시간이 훨씬 여유로워졌어요.",
+          "key": "has made my evenings much more relaxing"
+        },
+        {
+          "tag": "Part 5 · 사진 2장 비교",
+          "en": "The office in Picture A is smaller, but its big windows make it much brighter and more inviting than the one in Picture B.",
+          "ko": "사진 A의 사무실이 더 작긴 하지만, 큰 창 덕분에 사진 B보다 훨씬 밝고 아늑해 보여요.",
+          "key": "make it much brighter and more inviting"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 큰 변화 — 역전",
+      "en": "Pet products pulled ahead of baby products in 2022 and kept climbing to 148 billion won, leaving the baby category a distant second at 75 billion.",
+      "ko": "반려동물 용품은 2022년에 유아용품을 앞질렀고, 그 뒤로도 1,480억 원까지 계속 올라 750억 원에 그친 유아용품을 한참 뒤로 따돌렸어요.",
+      "key": "leaving the baby category a distant second",
+      "frame": "leave + 대상 + 명사/형용사 (~를 …인 상태로 남기다: a distant second / free / unprepared / broke)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 — 연말",
+          "en": "Finishing the year-end report two days early left me free to participate in our team’s volunteer day.",
+          "ko": "연말 보고서를 이틀 일찍 끝낸 덕분에 팀 봉사활동 날에 마음 편히 참여할 수 있었어요.",
+          "key": "left me free to participate in"
+        },
+        {
+          "tag": "Part 4 · 단점",
+          "en": "Cutting the training budget might save money this year, but it would leave new hires unprepared for the challenges they’ll face.",
+          "ko": "교육 예산을 줄이면 올해 돈은 아끼겠지만, 신입들은 앞으로 부딪힐 어려움에 대비하지 못한 채 일을 시작하게 될 거예요.",
+          "key": "leave new hires unprepared"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 인물",
+          "en": "When the young designer lost his biggest client, the loss left him almost broke, but it also pushed him to launch his own brand.",
+          "ko": "그 젊은 디자이너는 가장 큰 고객을 잃고 거의 빈털터리가 됐지만, 그 일을 계기로 자기 브랜드를 내게 됐어요.",
+          "key": "left him almost broke"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 이유 추측",
+      "en": "These changes are probably happening because far fewer babies are being born than a decade ago, and more people living alone consider their pets part of the family.",
+      "ko": "이런 변화는 아마 10년 전보다 태어나는 아기가 훨씬 줄어든 데다, 혼자 살면서 반려동물을 가족으로 여기는 사람이 늘었기 때문일 거예요.",
+      "key": "consider their pets part of the family",
+      "frame": "consider + 대상 + 명사 (~를 …로 여기다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기 평가",
+          "en": "My coworkers consider me the calmest person on our team, probably because I never raise my voice, even when a shipment is late.",
+          "ko": "동료들은 저를 팀에서 제일 침착한 사람으로 봐요. 아마 납품이 늦어져도 언성을 높이는 법이 없어서일 거예요.",
+          "key": "consider me the calmest person"
+        },
+        {
+          "tag": "Part 4 · 찬반 근거 — 유연근무",
+          "en": "Most young job seekers now consider flexible hours a must, so companies that refuse to offer them will struggle to hire.",
+          "ko": "요즘 젊은 구직자 대부분은 유연근무를 필수로 여겨서, 이를 거부하는 회사는 사람 뽑기가 힘들 거예요.",
+          "key": "consider flexible hours a must"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 1인칭 화자",
+          "en": "At first, the speaker’s parents considered her career change a huge mistake, but now they’re her biggest fans.",
+          "ko": "처음엔 화자의 부모님이 그녀의 진로 변경을 큰 실수로 여기셨지만, 지금은 누구보다 든든한 응원군이에요.",
+          "key": "considered her career change a huge mistake"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 예측으로 마무리",
+      "en": "If these trends continue, I wouldn’t be surprised to see pet product sales top 200 billion won and baby product sales fall below 50 billion by 2030.",
+      "ko": "이 추세가 이어지면 2030년까지 반려동물 용품 매출은 2,000억 원을 넘고, 유아용품 매출은 500억 원 아래로 떨어져도 놀랍지 않을 거예요.",
+      "key": "see pet product sales top 200 billion won and baby product sales fall below 50 billion",
+      "frame": "see + 대상 + 동사원형 (I wouldn’t be surprised to see ~ = ~해도 놀랍지 않다) · top = 넘어서다",
+      "examples": [
+        {
+          "tag": "Part 4 · 미래 변화 — 고령화",
+          "en": "As Korea’s population ages, I wouldn’t be surprised to see more companies hire workers in their sixties and seventies.",
+          "ko": "한국이 고령화될수록 60~70대를 채용하는 회사가 늘어나도 놀랍지 않을 거예요.",
+          "key": "see more companies hire workers"
+        },
+        {
+          "tag": "Part 3 · Follow-up — 내 생각",
+          "en": "Given how popular the program has been, I wouldn’t be surprised to see other cities copy it within a few years.",
+          "ko": "그 프로그램이 이렇게 인기인 걸 보면, 몇 년 안에 다른 도시들이 따라 해도 놀랍지 않을 거예요.",
+          "key": "see other cities copy it"
+        },
+        {
+          "tag": "Part 1 · 출장 경험",
+          "en": "When I visited a partner’s factory in Germany, I was surprised to see a robot stop the moment a worker stepped too close.",
+          "ko": "독일 협력사 공장에 갔을 때, 작업자가 너무 가까이 다가가자 로봇이 바로 멈추는 걸 보고 놀랐어요.",
+          "key": "see a robot stop",
+          "note": "변형: 과거 — I was surprised to see + 대상 + 동사원형"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 결론",
+      "en": "At the end of the day, people go with whatever saves them the most time and hassle, even if it costs them a little more.",
+      "ko": "결국 사람들은 돈이 조금 더 들더라도 시간과 수고를 가장 많이 덜어 주는 쪽을 택해요.",
+      "key": "saves them the most time and hassle",
+      "frame": "save + 사람 + 사물 (4형식: ~에게 ~를 덜어 주다) · cost + 사람 + 돈 (4형식)",
+      "examples": [
+        {
+          "tag": "Part 1 · 아침 습관",
+          "en": "Laying out my clothes the night before saves me ten minutes every morning, which is a lifesaver on Mondays.",
+          "ko": "전날 밤에 입을 옷을 꺼내 두면 아침마다 10분이 절약되는데, 월요일엔 그게 정말 큰 도움이 돼요.",
+          "key": "saves me ten minutes"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 혜택",
+          "en": "Signing up today saves you 20 percent on your first year, and installation is completely free.",
+          "ko": "오늘 가입하시면 첫해 요금이 20% 할인되고, 설치는 완전히 무료예요.",
+          "key": "saves you 20 percent"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The passage says the new scheduling system saved the hospital’s nurses nearly an hour of paperwork per shift.",
+          "ko": "지문에 따르면 새 근무표 시스템 덕분에 그 병원 간호사들은 근무 한 번에 서류 작업을 거의 한 시간씩 덜었어요.",
+          "key": "saved the hospital’s nurses nearly an hour of paperwork"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 5 · 그래프(라인)",
+    "scope": "Part 5 그래프 · 묘사 + 이유 + 예측 전체 답변 — 오늘 문장 ⑦⑧⑨가 들어 있어요.",
+    "question": {
+      "en": "Please describe this graph. Why do you think these changes have happened, and what do you think the numbers will look like in a few years?",
+      "ko": "이 그래프를 설명해 주세요. 이런 변화가 왜 생겼다고 생각하나요? 그리고 몇 년 뒤엔 수치가 어떻게 될 것 같나요?"
+    },
+    "chart": {
+      "title": "Department Store Chain A: Annual Sales by Category, 2018–2025",
+      "unit": "billion won",
+      "caption": "가상 데이터",
+      "labels": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Baby products",
+          "values": [
+            120,
+            115,
+            108,
+            101,
+            94,
+            87,
+            81,
+            75
+          ]
+        },
+        {
+          "name": "Pet products",
+          "values": [
+            40,
+            49,
+            62,
+            78,
+            97,
+            116,
+            133,
+            148
+          ]
+        }
+      ]
+    },
+    "lines": [
+      {
+        "en": "This line graph shows Chain A’s baby and pet product sales from 2018 to 2025, in billions of won.",
+        "ko": "이 선 그래프는 A 백화점 체인의 2018~2025년 유아용품·반려동물 용품 매출을 10억 원 단위로 보여 줘요."
+      },
+      {
+        "en": "Pet product sales nearly quadrupled, from 40 to 148 billion won, while baby products slid from 120 to 75 billion.",
+        "ko": "반려동물 용품 매출은 400억 원에서 1,480억 원으로 거의 네 배가 됐지만, 유아용품 매출은 1,200억 원에서 750억 원으로 줄었어요."
+      },
+      {
+        "en": "Pet products pulled ahead in 2022 and kept climbing, leaving the baby category a distant second.",
+        "ko": "반려동물 용품은 2022년에 앞서 나간 뒤로도 계속 올라, 유아용품을 한참 뒤로 따돌렸어요.",
+        "key": "leaving the baby category a distant second"
+      },
+      {
+        "en": "These changes are probably happening because far fewer babies are being born than a decade ago, and more people living alone consider their pets part of the family.",
+        "ko": "이런 변화는 아마 10년 전보다 태어나는 아기가 훨씬 줄어든 데다, 혼자 살면서 반려동물을 가족으로 여기는 사람이 늘었기 때문일 거예요.",
+        "key": "consider their pets part of the family"
+      },
+      {
+        "en": "If these trends continue, I wouldn’t be surprised to see pet product sales top 200 billion won and baby product sales fall below 50 billion by 2030.",
+        "ko": "이 추세가 이어지면 2030년까지 반려동물 용품 매출은 2,000억 원을 넘고, 유아용품 매출은 500억 원 아래로 떨어져도 놀랍지 않을 거예요.",
+        "key": "see pet product sales top 200 billion won and baby product sales fall below 50 billion"
+      }
+    ],
+    "flow": "그래프 소개(무엇·기간·단위) → 큰 변화(반려동물 약 4배↑ · 유아용품↓) → 역전(2022)·격차 → 이유 추측 2개(출생아 감소 · 반려동물을 가족으로 여기는 1인 가구 증가) → 예측 2개(반려동물 2,000억↑ · 유아용품 500억↓)"
+  },
+  "sources": [
+    {
+      "title": "Childbirths in South Korea rebound for 1st time in 9 years in 2024 on post-pandemic weddings (Korea Times/Yonhap)",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20250226/childbirths-in-south-korea-rebound-for-1st-time-in-9-years-in-2024-on-post-pandemic-weddings"
+    }
+  ]
+}
