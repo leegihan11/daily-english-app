@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-25",
+  "title": "AI가 라인 생산량을 시뮬레이션 수준으로 예측, 버퍼 설계 13분→1분",
+  "source": {
+    "title": "A Transformer that estimates the throughput of serial production lines from the processing-time distribution of each station",
+    "url": "https://arxiv.org/abs/2612.11536",
+    "publisher": "arXiv (University of Naples Federico II)",
+    "published": "2026-12-08"
+  },
+  "script": [
+    {
+      "en": "If you have a moment, I'd like to share a study on line design.",
+      "ko": "시간 괜찮으시면, 라인 설계에 관한 연구 하나를 공유드리겠습니다.",
+      "key": "If you have a moment",
+      "more": [
+        "상대의 시간을 먼저 배려하는 공손한 시작이에요. 더 격식을 갖추려면 If you have a few minutes, ~."
+      ]
+    },
+    {
+      "en": "Put simply, an AI model can predict line output almost as accurately as simulation.",
+      "ko": "쉽게 말씀드리면, AI 모델이 시뮬레이션과 거의 같은 정확도로 라인 생산량을 예측할 수 있습니다.",
+      "key": "almost as accurately as simulation",
+      "more": [
+        "accurately는 '애큐러틀리'[ˈækjərətli], 강세는 첫 음절 AC예요. ✗ '어큐레이틀리'.",
+        "Put simply와 Simply put은 둘 다 '쉽게 말하면'이에요."
+      ]
+    },
+    {
+      "en": "The model first learned from more than a million simulated production lines.",
+      "ko": "이 모델은 먼저 100만 개가 넘는 가상 생산 라인으로 학습했습니다.",
+      "key": "learned from more than a million",
+      "more": [
+        "원문은 약 172만 개 라인이에요. 말로 할 때는 more than a million처럼 반올림하면 기억하기 쉬워요."
+      ]
+    },
+    {
+      "en": "For a new line, it mainly needs each station's cycle times and buffer sizes.",
+      "ko": "새 라인을 검토할 때는 주로 각 공정의 사이클 타임과 버퍼 크기만 있으면 됩니다.",
+      "key": "each station's cycle times and buffer sizes"
+    },
+    {
+      "en": "In a camshaft line test, choosing buffer sizes took about one minute instead of 13.",
+      "ko": "캠샤프트 라인 시험에서는 버퍼 크기를 정하는 데 13분이 아니라 약 1분이 걸렸습니다.",
+      "key": "about one minute instead of 13",
+      "more": [
+        "원문 수치: AI 탐색과 시뮬레이션 검증을 합쳐 약 1분, 시뮬레이션만으로 탐색·검증하면 13분이에요. 실제 공장이 아니라 공개된 공장 데이터로 한 시뮬레이션 시험이에요.",
+        "instead of 13 뒤의 minutes는 앞에서 말했으니 빼도 자연스러워요."
+      ]
+    },
+    {
+      "en": "For us, this could be a quick way to compare line designs early on.",
+      "ko": "저희에게는 초기 단계에서 라인 설계안을 빠르게 비교하는 방법이 될 수 있습니다.",
+      "key": "a quick way to compare line designs",
+      "more": [
+        "early on은 '초기에'예요. 문장 끝에 붙여요. ✗ early on stage."
+      ]
+    },
+    {
+      "en": "The best designs could then go to our digital twin for a final check.",
+      "ko": "그다음 가장 좋은 설계안만 디지털 트윈으로 넘겨 최종 확인을 할 수 있습니다.",
+      "key": "go to our digital twin for a final check"
+    },
+    {
+      "en": "However, the study only covered simple lines with one part type, not mixed-model lines.",
+      "ko": "다만 이 연구는 한 가지 부품만 만드는 단순한 라인만 다뤘고, 혼류 생산 라인은 다루지 않았습니다.",
+      "key": "the study only covered simple lines",
+      "more": [
+        "혼류 생산은 mixed-model production이에요. ✗ mixing line."
+      ]
+    },
+    {
+      "en": "If you agree, I would suggest a pilot on one of our simpler lines.",
+      "ko": "동의해 주시면, 비교적 단순한 저희 라인 하나에서 시범 적용을 제안드립니다.",
+      "key": "I would suggest a pilot",
+      "more": [
+        "one of our simpler lines는 특정 라인을 콕 집지 않고 정중하게 범위를 말하는 표현이에요."
+      ]
+    },
+    {
+      "en": "I'd be happy to walk you through the details at your convenience.",
+      "ko": "편하신 때에 자세한 내용을 차근차근 설명드리겠습니다.",
+      "key": "walk you through the details at your convenience",
+      "more": [
+        "at your convenience는 일정을 상대에게 맡기는 격식 표현이에요. 비슷한 말: whenever suits you."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "If you have a moment, I'd like to ___.",
+      "use": "보고를 시작할 때",
+      "example": {
+        "en": "If you have a moment, I'd like to review the launch schedule.",
+        "ko": "시간 괜찮으시면 양산 일정을 함께 검토드리고 싶습니다.",
+        "key": "If you have a moment, I'd like to"
+      }
+    },
+    {
+      "frame": "___ almost as accurately as ___.",
+      "use": "성능을 비교로 말할 때",
+      "example": {
+        "en": "The camera checks welds almost as accurately as a skilled inspector.",
+        "ko": "이 카메라는 숙련 검사원과 거의 같은 정확도로 용접을 검사합니다.",
+        "key": "almost as accurately as"
+      }
+    },
+    {
+      "frame": "For us, this could be a quick way to ___.",
+      "use": "우리 쪽 활용을 말할 때",
+      "example": {
+        "en": "For us, this could be a quick way to find bottlenecks.",
+        "ko": "저희에게는 병목 공정을 빠르게 찾는 방법이 될 수 있습니다.",
+        "key": "this could be a quick way to"
+      }
+    },
+    {
+      "frame": "However, the study only covered ___, not ___.",
+      "use": "한계를 말할 때",
+      "example": {
+        "en": "However, the study only covered sedans, not SUVs.",
+        "ko": "다만 이 연구는 세단만 다뤘고 SUV는 다루지 않았습니다.",
+        "key": "the study only covered sedans, not SUVs"
+      }
+    },
+    {
+      "frame": "I'd be happy to walk you through ___ at your convenience.",
+      "use": "정중히 마무리할 때",
+      "example": {
+        "en": "I'd be happy to walk you through the budget at your convenience.",
+        "ko": "편하신 때에 예산안을 차근차근 설명드리겠습니다.",
+        "key": "walk you through the budget at your convenience"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "put simply",
+      "ko": "쉽게 말하면"
+    },
+    {
+      "en": "learn from",
+      "ko": "~로 학습하다"
+    },
+    {
+      "en": "early on",
+      "ko": "초기 단계에"
+    },
+    {
+      "en": "final check",
+      "ko": "최종 확인"
+    },
+    {
+      "en": "mixed-model line",
+      "ko": "혼류 생산 라인"
+    },
+    {
+      "en": "one of our ~",
+      "ko": "저희 ~ 중 하나"
+    },
+    {
+      "en": "walk A through B",
+      "ko": "B를 차근차근 설명하다"
+    },
+    {
+      "en": "at your convenience",
+      "ko": "편하신 때에"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "사전 검증",
+      "en": "check it before we build the line"
+    },
+    {
+      "ko": "대안 비교 검토",
+      "en": "compare a few options side by side"
+    },
+    {
+      "ko": "병목 공정 개선",
+      "en": "fix the slowest station"
+    },
+    {
+      "ko": "혼류 생산 대응",
+      "en": "handle several models on one line"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "How accurate is it?",
+        "ko": "얼마나 정확한가요?"
+      },
+      "a": {
+        "en": "On average, its results differed from simulation by only about 0.2%.",
+        "ko": "평균적으로 시뮬레이션 결과와 약 0.2%밖에 차이 나지 않았습니다.",
+        "key": "differed from simulation by only about 0.2%"
+      }
+    },
+    {
+      "q": {
+        "en": "Could we use it on our mixed-model lines?",
+        "ko": "저희 혼류 라인에도 쓸 수 있을까요?"
+      },
+      "a": {
+        "en": "Not yet. It is accurate only on the types of lines it has learned from.",
+        "ko": "아직은 어렵습니다. 학습한 종류의 라인에서만 정확합니다.",
+        "key": "accurate only on the types of lines"
+      }
+    }
+  ]
+}
