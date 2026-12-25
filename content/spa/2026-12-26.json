@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-26",
+  "title": "Day 25 · Part 1 가설 — 내가 내일 팀장이 된다면",
+  "day": 25,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 가설 질문 첫 문장",
+      "en": "If I were to lead a team, the first thing I’d do is have everyone email their weekly updates, so we could scrap our hour-long Monday meeting.",
+      "ko": "제가 팀을 맡게 된다면 가장 먼저 모두에게 주간 업무 현황을 메일로 보내게 할 거예요. 그러면 월요일마다 한 시간씩 하는 회의를 아예 없앨 수 있으니까요.",
+      "key": "have everyone email their weekly updates",
+      "frame": "have + 사람 + 동사원형 (~에게 ~하게 하다, to 없음) · If I were to ~, the first thing I’d do is ~",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책 — 공장 안전",
+          "en": "The simplest way to prevent accidents would be to have every new hire watch a short safety video before stepping onto the factory floor.",
+          "ko": "사고를 막는 가장 간단한 방법은 신입 직원 모두에게 작업 현장에 들어가기 전에 짧은 안전 영상을 보게 하는 거예요.",
+          "key": "have every new hire watch a short safety video"
+        },
+        {
+          "tag": "Part 1 · 과거 경험 — 해외 파견",
+          "en": "During my first week in Vietnam, our plant manager had me check every shipment by hand, which taught me more than any manual.",
+          "ko": "베트남에서 보낸 첫 주에 공장장님이 저한테 출하품을 하나하나 직접 확인하게 하셨는데, 어떤 매뉴얼보다 많이 배웠어요.",
+          "key": "had me check every shipment by hand"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 혜택",
+          "en": "If you order today, I’ll have our team deliver and install your new dishwasher free of charge by this Saturday.",
+          "ko": "오늘 주문하시면 이번 토요일까지 저희 팀이 새 식기세척기를 무료로 배송하고 설치까지 해 드릴게요.",
+          "key": "have our team deliver and install your new dishwasher"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 자기 평가 — 동료가 보는 나",
+      "en": "I’d want my team to describe me as someone who makes it safe to admit mistakes, since problems are much cheaper to fix while they’re still small.",
+      "ko": "팀원들이 저를 실수를 마음 편히 털어놓게 해 주는 사람이라고 말해 주면 좋겠어요. 문제는 작을 때 고쳐야 비용이 훨씬 덜 드니까요.",
+      "key": "makes it safe to admit mistakes",
+      "frame": "make it + 형용사 + to 동사 (it = 가목적어: ~하는 걸 …하게 만들다) · want + 사람 + to 동사 · 복수 주어 + are",
+      "examples": [
+        {
+          "tag": "Part 4 · 찬반 근거 — 자전거 도로",
+          "en": "More bike lanes would make it far safer to bike to work, so fewer people would drive and the air would get cleaner.",
+          "ko": "자전거 도로가 늘면 자전거 출근이 훨씬 안전해져서, 차를 모는 사람이 줄고 공기도 깨끗해질 거예요.",
+          "key": "make it far safer to bike to work"
+        },
+        {
+          "tag": "Part 1 · 과거 경험 — 입사 초기",
+          "en": "When I first joined the company, a senior engineer made it easy to ask basic questions by admitting she still looked things up every day.",
+          "ko": "처음 입사했을 때 한 선배 엔지니어가 자기도 아직 매일 검색해 본다고 털어놔서, 기본적인 질문도 편하게 할 수 있었어요.",
+          "key": "made it easy to ask basic questions"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 기능",
+          "en": "This app makes it simple to split the bill with friends, so nobody ends up doing math on a napkin.",
+          "ko": "이 앱이 있으면 친구들과 밥값을 간단하게 나눌 수 있어서, 냅킨에 계산하고 있을 일이 없어요.",
+          "key": "makes it simple to split the bill"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 이야기형 요약 첫 문장 — 회사",
+      "en": "The passage focuses on how a single viral post about wasteful packaging prompted a small skincare brand to switch to refillable bottles.",
+      "ko": "이 지문은 과대 포장을 꼬집은 SNS 글 하나가 퍼지면서, 한 작은 스킨케어 브랜드가 리필 용기로 바꾸게 된 과정을 다뤄요.",
+      "key": "prompted a small skincare brand to switch",
+      "frame": "prompt + 대상 + to 동사 (계기가 되어 ~하게 만들다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 건강 — 생활 습관을 바꾼 계기",
+          "en": "A warning from my doctor at last year’s checkup prompted me to cut back on late-night snacks and start walking to work.",
+          "ko": "작년 건강검진 때 의사 선생님께 경고를 듣고 나서, 야식을 줄이고 걸어서 출근하기 시작했어요.",
+          "key": "prompted me to cut back on late-night snacks"
+        },
+        {
+          "tag": "Part 4 · 해결책 — 일회용 컵",
+          "en": "A 300-won charge for paper cups would prompt more customers to bring their own mugs to cafés.",
+          "ko": "종이컵에 300원을 따로 받으면, 카페에 개인 컵을 가져오는 손님이 더 늘 거예요.",
+          "key": "prompt more customers to bring their own mugs"
+        },
+        {
+          "tag": "Part 3 · Check-up 답",
+          "en": "According to the passage, a sudden drop in sales prompted the CEO to visit every store and hear complaints straight from customers.",
+          "ko": "지문에 따르면 매출이 갑자기 떨어지자 CEO가 매장을 하나하나 찾아가 고객들에게서 직접 불만을 들었어요.",
+          "key": "prompted the CEO to visit every store"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · Follow-up — 비슷한 내 경험",
+      "en": "Actually, I watched my own company go through something similar last year, when one angry email from a major client led us to overhaul our entire shipping process.",
+      "ko": "사실 저도 작년에 저희 회사가 비슷한 일을 겪는 걸 지켜봤어요. 큰 고객사가 보낸 항의 메일 한 통 때문에 결국 배송 프로세스를 통째로 뜯어고쳤거든요.",
+      "key": "watched my own company go through something similar",
+      "frame": "watch + 대상 + 동사원형 (~가 ~하는 걸 지켜보다) · lead + 대상 + to 동사 (to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 기억에 남는 순간",
+          "en": "One of my proudest moments was watching my younger sister walk across the stage at her college graduation.",
+          "ko": "제가 가장 뿌듯했던 순간 중 하나는 여동생이 대학 졸업식에서 단상을 걸어가는 모습을 지켜본 거예요.",
+          "key": "watching my younger sister walk across the stage"
+        },
+        {
+          "tag": "Part 4 · 근거 — 내가 본 사례",
+          "en": "I’ve seen talented coworkers burn out within two years because nobody ever told them to slow down.",
+          "ko": "속도를 늦추라고 말해 주는 사람이 아무도 없어서, 유능한 동료들이 2년도 안 돼 지쳐 나가떨어지는 걸 봐 왔어요.",
+          "key": "seen talented coworkers burn out",
+          "note": "변형: see + 대상 + 동사원형"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 1인칭 화자",
+          "en": "As a child, the speaker would watch her grandfather repair old radios, which is what first got her interested in engineering.",
+          "ko": "화자는 어릴 때 할아버지가 낡은 라디오를 고치는 걸 지켜보곤 했는데, 그게 공학에 처음 관심을 갖게 된 계기였어요.",
+          "key": "watch her grandfather repair old radios"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 찬반 근거 — 자기계발 지원",
+      "en": "Covering up to a million won a year per employee in online course fees would motivate more people to pick up new skills, making the company far more adaptable.",
+      "ko": "직원 1인당 연 100만 원까지 온라인 강의비를 지원하면 새 기술을 익히려는 사람이 늘 테고, 그만큼 회사도 변화에 훨씬 유연하게 대응하게 될 거예요.",
+      "key": "motivate more people to pick up new skills",
+      "frame": "motivate + 대상 + to 동사 (~할 마음이 들게 하다) · make + 대상 + 비교급 형용사 (making ~ far more ~: 앞 내용의 결과)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발 — 계기",
+          "en": "Failing my first speaking test two years ago motivated me to participate in an English study group that meets before work.",
+          "ko": "2년 전 첫 말하기 시험에서 떨어진 게 자극이 돼서, 출근 전에 모이는 영어 스터디에 참여하게 됐어요.",
+          "key": "motivated me to participate in an English study group"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 회사",
+          "en": "The bus company started posting monthly safety rankings to motivate its drivers to be more careful, and accidents dropped by half within a year.",
+          "ko": "그 버스 회사는 기사들이 더 조심해서 운전하도록 매달 안전 순위를 붙이기 시작했고, 1년 만에 사고가 절반으로 줄었어요.",
+          "key": "motivate its drivers to be more careful"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 어린이 독서 앱",
+          "en": "The app’s fun reward badges motivate kids to read a little every day, and parents get a weekly progress report on their phones.",
+          "ko": "앱의 재미있는 보상 배지 덕분에 아이들이 매일 조금씩 책을 읽고 싶어 하고, 부모님은 매주 휴대폰으로 진도 리포트를 받아요.",
+          "key": "motivate kids to read a little every day"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박 — 단합 행사",
+      "en": "I’d be the first to admit that team-building retreats are often a bit awkward, but they get people from different departments talking in a way email never can.",
+      "ko": "팀 워크숍이 좀 어색할 때가 많다는 건 저도 인정해요. 그래도 워크숍은 이메일로는 절대 안 되는 방식으로 다른 부서 사람들끼리 말문을 트게 해 줘요.",
+      "key": "get people from different departments talking",
+      "frame": "I’d be the first to admit that ~, but ~ (반론 인정 → 재반박) · get + 대상 + -ing (~가 ~하기 시작하게 하다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 운동 — 과거 경험",
+          "en": "Joining a weekend soccer league last year finally got me exercising regularly, and I’ve lost five kilos since.",
+          "ko": "작년에 주말 축구 리그에 들어가면서 드디어 꾸준히 운동하게 됐고, 그 뒤로 5킬로가 빠졌어요.",
+          "key": "got me exercising regularly"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 선물",
+          "en": "This board game gets the whole family laughing within minutes, so it’s the perfect gift for the holidays.",
+          "ko": "이 보드게임은 몇 분 만에 온 가족을 웃게 만들어서, 연말 선물로 딱이에요.",
+          "key": "gets the whole family laughing"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 인물",
+          "en": "The new principal got students reading again by turning the school’s old computer lab into a cozy library full of comic books.",
+          "ko": "새로 온 교장은 학교의 낡은 컴퓨터실을 만화책이 가득한 아늑한 도서관으로 바꿔서, 학생들이 다시 책을 읽게 만들었어요.",
+          "key": "got students reading again"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 인물 사진 — 행동 + 추측",
+      "en": "On the left, I can spot two workers in hard hats pointing at a blueprint, so they’re probably going over the plans together.",
+      "ko": "왼쪽에 안전모를 쓴 작업자 두 명이 설계도를 가리키고 있는 게 보여요. 아마 같이 도면을 검토하는 중인 것 같아요.",
+      "key": "spot two workers in hard hats pointing at a blueprint",
+      "frame": "spot + 대상 + -ing (~가 ~하고 있는 게 눈에 띄다, see보다 ‘찾아내다’ 느낌)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근 풍경",
+          "en": "On my morning commute, I often spot people dozing off on the subway with their phones still in their hands.",
+          "ko": "아침 출근길 지하철에서 휴대폰을 손에 쥔 채 꾸벅꾸벅 조는 사람들이 자주 눈에 띄어요.",
+          "key": "spot people dozing off"
+        },
+        {
+          "tag": "Part 4 · 찬반 근거 — 아이와 스마트 기기",
+          "en": "Almost every time I eat out, I see young kids watching videos throughout the meal while their parents barely talk to them.",
+          "ko": "외식하러 가면 거의 매번 어린아이들이 식사 내내 영상을 보고, 부모는 아이에게 말을 거의 안 거는 모습을 봐요.",
+          "key": "see young kids watching videos",
+          "note": "변형: see + 대상 + -ing"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 1인칭 화자",
+          "en": "While hiking alone, the speaker spotted an elderly man lying motionless beside the trail and quickly called for help.",
+          "ko": "화자는 혼자 등산하다가 등산로 옆에 한 노인이 꼼짝 않고 쓰러져 있는 걸 발견하고 재빨리 도움을 요청했어요.",
+          "key": "spotted an elderly man lying motionless"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 큰 변화 + 이유",
+      "en": "I’d guess an unusually hot summer sent air conditioner sales soaring to 2.4 million units in 2024, nearly double the year before.",
+      "ko": "제 추측으로는 여름이 유난히 더워서 2024년 에어컨 판매량이 240만 대까지 치솟은 것 같아요. 전년도의 거의 두 배예요.",
+      "key": "sent air conditioner sales soaring",
+      "frame": "send + 대상 + -ing (갑자기 ~하게 만들다: soaring 치솟다 · tumbling 곤두박질치다 · running 허둥지둥 달려가다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 실수한 경험",
+          "en": "Spilling coffee on my laptop right before a client call sent me running to the IT desk in a total panic.",
+          "ko": "고객사 통화 직전에 노트북에 커피를 쏟는 바람에, 완전히 패닉 상태로 IT 지원팀에 뛰어갔어요.",
+          "key": "sent me running to the IT desk"
+        },
+        {
+          "tag": "Part 4 · 원인 — 환율",
+          "en": "A sudden drop in the won can send import prices shooting up almost overnight, which hits small manufacturers the hardest.",
+          "ko": "원화 가치가 갑자기 떨어지면 수입 물가가 거의 하룻밤 새 치솟을 수 있고, 그 타격은 작은 제조업체가 제일 크게 받아요.",
+          "key": "send import prices shooting up"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 회사",
+          "en": "The company’s surprise recall announcement sent its stock tumbling 20 percent in a single day, and the CEO resigned a week later.",
+          "ko": "그 회사의 깜짝 리콜 발표에 주가가 하루 만에 20% 곤두박질쳤고, 일주일 뒤 CEO가 물러났어요.",
+          "key": "sent its stock tumbling"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 예시 꺼내기 — 배운 곳·사람",
+      "en": "I learned that lesson from my first manager, who encouraged us to own up to mistakes the moment they happened.",
+      "ko": "그건 첫 팀장님한테 배운 교훈이에요. 실수를 하면 바로 솔직하게 인정하라고 늘 독려하셨거든요.",
+      "key": "encouraged us to own up to mistakes",
+      "frame": "I learned that lesson from + 사람, who ~ (관계대명사) · encourage + 사람 + to 동사 (to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책 — 청년 저축",
+          "en": "Banks could encourage young people to save more by paying a small bonus for each month the money stays untouched.",
+          "ko": "은행이 돈을 건드리지 않은 달마다 소액 보너스를 얹어 주면, 청년들이 저축을 더 하도록 이끌 수 있어요.",
+          "key": "encourage young people to save more"
+        },
+        {
+          "tag": "Part 1 · 과거 경험 — 해외 근무",
+          "en": "My parents always encouraged me to try new things, so volunteering for a two-year posting in Poland didn’t feel scary at all.",
+          "ko": "부모님이 늘 새로운 걸 해 보라고 격려해 주셔서, 폴란드 2년 파견에 자원하는 게 전혀 두렵지 않았어요.",
+          "key": "encouraged me to try new things"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 혜택",
+          "en": "To encourage first-time customers to try our meal-kit service, we’re offering a 30-day free trial with no strings attached.",
+          "ko": "처음 오신 고객분들이 저희 밀키트 서비스를 부담 없이 써 보시도록, 아무 조건 없는 30일 무료 체험을 드려요.",
+          "key": "encourage first-time customers to try our meal-kit service"
+        }
+      ]
+    },
+    {
+      "tag": "공통 · 결론 — 핵심 한 줄",
+      "en": "When all is said and done, it’s trust, not a title, that earns a leader their team’s respect.",
+      "ko": "결국 리더가 팀의 존중을 얻는 건 직함이 아니라 신뢰 덕분이에요.",
+      "key": "earns a leader their team’s respect",
+      "frame": "When all is said and done, it’s A, not B, that ~ (결국 ~하는 건 B가 아니라 A) · earn + 사람 + 사물 (4형식: ~에게 ~를 얻게 해 주다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 성과 — 과거 경험",
+          "en": "Participating in a six-month project that cut energy costs by 15 percent earned me a spot on our overseas strategy team.",
+          "ko": "에너지 비용을 15% 줄인 6개월짜리 프로젝트에 참여한 덕분에, 해외 전략팀에 들어갈 수 있었어요.",
+          "key": "earned me a spot"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 인물",
+          "en": "The young CEO answered every customer email herself, which earned her a loyal following long before her company ran a single ad.",
+          "ko": "그 젊은 CEO는 고객 이메일에 모두 직접 답했고, 덕분에 광고 한 번 하기 훨씬 전부터 충성 고객이 생겼어요.",
+          "key": "earned her a loyal following"
+        },
+        {
+          "tag": "Part 5 · 판매하기 — 신뢰",
+          "en": "Our ten-year warranty has earned us the trust of more than a million customers, so you can buy with total confidence.",
+          "ko": "10년 보증 덕분에 저희는 100만 명이 넘는 고객의 신뢰를 얻었어요. 그러니 안심하고 구매하셔도 돼요.",
+          "key": "earned us the trust of more than a million customers"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 1 · 가설",
+    "scope": "Part 1 개인 질문 · 두 조각 가정 질문(If you were to…) · 전체 답변 · 문장 ①②⑨⑩ 포함",
+    "question": {
+      "en": "If you were to become a team leader tomorrow, what’s the first thing you would change about how your team works? And how would you want your team members to describe you as a leader?",
+      "ko": "내일 팀장이 된다면, 팀이 일하는 방식에서 가장 먼저 무엇을 바꾸겠어요? 그리고 팀원들이 당신을 어떤 리더라고 말해 주면 좋겠어요?"
+    },
+    "lines": [
+      {
+        "en": "If I were to lead a team, the first thing I’d do is have everyone email their weekly updates, so we could scrap our hour-long Monday meeting.",
+        "ko": "제가 팀을 맡게 된다면 가장 먼저 모두에게 주간 업무 현황을 메일로 보내게 할 거예요. 그러면 월요일마다 한 시간씩 하는 회의를 아예 없앨 수 있으니까요.",
+        "key": "have everyone email their weekly updates"
+      },
+      {
+        "en": "And I’d want my team to describe me as someone who makes it safe to admit mistakes, since problems are much cheaper to fix while they’re still small.",
+        "ko": "그리고 팀원들이 저를 실수를 마음 편히 털어놓게 해 주는 사람이라고 말해 주면 좋겠어요. 문제는 작을 때 고쳐야 비용이 훨씬 덜 드니까요.",
+        "key": "makes it safe to admit mistakes"
+      },
+      {
+        "en": "I learned that lesson from my first manager, who encouraged us to own up to mistakes the moment they happened.",
+        "ko": "그건 첫 팀장님한테 배운 교훈이에요. 실수를 하면 바로 솔직하게 인정하라고 늘 독려하셨거든요.",
+        "key": "encouraged us to own up to mistakes"
+      },
+      {
+        "en": "When all is said and done, it’s trust, not a title, that earns a leader their team’s respect.",
+        "ko": "결국 리더가 팀의 존중을 얻는 건 직함이 아니라 신뢰 덕분이에요.",
+        "key": "earns a leader their team’s respect"
+      }
+    ],
+    "flow": "첫 번째 질문 답(바꿀 것) + 이유 → 두 번째 질문 답(듣고 싶은 평가) + 이유 → 예시(첫 팀장) → 결론(직함보다 신뢰)"
+  },
+  "sources": []
+}
