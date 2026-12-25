@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-26",
+  "title": "평균 오차 1µm인 트윈도 일부 항목은 180µm 차이 → 항목별 검증 필요",
+  "source": {
+    "title": "Traceable Metrological Digital Twin for Robot-Based 3D Inspection: Calibration, Uncertainty Propagation, and Cross-Validation",
+    "url": "https://www.mdpi.com/2673-8244/6/4/88",
+    "publisher": "MDPI Metrology (TEKNIKER, IDEKO, VTT MIKES)",
+    "published": "2026-11-18"
+  },
+  "script": [
+    {
+      "en": "Before we begin, may I share a quick finding on digital twin accuracy?",
+      "ko": "회의 시작 전에, 디지털 트윈 정확도에 관한 연구 결과 하나를 간단히 공유드려도 될까요?",
+      "key": "Before we begin, may I share",
+      "more": [
+        "회의 시작 전 짧은 보고에 딱 맞는 시작이에요. finding은 '연구로 알아낸 결과 하나'라는 뜻이에요."
+      ]
+    },
+    {
+      "en": "In short, a good average score can hide large errors in specific areas.",
+      "ko": "요컨대, 평균 점수가 좋아도 특정 부분의 큰 오차가 가려질 수 있습니다.",
+      "key": "can hide large errors",
+      "more": [
+        "hide는 여기서 '가려서 안 보이게 하다'예요. 비슷한 말: mask(더 기술적인 느낌)."
+      ]
+    },
+    {
+      "en": "A European research team built a digital twin of a robot that measures parts.",
+      "ko": "유럽의 한 연구팀이 부품을 측정하는 로봇의 디지털 트윈을 만들었습니다.",
+      "key": "built a digital twin of a robot",
+      "more": [
+        "원문: 스페인(TEKNIKER·IDEKO)과 핀란드 국가측정기관(VTT MIKES) 팀이 산업용 로봇과 레이저 라인 센서를 묶어 트윈을 만들었어요."
+      ]
+    },
+    {
+      "en": "They then checked the twin's accuracy with a high-precision measuring machine, feature by feature.",
+      "ko": "그다음 고정밀 측정기로 트윈의 정확도를 항목별로 하나하나 확인했습니다.",
+      "key": "feature by feature",
+      "more": [
+        "같은 명사를 by로 이으면 '하나하나'예요. 같은 꼴: step by step, line by line, cell by cell. ✗ features by features.",
+        "고정밀 측정기는 3차원 측정기(CMM)예요. 원문은 67개 항목을 비교했어요."
+      ]
+    },
+    {
+      "en": "Overall, the average error was only about one micron.",
+      "ko": "전체 평균 오차는 약 1마이크론에 불과했습니다.",
+      "key": "only about one micron",
+      "more": [
+        "micron은 '마이크론'[ˈmaɪkrɒn], 강세는 MI. 1마이크론 = 0.001mm.",
+        "원문: 자유곡면 부품 전체 점군의 평균 편차가 약 1µm였어요."
+      ]
+    },
+    {
+      "en": "But for some features, the error was nearly 180 microns.",
+      "ko": "하지만 일부 항목에서는 오차가 180마이크론 가까이 났습니다.",
+      "key": "the error was nearly 180 microns",
+      "more": [
+        "원문: 항목별 차이는 0.2~176.2µm였고, 큰 차이는 주로 평면도(flatness)·면 윤곽(surface profile)에서 나왔어요.",
+        "앞 문장과 단위를 micron으로 맞추면 1 vs 180의 대비가 한 번에 들려요."
+      ]
+    },
+    {
+      "en": "For us, an average alone may not be enough to trust a twin.",
+      "ko": "저희에게는 평균 수치만으로는 트윈을 신뢰하기에 부족할 수 있다는 뜻입니다.",
+      "key": "may not be enough to trust a twin",
+      "more": [
+        "A alone은 'A만으로는'이에요. ✗ alone A. may not을 쓰면 단정하지 않고 정중하게 들려요."
+      ]
+    },
+    {
+      "en": "In practice, we could check each cell in our Omniverse twin against real data.",
+      "ko": "실무적으로는 옴니버스 트윈을 셀별로 실제 데이터와 대조해 볼 수 있습니다.",
+      "key": "against real data",
+      "more": [
+        "check A against B는 'B를 기준으로 A를 대조하다'예요. with보다 against가 '기준에 맞춰 본다'는 느낌이 분명해요."
+      ]
+    },
+    {
+      "en": "That said, the study did not cover temperature changes or long-term use.",
+      "ko": "다만 이 연구는 온도 변화나 장기간 사용은 다루지 않았습니다.",
+      "key": "did not cover temperature changes",
+      "more": [
+        "That said는 However보다 부드럽게 한계를 꺼낼 때 써요."
+      ]
+    },
+    {
+      "en": "With your approval, we would like to try this on one robot cell first.",
+      "ko": "승인해 주시면, 먼저 로봇 셀 하나에 시범 적용해 보고자 합니다.",
+      "key": "With your approval, we would like to",
+      "more": [
+        "결정권을 상대에게 두는 공손한 제안 표현이에요. try this on ~ first는 '먼저 ~에서 해 보다'."
+      ]
+    },
+    {
+      "en": "I will send you a one-page summary early next week.",
+      "ko": "다음 주 초에 한 장짜리 요약본을 보내드리겠습니다.",
+      "key": "a one-page summary early next week"
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "Before we begin, may I share ___?",
+      "use": "회의 전 보고 시작",
+      "example": {
+        "en": "Before we begin, may I share last week's safety results?",
+        "ko": "시작 전에 지난주 안전 점검 결과를 공유드려도 될까요?",
+        "key": "Before we begin, may I share"
+      }
+    },
+    {
+      "frame": "A good ___ can hide ___.",
+      "use": "숨은 문제를 짚을 때",
+      "example": {
+        "en": "A good monthly average can hide problems on the night shift.",
+        "ko": "월평균이 좋아도 야간조 문제는 가려질 수 있습니다.",
+        "key": "A good monthly average can hide"
+      }
+    },
+    {
+      "frame": "For us, ___ alone may not be enough.",
+      "use": "우리 쪽 시사점",
+      "example": {
+        "en": "For us, one supplier alone may not be enough.",
+        "ko": "저희에게는 공급사 한 곳만으로는 부족할 수 있습니다.",
+        "key": "one supplier alone may not be enough"
+      }
+    },
+    {
+      "frame": "We could check ___ against ___.",
+      "use": "검증 방법 제안",
+      "example": {
+        "en": "We could check the new schedule against actual output data.",
+        "ko": "새 생산 계획을 실제 생산량 데이터와 대조해 볼 수 있습니다.",
+        "key": "check the new schedule against"
+      }
+    },
+    {
+      "frame": "With your approval, we would like to try this on ___ first.",
+      "use": "작게 시작 제안",
+      "example": {
+        "en": "With your approval, we would like to try this on Line 2 first.",
+        "ko": "승인해 주시면 먼저 2라인에 시범 적용해 보겠습니다.",
+        "key": "try this on Line 2 first"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "quick finding",
+      "ko": "짧은 연구 결과"
+    },
+    {
+      "en": "in short",
+      "ko": "요컨대"
+    },
+    {
+      "en": "feature by feature",
+      "ko": "항목별로 하나하나"
+    },
+    {
+      "en": "high-precision",
+      "ko": "고정밀의"
+    },
+    {
+      "en": "in practice",
+      "ko": "실무적으로는"
+    },
+    {
+      "en": "check A against B",
+      "ko": "A를 B와 대조하다"
+    },
+    {
+      "en": "that said",
+      "ko": "다만, 그렇긴 해도"
+    },
+    {
+      "en": "with your approval",
+      "ko": "승인해 주시면"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "정합성 검증",
+      "en": "check how well the twin matches the real line"
+    },
+    {
+      "ko": "국부 오차",
+      "en": "large errors in specific areas"
+    },
+    {
+      "ko": "신뢰성 확보",
+      "en": "make sure we can trust the twin"
+    },
+    {
+      "ko": "단계적 확대 적용",
+      "en": "start with one cell, then scale up"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "Did they use a real robot?",
+        "ko": "실제 로봇으로 했나요?"
+      },
+      "a": {
+        "en": "Yes, a real industrial robot, but only in a lab setting.",
+        "ko": "네, 실제 산업용 로봇이었지만 실험실 환경에서만 시험했습니다.",
+        "key": "but only in a lab setting"
+      }
+    },
+    {
+      "q": {
+        "en": "What would the pilot cost?",
+        "ko": "시범 적용 비용은 얼마나 드나요?"
+      },
+      "a": {
+        "en": "I don't have an estimate yet. Let me check with the team and get back to you early next week.",
+        "ko": "아직 추정치는 없습니다. 팀과 확인해서 다음 주 초에 말씀드리겠습니다.",
+        "key": "get back to you early next week"
+      }
+    }
+  ]
+}
