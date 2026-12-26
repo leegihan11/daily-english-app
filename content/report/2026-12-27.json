@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-27",
+  "title": "말로 실수를 짚어 가르친 휴머노이드, 정밀 조립 80% 성공(기존 AI 0%)",
+  "source": {
+    "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly",
+    "url": "https://arxiv.org/html/2612.24612",
+    "publisher": "arXiv (MERL, Mitsubishi Electric)",
+    "published": "2026-12-15"
+  },
+  "script": [
+    {
+      "en": "May I quickly update you on a humanoid robot study from Mitsubishi Electric?",
+      "ko": "미쓰비시전기의 휴머노이드 로봇 연구에 관해 간단히 보고드려도 될까요?",
+      "key": "May I quickly update you on",
+      "more": [
+        "update는 동사로 'update + 사람 + on 주제'예요. ✗ update to you on.",
+        "연구는 미쓰비시전기 미국 연구소(MERL)와 일본 본사가 함께 했어요."
+      ]
+    },
+    {
+      "en": "The bottom line is that the robot completed a precise assembly job, start to finish.",
+      "ko": "결론부터 말씀드리면, 이 로봇이 정밀 조립 작업을 처음부터 끝까지 해냈습니다.",
+      "key": "The bottom line is that",
+      "more": [
+        "bottom line은 손익계산서 맨 아랫줄(최종 이익)에서 온 말로 '최종 결론'이에요.",
+        "start to finish는 from 없이 써도 자연스러워요. 더 또박또박: from start to finish."
+      ]
+    },
+    {
+      "en": "It had to insert a table leg, screw it in, and flip the table.",
+      "ko": "로봇은 테이블 다리를 끼우고 나사로 조인 뒤, 테이블을 뒤집어야 했습니다.",
+      "key": "screw it in",
+      "more": [
+        "대명사는 동사와 in 사이에 넣어요: screw it in. ✗ screw in it.",
+        "원문: IROS 2026 IKEA 가구 조립 챌린지에서는 휴머노이드로 이 과정을 끝까지 마친 팀이 없었어요."
+      ]
+    },
+    {
+      "en": "The team used standard robot control for simple moves and AI for delicate steps.",
+      "ko": "연구팀은 단순한 동작에는 기존 로봇 제어를, 섬세한 단계에는 AI를 썼습니다.",
+      "key": "for simple moves and AI for delicate steps",
+      "more": [
+        "원문: 집기·대략 맞추기는 모델 기반 제어, 끼우기·나사처럼 접촉이 많은 단계는 학습한 AI 정책을 쓰고, 비전-언어 모델이 다음 단계로 넘어갈 때를 판단해요.",
+        "delicate는 [ˈdelɪkət] '델리컷', 강세는 첫 음절이에요."
+      ]
+    },
+    {
+      "en": "They also coached the robot by describing its mistakes in plain language.",
+      "ko": "또한 로봇의 실수를 쉬운 말로 설명해 주는 방식으로 로봇을 지도했습니다.",
+      "key": "describing its mistakes in plain language",
+      "more": [
+        "원문: 작업자가 '손을 옆으로 3mm 움직여' 같은 말로 실패 원인과 고칠 방향을 적으면, LLM이 이를 보정 목표로 바꿔 보정 정책을 학습해요.",
+        "in plain language가 in plain words보다 더 흔한 연어예요. 비슷한 말: in simple terms."
+      ]
+    },
+    {
+      "en": "Overall, it succeeded in 80% of trials, while a leading AI model never did.",
+      "ko": "전체적으로 시도의 80%에서 성공했고, 대표적인 AI 모델은 한 번도 성공하지 못했습니다.",
+      "key": "while a leading AI model never did",
+      "more": [
+        "원문: 전체 조립 성공률 80%, 비교 모델 π0.5(로봇용 비전-언어-행동 모델)는 0%예요.",
+        "never did는 앞의 succeeded를 did로 받은 거예요. 같은 동사를 되풀이하지 않는 원어민식 표현이에요."
+      ]
+    },
+    {
+      "en": "For us, this is important because car assembly lines have many similar fastening steps.",
+      "ko": "저희에게 이것이 중요한 이유는 자동차 조립 라인에 이와 비슷한 체결 작업이 많기 때문입니다.",
+      "key": "For us, this is important because"
+    },
+    {
+      "en": "We could test simple moves in Isaac Sim and save real trials for delicate steps.",
+      "ko": "단순한 동작은 Isaac Sim에서 시험하고, 실제 시험은 섬세한 단계에만 쓸 수 있겠습니다.",
+      "key": "save real trials for delicate steps",
+      "more": [
+        "save A for B는 'A를 아꼈다가 B에만 쓰다'예요.",
+        "원문은 접촉이 많은 동작은 시뮬레이션으로 재현하기 어렵다고 지적해요. 그래서 단순 동작만 시뮬레이션에 맡기자는 우리 쪽 제안이에요."
+      ]
+    },
+    {
+      "en": "However, one open question is whether the approach works beyond furniture assembly.",
+      "ko": "다만 이 방식이 가구 조립 외의 작업에서도 통할지는 아직 미지수입니다.",
+      "key": "one open question is whether",
+      "more": [
+        "open question은 '아직 답이 안 나온 문제'예요. 한계를 부드럽고 정직하게 말할 때 좋아요.",
+        "원문도 다른 작업과 다른 로봇으로 넓히는 것을 다음 과제로 꼽았어요."
+      ]
+    },
+    {
+      "en": "As a next step, I would recommend a small pilot at one fastening station.",
+      "ko": "다음 단계로, 체결 공정 한 곳에서 소규모 시범 적용을 권해 드립니다.",
+      "key": "As a next step, I would recommend",
+      "more": [
+        "I would recommend 뒤에는 명사(a small pilot)나 -ing(running a pilot)가 와요. ✗ recommend to run."
+      ]
+    },
+    {
+      "en": "I will follow up with a one-page summary by Tuesday.",
+      "ko": "화요일까지 한 페이지 요약으로 후속 보고드리겠습니다.",
+      "key": "I will follow up with",
+      "more": [
+        "follow up은 동사(띄어 씀), follow-up은 명사(붙임표)예요: a follow-up meeting."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "The bottom line is that ___.",
+      "use": "결론부터 말할 때",
+      "example": {
+        "en": "The bottom line is that the new layout saves floor space.",
+        "ko": "결론은 새 배치가 공간을 아껴 준다는 것입니다.",
+        "key": "The bottom line is that"
+      }
+    },
+    {
+      "frame": "___, while ___ never did.",
+      "use": "결과를 대비할 때",
+      "example": {
+        "en": "The new layout met the target, while the old one never did.",
+        "ko": "새 배치는 목표를 달성했지만, 기존 배치는 한 번도 못 했습니다.",
+        "key": "while the old one never did"
+      }
+    },
+    {
+      "frame": "One open question is whether ___.",
+      "use": "남은 과제를 짚을 때",
+      "example": {
+        "en": "One open question is whether the sensor works in a dusty area.",
+        "ko": "남은 문제는 센서가 먼지 많은 곳에서도 작동하는지입니다.",
+        "key": "One open question is whether"
+      }
+    },
+    {
+      "frame": "As a next step, I would recommend ___.",
+      "use": "다음 단계를 제안할 때",
+      "example": {
+        "en": "As a next step, I would recommend a two-week line trial.",
+        "ko": "다음 단계로 2주간 라인 시험을 권해 드립니다.",
+        "key": "As a next step, I would recommend"
+      }
+    },
+    {
+      "frame": "I will follow up with ___ by ___.",
+      "use": "후속 보고를 약속할 때",
+      "example": {
+        "en": "I will follow up with the test data by Friday.",
+        "ko": "금요일까지 시험 데이터를 후속으로 드리겠습니다.",
+        "key": "I will follow up with"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "quickly update you on",
+      "ko": "간단히 보고드리다"
+    },
+    {
+      "en": "start to finish",
+      "ko": "처음부터 끝까지"
+    },
+    {
+      "en": "delicate",
+      "ko": "섬세한, 정교한"
+    },
+    {
+      "en": "coach",
+      "ko": "옆에서 지도하다"
+    },
+    {
+      "en": "in plain language",
+      "ko": "쉬운 말로"
+    },
+    {
+      "en": "trial",
+      "ko": "시도, 시험 1회"
+    },
+    {
+      "en": "save A for B",
+      "ko": "A는 B에만 쓰다"
+    },
+    {
+      "en": "fastening station",
+      "ko": "체결 공정"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "교시(티칭)",
+      "en": "teach the robot each motion"
+    },
+    {
+      "ko": "범용성 확보",
+      "en": "make it work for many tasks"
+    },
+    {
+      "ko": "현장 적용성 검증",
+      "en": "check if it works on a real line"
+    },
+    {
+      "ko": "모델 경량화",
+      "en": "make the AI model smaller"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "How much would a pilot cost?",
+        "ko": "시범 적용 비용은 얼마나 들까요?"
+      },
+      "a": {
+        "en": "The study ran several AI models on just one GPU. I'll confirm the full cost by Tuesday.",
+        "ko": "연구에서는 여러 AI 모델을 GPU 한 개로 돌렸습니다. 전체 비용은 화요일까지 확인드리겠습니다.",
+        "key": "I'll confirm the full cost"
+      }
+    },
+    {
+      "q": {
+        "en": "How long would it take to teach a new task?",
+        "ko": "새 작업을 가르치는 데 얼마나 걸릴까요?"
+      },
+      "a": {
+        "en": "For one tricky step, the robot learned from only ten real attempts. Our parts may need more testing.",
+        "ko": "까다로운 한 단계는 실제 시도 10번만으로 학습했습니다. 저희 부품은 시험이 더 필요할 수 있습니다.",
+        "key": "learned from only ten real attempts",
+        "more": [
+          "원문: 나사 맞물림 단계의 보정 정책을 성공 1번, 실패 9번의 실제 실행만으로 학습했어요."
+        ]
+      }
+    }
+  ]
+}
