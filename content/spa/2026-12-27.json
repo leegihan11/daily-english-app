@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-27",
+  "title": "Day 26 · Part 2 설명형 — 겨울 우울증(계절성 정서 장애)과 광치료",
+  "day": 26,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 건강 습관",
+      "en": "Taking a twenty-minute walk outside after lunch helps me beat the afternoon slump, especially in winter, when I commute to and from work in the dark.",
+      "ko": "점심 먹고 밖에서 20분 걸으면 오후에 축 처지는 걸 이겨 낼 수 있어요. 깜깜할 때 출근하고 깜깜할 때 퇴근하는 겨울엔 특히요.",
+      "key": "helps me beat the afternoon slump",
+      "frame": "help + 사람 + 동사원형",
+      "examples": [
+        {
+          "tag": "Part 4 · 사내 복지",
+          "en": "On-site gyms help employees stay healthy without giving up their evenings, which makes it far easier to stick with a workout routine.",
+          "ko": "사내 헬스장이 있으면 직원들이 저녁 시간을 포기하지 않고도 건강을 지킬 수 있어서, 운동을 꾸준히 하기도 훨씬 쉬워져요.",
+          "key": "help employees stay healthy"
+        },
+        {
+          "tag": "Part 3 · 내 경험",
+          "en": "Last winter, a sunrise alarm clock helped me wake up on time even though it was still pitch-dark outside at seven.",
+          "ko": "지난겨울엔 일출 알람 시계 덕분에 7시에도 밖이 칠흑같이 깜깜했는데 제시간에 일어날 수 있었어요.",
+          "key": "helped me wake up on time"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "This foldable standing desk helps you avoid the back pain that comes from sitting for nine hours straight.",
+          "ko": "이 접이식 스탠딩 책상을 쓰면 아홉 시간 내리 앉아 있어서 생기는 허리 통증을 피할 수 있어요.",
+          "key": "helps you avoid the back pain"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 업무 소개",
+      "en": "My job has me traveling to our suppliers in Vietnam almost every month, so I’ve gotten pretty good at getting work done on planes.",
+      "ko": "일 때문에 거의 매달 베트남 협력사로 출장을 가서, 이제 비행기 안에서 일 처리하는 데 꽤 익숙해졌어요.",
+      "key": "has me traveling to our suppliers in Vietnam",
+      "frame": "have + 사람 + -ing (~가 …하고 있게 만들다)",
+      "examples": [
+        {
+          "tag": "Part 2 · 이야기형 요약",
+          "en": "Within weeks, the new manager had the whole team working toward a single goal, something his predecessor had never managed to do.",
+          "ko": "새 매니저는 몇 주 만에 팀 전체가 하나의 목표를 향해 움직이게 만들었는데, 전임자는 한 번도 해내지 못한 일이었어요.",
+          "key": "had the whole team working toward a single goal"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The instructor seems to have the whole class laughing, judging by the wide smiles on everyone’s faces.",
+          "ko": "모두 활짝 웃고 있는 걸 보니 강사가 반 전체를 웃게 만들고 있는 것 같아요.",
+          "key": "have the whole class laughing"
+        },
+        {
+          "tag": "Part 4 · 의견 근거",
+          "en": "Unrealistic deadlines have people rushing through quality checks, which often costs the company more in the long run.",
+          "ko": "비현실적인 마감은 사람들이 품질 검사를 대충 서두르게 만들고, 그게 결국 회사에 더 큰 비용으로 돌아오는 경우가 많아요.",
+          "key": "have people rushing through quality checks"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 요약 첫 문장",
+      "en": "The passage explains how the lack of sunlight in winter leaves some people feeling sluggish and down for months, a condition known as seasonal affective disorder.",
+      "ko": "이 지문은 겨울에 햇빛이 부족하면 몇 달 동안 몸이 처지고 기분이 가라앉는 사람들이 있다는 걸 설명해요. 이걸 계절성 정서 장애라고 해요.",
+      "key": "leaves some people feeling sluggish and down",
+      "frame": "leave + 사람 + -ing/형용사 (~를 …한 상태로 만들어 놓다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "My ninety-minute commute leaves me too tired to do anything but scroll through my phone once I get home.",
+          "ko": "출퇴근에 90분이 걸리다 보니 집에 오면 너무 지쳐서 휴대폰만 들여다보게 돼요.",
+          "key": "leaves me too tired to do anything"
+        },
+        {
+          "tag": "Part 4 · 재택근무 반대 근거",
+          "en": "Back-to-back video calls have left many remote workers feeling more exhausted than they ever were at the office.",
+          "ko": "화상 회의가 줄줄이 이어지면서 재택근무자 상당수가 사무실에 다닐 때보다 오히려 더 지쳐 버렸어요.",
+          "key": "have left many remote workers feeling more exhausted"
+        },
+        {
+          "tag": "Part 5 · 그래프",
+          "en": "The sharp drop in exports likely left the company struggling to cover its costs by the end of 2023.",
+          "ko": "수출이 급감하면서 회사는 2023년 말쯤엔 비용을 감당하기도 버거워졌을 거예요.",
+          "key": "left the company struggling to cover its costs"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 요약 주요 내용",
+      "en": "To treat winter depression, doctors often ask patients to sit in front of an extra-bright lamp for half an hour to 45 minutes every morning.",
+      "ko": "겨울 우울증을 치료하려고 의사들은 환자에게 매일 아침 30~45분씩 아주 밝은 조명 앞에 앉아 있으라고 하는 경우가 많아요.",
+      "key": "ask patients to sit in front of an extra-bright lamp",
+      "frame": "ask + 사람 + to 동사 (to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무",
+          "en": "My manager often asks me to participate in negotiations with our German partners, since I’m the only one on the team who’s lived abroad.",
+          "ko": "팀에서 해외에 살아 본 사람이 저뿐이라 팀장님이 독일 협력사와의 협상에 저를 자주 참여시켜요.",
+          "key": "asks me to participate in negotiations"
+        },
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "Building managers could ask residents to flatten their boxes before recycling them, since the bins are already full by Monday morning.",
+          "ko": "월요일 아침이면 분리수거함이 벌써 꽉 차니까, 관리사무소가 주민들에게 상자를 납작하게 접어서 내놓으라고 요청하면 돼요.",
+          "key": "ask residents to flatten their boxes"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약",
+          "en": "When the fire broke out, the plant manager asked every worker to leave their tools behind and head straight for the exits.",
+          "ko": "불이 나자 공장장은 모든 직원에게 공구를 그대로 두고 곧장 비상구로 가라고 했어요.",
+          "key": "asked every worker to leave their tools behind"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 의견 근거",
+      "en": "A four-day workweek would encourage employees to get more done in less time, since they’d know a three-day weekend is waiting for them.",
+      "ko": "주 4일 근무제를 하면 직원들이 사흘짜리 주말이 기다리고 있다는 걸 아니까 더 짧은 시간에 더 많은 일을 해내려 할 거예요.",
+      "key": "encourage employees to get more done in less time",
+      "frame": "encourage + 사람 + to 동사 (to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "My team leader encouraged me to participate in our company’s first hackathon, and the app my team built is now used at every plant.",
+          "ko": "팀장님 권유로 회사 첫 해커톤에 참가했는데, 그때 우리 팀이 만든 앱을 지금은 모든 공장에서 써요.",
+          "key": "encouraged me to participate in our company’s first hackathon"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "This app encourages users to drink more water by sending a quick reminder every two hours and tracking their progress.",
+          "ko": "이 앱은 두 시간마다 짧은 알림을 보내고 기록도 관리해 줘서 물을 더 많이 마시게 해 줘요.",
+          "key": "encourages users to drink more water"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문",
+          "en": "Our company encourages everyone to take a short walk outside during lunch, especially in the darker winter months.",
+          "ko": "우리 회사는 특히 해가 짧은 겨울철에 점심시간마다 밖에서 잠깐 걸으라고 권해요.",
+          "key": "encourages everyone to take a short walk outside"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "While I can see why some managers are worried about losing a workday, a shorter week would force teams to cut out meetings that aren’t adding much value anyway.",
+      "ko": "하루치 근무를 잃을까 걱정하는 관리자들 마음도 이해는 가지만, 근무일이 줄면 팀들이 어차피 별 도움이 안 되는 회의를 없앨 수밖에 없을 거예요.",
+      "key": "force teams to cut out meetings",
+      "frame": "force + 대상 + to 동사 · While I can see why ~, ~ (반론 인정 → 재반박)",
+      "examples": [
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "Rising rents have forced many young people to move to satellite cities, where rent is cheaper but commutes are much longer.",
+          "ko": "월세가 오르면서 많은 젊은이가 위성 도시로 밀려났는데, 그곳은 월세는 싸지만 출퇴근이 훨씬 길어요.",
+          "key": "have forced many young people to move to satellite cities"
+        },
+        {
+          "tag": "Part 1 · 경험",
+          "en": "A sudden blizzard forced our flight to land in Busan instead of Seoul, so I ended up taking the last KTX home.",
+          "ko": "갑자기 눈보라가 쳐서 비행기가 서울 대신 부산에 내리는 바람에 결국 막차 KTX를 타고 집에 갔어요.",
+          "key": "forced our flight to land in Busan"
+        },
+        {
+          "tag": "Part 5 · 그래프 예측",
+          "en": "Higher fuel prices are likely to force delivery companies to raise their shipping fees again next year, especially for bulky items.",
+          "ko": "연료비가 오르면서 내년에도 택배 회사들이 배송비를 또 올릴 수밖에 없을 가능성이 커요. 특히 부피가 큰 물건이요.",
+          "key": "force delivery companies to raise their shipping fees"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 배경 사진",
+      "en": "The heavy snow seems to have left the street almost empty, except for a single bus making its way through the snow with its headlights on.",
+      "ko": "폭설 때문에 거리가 거의 텅 빈 것 같아요. 전조등을 켜고 눈길을 헤쳐 가는 버스 한 대만 보이네요.",
+      "key": "left the street almost empty",
+      "frame": "leave + 대상 + 형용사(구) · seem to have p.p. (~한 것 같다, 추측)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 습관",
+          "en": "I always leave my desk completely clear before I go home, so I can start fresh the next morning.",
+          "ko": "저는 퇴근 전에 늘 책상을 깨끗이 치워 둬요. 그래야 다음 날 아침에 산뜻하게 시작할 수 있거든요.",
+          "key": "leave my desk completely clear"
+        },
+        {
+          "tag": "Part 4 · 의견 근거",
+          "en": "Cutting the sales team’s travel budget would leave them unable to visit clients overseas, which could cost us some of our biggest accounts.",
+          "ko": "영업팀 출장 예산을 깎으면 해외 고객을 찾아갈 수 없게 되고, 그러면 우리 최대 거래처 몇 곳을 잃을 수도 있어요.",
+          "key": "leave them unable to visit clients overseas"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약",
+          "en": "The failed product launch left the young founder deep in debt, but she refused to give up on her idea.",
+          "ko": "제품 출시가 실패하면서 젊은 창업자는 큰 빚을 졌지만, 아이디어를 포기하지 않았어요.",
+          "key": "left the young founder deep in debt"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 판매",
+      "en": "This desk lamp doubles as a light therapy box, so it lets you get your daily dose of bright light while you answer your morning emails.",
+      "ko": "이 책상 조명은 광치료기 역할도 해서, 아침에 이메일을 처리하면서 하루에 필요한 밝은 빛을 쬘 수 있어요.",
+      "key": "lets you get your daily dose of bright light",
+      "frame": "let + 대상 + 동사원형",
+      "examples": [
+        {
+          "tag": "Part 1 · 여가",
+          "en": "Living near the Han River lets me go cycling after work, even in winter, as long as I bundle up.",
+          "ko": "한강 근처에 살아서 퇴근 후에 자전거를 탈 수 있어요. 따뜻하게만 껴입으면 겨울에도요.",
+          "key": "lets me go cycling after work"
+        },
+        {
+          "tag": "Part 4 · 찬반",
+          "en": "Flexible hours would let parents drop their kids off at school without rushing into the office out of breath.",
+          "ko": "유연근무제를 하면 부모들이 숨차게 사무실로 뛰어오지 않고도 아이를 학교에 데려다줄 수 있어요.",
+          "key": "let parents drop their kids off at school"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "Self-order kiosks have let fast-food chains serve more customers with fewer staff, especially during the lunch rush.",
+          "ko": "셀프 주문 키오스크 덕분에 패스트푸드 체인은 특히 점심 피크 때 더 적은 직원으로 더 많은 손님을 받게 됐어요.",
+          "key": "have let fast-food chains serve more customers"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 이유 강조",
+      "en": "What makes these short stand-up meetings so effective is that everyone walks out knowing exactly who’s doing what by Friday.",
+      "ko": "이 짧은 스탠드업 회의가 이렇게 효과적인 이유는, 다들 누가 금요일까지 뭘 해야 하는지 정확히 알고 나가기 때문이에요.",
+      "key": "makes these short stand-up meetings so effective",
+      "frame": "What makes + 대상 + so + 형용사 + is that ~ (~가 그렇게 …한 이유는 ~이다)",
+      "examples": [
+        {
+          "tag": "Part 5 · 판매",
+          "en": "What makes this backpack so practical for commuters is that it has a separate padded pocket for a 16-inch laptop.",
+          "ko": "이 백팩이 출퇴근하는 분들께 이렇게 실용적인 이유는 16인치 노트북용 쿠션 포켓이 따로 있어서예요.",
+          "key": "makes this backpack so practical for commuters"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약",
+          "en": "What made the speaker’s first trip abroad so memorable was that a complete stranger invited her to a family dinner.",
+          "ko": "화자의 첫 해외여행이 그렇게 기억에 남은 건, 처음 보는 사람이 가족 저녁 식사에 초대해 줬기 때문이에요.",
+          "key": "made the speaker’s first trip abroad so memorable",
+          "note": "변형: 과거 What made ~ was that"
+        },
+        {
+          "tag": "Part 1 · 회사 생활",
+          "en": "What makes our company’s volunteer program so popular is that employees can participate in it during work hours.",
+          "ko": "우리 회사 봉사 프로그램이 이렇게 인기 있는 이유는 근무 시간에 참여할 수 있어서예요.",
+          "key": "makes our company’s volunteer program so popular"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 마무리",
+      "en": "Ultimately, the passage shows us how much something as simple as sunlight can affect our mood and energy.",
+      "ko": "결국 이 지문은 햇빛처럼 단순한 것이 우리 기분과 에너지에 얼마나 큰 영향을 주는지 보여 줘요.",
+      "key": "shows us how much something as simple as sunlight can affect",
+      "frame": "show + 사람 + how much 절 (4형식: ~에게 얼마나 ~한지 보여 주다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 경험",
+          "en": "Spending six months at our plant in Alabama showed me how much I’d taken Seoul’s subway system for granted.",
+          "ko": "앨라배마 공장에서 6개월을 지내 보니, 제가 서울 지하철을 얼마나 당연하게 여겨 왔는지 알게 됐어요.",
+          "key": "showed me how much I’d taken Seoul’s subway system for granted"
+        },
+        {
+          "tag": "Part 5 · 그래프",
+          "en": "This graph shows us how quickly online grocery shopping has grown since 2020, especially among people in their sixties.",
+          "ko": "이 그래프를 보면 2020년 이후 온라인 장보기가 특히 60대에서 얼마나 빠르게 늘었는지 알 수 있어요.",
+          "key": "shows us how quickly online grocery shopping has grown",
+          "note": "변형: show + 사람 + how 부사 + 절"
+        },
+        {
+          "tag": "Part 4 · 결론",
+          "en": "In the end, the pandemic showed companies how much work their employees could get done without ever setting foot in the office.",
+          "ko": "결국 팬데믹은 직원들이 사무실에 한 번도 나오지 않고도 얼마나 많은 일을 해낼 수 있는지 회사들에 보여 줬어요.",
+          "key": "showed companies how much work their employees could get done"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 2 · 설명형",
+    "scope": "Part 2 지문 요약 · 설명형 요약 전체 + Check-up 한 줄 · 오늘 문장 ③④⑩ 포함",
+    "question": {
+      "en": "Now I’m going to read you a short passage about a health issue twice. After you listen, please summarize the main points in your own words.",
+      "ko": "이제 건강 문제에 관한 짧은 지문을 두 번 읽어 드릴게요. 듣고 나서 핵심 내용을 본인의 말로 요약해 주세요."
+    },
+    "passage": {
+      "en": "As the days grow shorter, some people feel low for months. Doctors call this seasonal affective disorder, or SAD, a type of depression that usually starts in late fall or early winter and fades in spring or summer. Researchers are still studying the causes, but shorter days seem to lower serotonin, a brain chemical that helps regulate mood, and people with SAD produce too much melatonin, which makes them sleepy. As a result, many oversleep, crave carbohydrates, and pull away from friends. Since the 1980s, a common treatment has been light therapy: sitting in front of a very bright light box for 30 to 45 minutes each morning.",
+      "ko": "해가 짧아지면 몇 달 동안 기분이 가라앉는 사람들이 있다. 의사들은 이를 계절성 정서 장애(SAD)라고 부르는데, 보통 늦가을이나 초겨울에 시작해 봄이나 여름이면 사라지는 우울증의 한 종류다. 원인은 아직 연구 중이지만, 낮이 짧아지면 기분 조절을 돕는 뇌 화학물질인 세로토닌이 줄어드는 것으로 보이고, SAD가 있는 사람은 졸음을 부르는 멜라토닌을 너무 많이 만든다. 그 결과 많은 사람이 잠을 너무 많이 자고, 탄수화물이 당기며, 친구들과 멀어진다. 1980년대부터 흔히 쓰여 온 치료법은 광치료로, 매일 아침 아주 밝은 조명 상자 앞에 30~45분 동안 앉아 있는 것이다."
+    },
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      {
+        "en": "The passage explains how the lack of sunlight in winter leaves some people feeling sluggish and down for months, a condition known as seasonal affective disorder.",
+        "ko": "이 지문은 겨울에 햇빛이 부족하면 몇 달 동안 몸이 처지고 기분이 가라앉는 사람들이 있다는 걸 설명해요. 이걸 계절성 정서 장애라고 해요.",
+        "key": "leaves some people feeling sluggish and down"
+      },
+      {
+        "en": "It is believed that shorter days throw off the brain chemicals that regulate mood and sleep, so people with this condition sleep too much, crave carbs, and avoid social plans.",
+        "ko": "짧아진 낮이 기분과 수면을 조절하는 뇌 화학물질의 균형을 깨뜨리는 것으로 여겨지고, 그래서 이 장애가 있는 사람들은 잠을 너무 많이 자고, 탄수화물이 당기고, 사람 만나는 약속을 피하게 돼요.",
+        "key": "It is believed that"
+      },
+      {
+        "en": "To treat winter depression, doctors often ask patients to sit in front of an extra-bright lamp for half an hour to 45 minutes every morning.",
+        "ko": "겨울 우울증을 치료하려고 의사들은 환자에게 매일 아침 30~45분씩 아주 밝은 조명 앞에 앉아 있으라고 하는 경우가 많아요.",
+        "key": "ask patients to sit in front of an extra-bright lamp"
+      },
+      {
+        "en": "Ultimately, the passage shows us how much something as simple as sunlight can affect our mood and energy.",
+        "ko": "결국 이 지문은 햇빛처럼 단순한 것이 우리 기분과 에너지에 얼마나 큰 영향을 주는지 보여 줘요.",
+        "key": "shows us how much something as simple as sunlight can affect"
+      }
+    ],
+    "checkup": {
+      "q": {
+        "en": "According to the passage, how long has light therapy been used to treat SAD?",
+        "ko": "지문에 따르면 광치료는 언제부터 SAD 치료에 쓰여 왔나요?"
+      },
+      "a": {
+        "en": "It’s been a go-to treatment for winter depression since the 1980s.",
+        "ko": "1980년대부터 겨울 우울증의 대표적인 치료법으로 쓰여 왔어요.",
+        "key": "It’s been a go-to treatment"
+      }
+    },
+    "flow": "핵심(무슨 현상인가) → 원인과 증상 → 치료법 → 마무리"
+  },
+  "sources": [
+    {
+      "title": "Seasonal Affective Disorder — National Institute of Mental Health (NIMH)",
+      "url": "https://www.nimh.nih.gov/health/publications/seasonal-affective-disorder"
+    }
+  ]
+}
