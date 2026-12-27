@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-28",
+  "title": "가상 시운전, 처음부터 계획·계약에 넣어야 효과가 크다 (볼보 두 사례)",
+  "source": {
+    "title": "Phase-specific evaluation of Virtual Preparation and Commissioning - Two industrial cases",
+    "url": "https://arxiv.org/abs/2612.29230v1",
+    "publisher": "arXiv (Chalmers University of Technology · Volvo Cars cases)",
+    "published": "2026-12-17"
+  },
+  "script": [
+    {
+      "en": "I'd like to report briefly on a study of two projects at Volvo Cars.",
+      "ko": "볼보자동차의 두 프로젝트를 다룬 연구를 간단히 보고드리겠습니다.",
+      "key": "I'd like to report briefly on"
+    },
+    {
+      "en": "The main message is that virtual commissioning pays off most when it starts early.",
+      "ko": "핵심 메시지는, 가상 시운전은 일찍 시작할 때 효과가 가장 크다는 것입니다.",
+      "key": "pays off most when it starts early",
+      "more": [
+        "pay off는 '투자·노력이 결실을 맺다'라는 뜻이에요. 비슷한 말: It brings real value. / It is worth the effort."
+      ]
+    },
+    {
+      "en": "A team from Chalmers University in Sweden compared how each project prepared for it.",
+      "ko": "스웨덴 찰머스 공과대학 연구팀이 두 프로젝트가 가상 시운전을 어떻게 준비했는지 비교했습니다.",
+      "key": "compared how each project prepared for it"
+    },
+    {
+      "en": "The first planned virtual testing from day one, while the second added it late.",
+      "ko": "첫 번째 프로젝트는 처음부터 가상 검증을 계획했고, 두 번째는 뒤늦게 추가했습니다.",
+      "key": "planned virtual testing from day one"
+    },
+    {
+      "en": "Both projects met their tight schedules, but only the first handed over its models.",
+      "ko": "두 프로젝트 모두 빠듯한 일정을 지켰지만, 모델을 인계한 것은 첫 번째 프로젝트뿐이었습니다.",
+      "key": "only the first handed over its models",
+      "more": [
+        "hand over는 자료·업무를 '인계하다'예요. 목적어가 대명사면 hand it over 순서로 써요(✗ hand over it)."
+      ]
+    },
+    {
+      "en": "The second had less complete test reports and needed extra debugging after start-up.",
+      "ko": "두 번째 프로젝트는 검증 보고서가 덜 충실했고, 가동 후 추가 디버깅이 필요했습니다.",
+      "key": "needed extra debugging after start-up",
+      "more": [
+        "start-up은 설비 '가동 시작'이에요. 강세는 START-up. 회사 '스타트업'과 헷갈리지 않게 하이픈을 넣어 쓰기도 해요."
+      ]
+    },
+    {
+      "en": "For us, the lesson is to plan virtual commissioning early and write it into contracts.",
+      "ko": "저희에게 주는 교훈은, 가상 시운전을 일찍 계획하고 계약서에 명시하는 것입니다.",
+      "key": "write it into contracts"
+    },
+    {
+      "en": "If we own the models, we could reuse them in Omniverse for future line changes.",
+      "ko": "저희가 모델을 확보하면, 향후 라인 변경 시 옴니버스에서 재활용할 수 있을 것입니다.",
+      "key": "we could reuse them in Omniverse"
+    },
+    {
+      "en": "That said, the study covers only two projects, so the results may not apply everywhere.",
+      "ko": "다만, 이 연구는 두 프로젝트만 다루었기 때문에 모든 경우에 적용되지는 않을 수 있습니다.",
+      "key": "so the results may not apply everywhere",
+      "more": [
+        "That said는 앞 말을 인정하면서 한계를 덧붙일 때 써요. Having said that도 같은 뜻이에요."
+      ]
+    },
+    {
+      "en": "Even so, I would suggest piloting this approach on one upcoming line project.",
+      "ko": "그럼에도, 다가오는 라인 프로젝트 하나에 이 방식을 시범 적용해 볼 것을 제안드립니다.",
+      "key": "I would suggest piloting this approach",
+      "more": [
+        "suggest 뒤에는 -ing나 that절이 와요(✗ suggest to pilot)."
+      ]
+    },
+    {
+      "en": "With your approval, I will draft a one-page checklist of contract terms by Friday.",
+      "ko": "승인해 주시면, 금요일까지 계약 조건 체크리스트를 한 장으로 작성하겠습니다.",
+      "key": "With your approval, I will draft"
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "I'd like to report briefly on ___.",
+      "use": "보고를 시작할 때",
+      "example": {
+        "en": "I'd like to report briefly on last week's line trial.",
+        "ko": "지난주 라인 시험을 간단히 보고드리겠습니다.",
+        "key": "I'd like to report briefly on"
+      }
+    },
+    {
+      "frame": "___ pays off most when ___.",
+      "use": "효과가 커지는 조건",
+      "example": {
+        "en": "Operator training pays off most when it starts before launch.",
+        "ko": "작업자 교육은 양산 전에 시작할 때 효과가 가장 큽니다.",
+        "key": "pays off most when"
+      }
+    },
+    {
+      "frame": "Both ___, but only ___.",
+      "use": "둘을 비교할 때",
+      "example": {
+        "en": "Both suppliers met the deadline, but only one passed the audit.",
+        "ko": "두 협력사 모두 기한은 지켰지만, 감사를 통과한 곳은 한 곳뿐입니다.",
+        "key": "but only one passed the audit"
+      }
+    },
+    {
+      "frame": "For us, the lesson is to ___.",
+      "use": "시사점을 말할 때",
+      "example": {
+        "en": "For us, the lesson is to check sensor data every week.",
+        "ko": "저희에게 주는 교훈은 센서 데이터를 매주 점검하는 것입니다.",
+        "key": "For us, the lesson is to"
+      }
+    },
+    {
+      "frame": "Even so, I would suggest piloting ___ on ___.",
+      "use": "한계 뒤 제안할 때",
+      "example": {
+        "en": "Even so, I would suggest piloting the new tool on one line.",
+        "ko": "그럼에도, 새 도구를 한 라인에 시범 적용해 볼 것을 제안드립니다.",
+        "key": "Even so, I would suggest piloting"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "report briefly on",
+      "ko": "간단히 보고하다"
+    },
+    {
+      "en": "pay off",
+      "ko": "효과를 내다, 결실을 맺다"
+    },
+    {
+      "en": "from day one",
+      "ko": "처음부터"
+    },
+    {
+      "en": "tight schedule",
+      "ko": "빠듯한 일정"
+    },
+    {
+      "en": "hand over",
+      "ko": "넘겨주다, 인계하다"
+    },
+    {
+      "en": "start-up",
+      "ko": "(설비) 가동 시작"
+    },
+    {
+      "en": "write it into contracts",
+      "ko": "계약서에 명시하다"
+    },
+    {
+      "en": "Even so",
+      "ko": "그럼에도"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "조기 착수",
+      "en": "start early / plan it from day one"
+    },
+    {
+      "ko": "산출물 인계",
+      "en": "hand over the models"
+    },
+    {
+      "ko": "계약서 반영",
+      "en": "write it into the contract"
+    },
+    {
+      "ko": "디지털 자산화",
+      "en": "own the models and reuse them"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "Would this add cost to our projects?",
+        "ko": "이것 때문에 프로젝트 비용이 늘어날까요?"
+      },
+      "a": {
+        "en": "It may add some cost early on, but it could reduce debugging later. Let me check the figures and get back to you.",
+        "ko": "초기 비용은 다소 늘 수 있지만, 이후 디버깅은 줄일 수 있습니다. 수치를 확인해서 다시 말씀드리겠습니다.",
+        "key": "get back to you"
+      }
+    },
+    {
+      "q": {
+        "en": "Which project would be best for the pilot?",
+        "ko": "시범 적용에는 어느 프로젝트가 가장 좋을까요?"
+      },
+      "a": {
+        "en": "I would suggest a small project that is still in the planning stage. I will include a short list with Friday's checklist.",
+        "ko": "아직 기획 단계에 있는 소규모 프로젝트를 제안드립니다. 금요일 체크리스트에 후보 목록을 함께 담겠습니다.",
+        "key": "still in the planning stage"
+      }
+    }
+  ]
+}
