@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-28",
+  "title": "Day 27 · Part 4 해결책 — 키오스크·앱이 어려운 어르신, 어떻게 도울까",
+  "day": 27,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 동료가 보는 나",
+      "en": "My coworkers often call me the team’s translator, since I can make complicated engineering issues easy to understand for people in sales and marketing.",
+      "ko": "동료들은 저를 종종 팀의 ‘통역사’라고 불러요. 복잡한 기술 문제를 영업·마케팅 쪽 사람들도 이해하기 쉽게 풀어 주거든요.",
+      "key": "make complicated engineering issues easy to understand",
+      "frame": "make + 대상 + 형용사(+ to 동사)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "Putting photos next to every menu item would make the menu easy for tourists to understand, even if they can’t read Korean.",
+          "ko": "메뉴마다 사진을 붙여 두면 한국어를 못 읽는 관광객도 메뉴를 쉽게 알아볼 수 있을 거예요.",
+          "key": "make the menu easy for tourists to understand"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "One-touch setup makes this smart speaker simple enough for anyone to use, even grandparents who’ve never owned a smartphone.",
+          "ko": "버튼 하나로 설정이 끝나서, 이 스마트 스피커는 스마트폰을 써 본 적 없는 어르신까지 누구나 쉽게 쓸 수 있어요.",
+          "key": "makes this smart speaker simple enough for anyone to use",
+          "note": "변형: make + 대상 + 형용사 enough for 사람 to 동사"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문 — 과거",
+          "en": "Last year, a shared project tracker made our weekly reports far more accurate, because everyone updated their tasks in one place.",
+          "ko": "작년에 공용 프로젝트 관리 도구를 쓰면서 주간 보고가 훨씬 정확해졌어요. 다들 한곳에서 업무 현황을 업데이트했거든요.",
+          "key": "made our weekly reports far more accurate"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 최근 구매",
+      "en": "The best thing I’ve bought this year is an air purifier, which keeps the air in my apartment clean even on days when fine dust levels are off the charts.",
+      "ko": "올해 산 것 중 최고는 공기청정기예요. 미세먼지가 최악인 날에도 집 안 공기를 깨끗하게 지켜 주거든요.",
+      "key": "keeps the air in my apartment clean",
+      "frame": "keep + 대상 + 형용사",
+      "examples": [
+        {
+          "tag": "Part 4 · 찬반 근거",
+          "en": "Giving engineers one day a month for personal projects keeps them engaged, especially in departments where the daily tasks are fairly repetitive.",
+          "ko": "엔지니어에게 한 달에 하루씩 개인 프로젝트 시간을 주면 일에 계속 몰입하게 돼요. 특히 하루 업무가 꽤 반복적인 부서에서는요.",
+          "key": "keeps them engaged"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약 — 과거",
+          "en": "According to the passage, a special coating on the windows kept the building cool all summer without using any extra electricity.",
+          "ko": "지문에 따르면, 창문에 입힌 특수 코팅 덕분에 전기를 더 쓰지 않고도 여름 내내 건물이 시원하게 유지됐어요.",
+          "key": "kept the building cool"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This ergonomic chair keeps your back straight even during ten-hour workdays, so you’ll leave the office without that familiar ache.",
+          "ko": "이 인체공학 의자는 하루 10시간 일하는 날에도 허리를 곧게 잡아 줘서, 퇴근할 때 늘 느끼던 그 뻐근함이 없어요.",
+          "key": "keeps your back straight"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 설명형 요약 첫 문장",
+      "en": "The passage explains how a new battery design could allow electric cars to charge in about ten minutes, which would remove a major barrier to going electric.",
+      "ko": "이 지문은 새로운 배터리 설계로 전기차를 10분 정도면 충전할 수 있게 되는 원리를 설명해요. 그러면 전기차로 바꾸는 데 큰 걸림돌 하나가 사라지겠죠.",
+      "key": "allow electric cars to charge in about ten minutes",
+      "frame": "allow + 대상 + to 동사 (to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 도구",
+          "en": "Our new AI note-taking tool allows me to participate fully in meetings instead of scrambling to write everything down.",
+          "ko": "새로 들인 AI 회의록 도구 덕분에 전부 받아 적느라 허둥대지 않고 회의에 제대로 참여할 수 있어요.",
+          "key": "allows me to participate fully in meetings"
+        },
+        {
+          "tag": "Part 4 · 찬반 근거",
+          "en": "Remote work would allow companies to hire talented people who live outside Seoul, which would also ease housing pressure in the capital.",
+          "ko": "원격 근무를 하면 회사가 서울 밖에 사는 인재도 뽑을 수 있어서, 수도권 주거 부담도 덜 수 있을 거예요.",
+          "key": "allow companies to hire talented people"
+        },
+        {
+          "tag": "Part 5 · 그래프 이유 — 과거",
+          "en": "Low interest rates in 2021 probably allowed more young couples to buy their first homes, which would explain the sharp jump in the graph.",
+          "ko": "2021년 저금리 덕분에 첫 집을 산 젊은 부부가 늘었을 테고, 그게 그래프가 급격히 뛴 이유일 거예요.",
+          "key": "allowed more young couples to buy their first homes"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · 꼬리질문 — 내 경험",
+      "en": "Last month, I watched my mother struggle with a café kiosk that kept timing out, and she left without her coffee.",
+      "ko": "지난달에 어머니가 자꾸 처음 화면으로 돌아가 버리는 카페 키오스크 앞에서 쩔쩔매시다가, 결국 커피도 못 사고 나오시는 걸 지켜봤어요.",
+      "key": "watched my mother struggle with a café kiosk",
+      "frame": "watch + 대상 + 동사원형 (~가 …하는 걸 지켜보다)",
+      "examples": [
+        {
+          "tag": "Part 2 · 이야기형 요약 — 과거",
+          "en": "According to the passage, the young engineer watched his boss solve the problem in minutes and decided to learn everything he could from her.",
+          "ko": "지문에 따르면, 젊은 엔지니어는 상사가 그 문제를 몇 분 만에 해결하는 걸 보고, 그녀에게서 배울 수 있는 건 다 배우기로 마음먹었어요.",
+          "key": "watched his boss solve the problem in minutes"
+        },
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "Every morning on the bus, I watch the sun come up over the Han River, which is the most peaceful part of my day.",
+          "ko": "매일 아침 버스에서 한강 위로 해가 떠오르는 걸 보는데, 그게 하루 중 제일 평화로운 순간이에요.",
+          "key": "watch the sun come up over the Han River"
+        },
+        {
+          "tag": "Part 4 · 의견 예시 — 과거",
+          "en": "I once saw a coworker pitch a brilliant idea that nobody took seriously, simply because he was the youngest person in the room.",
+          "ko": "예전에 한 동료가 훌륭한 아이디어를 냈는데, 그 자리에서 제일 어리다는 이유만으로 아무도 진지하게 듣지 않는 걸 본 적이 있어요.",
+          "key": "saw a coworker pitch a brilliant idea",
+          "note": "변형: see + 대상 + 동사원형"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 해결책 근거 1",
+      "en": "A simple senior mode, with bigger buttons and voice guidance, would let older customers order at their own pace instead of racing against the clock.",
+      "ko": "버튼이 더 크고 음성 안내가 나오는 간단한 ‘어르신 모드’가 있으면, 나이 든 손님도 시간에 쫓기지 않고 자기 속도로 주문할 수 있을 거예요.",
+      "key": "let older customers order at their own pace",
+      "frame": "let + 대상 + 동사원형",
+      "examples": [
+        {
+          "tag": "Part 1 · 여가",
+          "en": "My gym’s app lets me reserve a spot in the morning yoga class, so I never show up only to find it full.",
+          "ko": "헬스장 앱으로 아침 요가 수업 자리를 미리 잡을 수 있어서, 갔는데 자리가 꽉 차 있는 일이 없어요.",
+          "key": "lets me reserve a spot in the morning yoga class"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The passage explains how smart traffic lights turn green just before an ambulance arrives, which lets it get through intersections faster.",
+          "ko": "이 지문은 스마트 신호등이 구급차가 도착하기 직전에 초록불로 바뀌어, 구급차가 교차로를 더 빨리 지나가게 해 주는 원리를 설명해요.",
+          "key": "lets it get through intersections faster"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문 — 과거",
+          "en": "When I first joined the company, my manager let me sit in on client meetings for a month before I led my own.",
+          "ko": "처음 입사했을 때 팀장님이 한 달 동안 고객 미팅에 배석하게 해 주셨고, 그다음에 제가 직접 미팅을 이끌었어요.",
+          "key": "let me sit in on client meetings"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "It’s true that redesigning kiosks would cost businesses money, but it would also earn them the loyalty of seniors, who now make up over a fifth of Korea’s population.",
+      "ko": "키오스크를 새로 설계하면 기업에 돈이 드는 건 사실이에요. 하지만 그만큼 어르신 고객의 마음을 얻을 수 있어요. 지금은 65세 이상이 한국 인구의 5분의 1이 넘거든요.",
+      "key": "earn them the loyalty of seniors",
+      "frame": "cost + 사람 + 비용 / earn + 사람 + 얻는 것 (4형식) · It’s true that ~, but ~ (반론 인정 → 재반박)",
+      "examples": [
+        {
+          "tag": "Part 1 · 경험 — 과거",
+          "en": "Leading the product launch in Vietnam won me an award, but it also cost me most of my weekends that year.",
+          "ko": "베트남 제품 출시를 이끈 덕분에 상을 받았지만, 그해 주말은 거의 다 반납해야 했어요.",
+          "key": "cost me most of my weekends"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This model costs you just 50,000 won more, but it will save you about 100,000 won a year on electricity.",
+          "ko": "이 모델은 5만 원만 더 내시면 되는데, 전기 요금은 1년에 10만 원 정도 아낄 수 있어요.",
+          "key": "costs you just 50,000 won more"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 과거",
+          "en": "According to the passage, a single careless social media post cost the CEO his job within three days.",
+          "ko": "지문에 따르면, 부주의한 SNS 게시글 하나 때문에 그 CEO는 사흘 만에 자리를 잃었어요.",
+          "key": "cost the CEO his job"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 인물 사진 — 추측",
+      "en": "The man at the kiosk seems to find the screen hard to read, since he’s leaning in close and squinting through his glasses.",
+      "ko": "키오스크 앞의 남자는 화면 글씨가 잘 안 보이는 것 같아요. 얼굴을 바짝 대고 안경 너머로 눈을 찡그리고 있거든요.",
+      "key": "find the screen hard to read",
+      "frame": "find + 대상 + 형용사 (~가 …하다고 느끼다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "I find the express bus quiet enough to get through most of my emails before I reach the office.",
+          "ko": "광역버스는 조용해서 회사에 도착하기 전에 메일 대부분을 처리할 수 있어요.",
+          "key": "find the express bus quiet enough"
+        },
+        {
+          "tag": "Part 4 · 원인·이유",
+          "en": "Many young workers find traditional company dinners exhausting, which is why more and more teams are switching to team lunches.",
+          "ko": "젊은 직원들은 전통적인 회식을 피곤해하는 경우가 많아서, 점심 회식으로 바꾸는 팀이 점점 늘고 있어요.",
+          "key": "find traditional company dinners exhausting"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문 — 과거",
+          "en": "At first, I found the new ERP system confusing, but after a week of practice, I couldn’t imagine working without it.",
+          "ko": "처음엔 새 ERP 시스템이 헷갈렸는데, 일주일 써 보고 나니 이게 없으면 일을 못 하겠더라고요.",
+          "key": "found the new ERP system confusing"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 이유",
+      "en": "The most likely reason for the dip in 2023 is that soaring food prices led many office workers to pack their own lunches instead of eating out.",
+      "ko": "2023년에 수치가 떨어진 건 아마 외식 물가가 치솟으면서 많은 직장인이 사 먹는 대신 도시락을 싸 다니게 됐기 때문일 거예요.",
+      "key": "led many office workers to pack their own lunches",
+      "frame": "lead + 대상 + to 동사 (to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "A 500-won discount for bringing your own cup would lead more customers to skip paper cups, which pile up in office trash cans every day.",
+          "ko": "개인 컵에 500원을 할인해 주면 종이컵을 안 쓰는 손님이 늘 거예요. 종이컵은 매일 사무실 쓰레기통에 쌓이거든요.",
+          "key": "lead more customers to skip paper cups"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약 — 과거",
+          "en": "According to the passage, a near miss on the factory floor led the plant manager to rewrite the entire safety manual.",
+          "ko": "지문에 따르면, 공장 현장에서 사고가 날 뻔한 일을 계기로 공장장은 안전 매뉴얼을 처음부터 다시 썼어요.",
+          "key": "led the plant manager to rewrite the entire safety manual"
+        },
+        {
+          "tag": "Part 1 · 자기계발 — 현재완료",
+          "en": "Our new joint project with a supplier in Osaka has led me to start learning Japanese on my commute.",
+          "ko": "오사카 협력사와 새 공동 프로젝트를 하게 되면서 출퇴근길에 일본어를 배우기 시작했어요.",
+          "key": "led me to start learning Japanese"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 두 번째 조각으로 넘어가기",
+      "en": "When it comes to who should take the lead, I’d say the government, since only clear rules can get every business, not just big chains, to follow the same standard.",
+      "ko": "누가 앞장서야 하느냐고 하면 저는 정부라고 봐요. 큰 체인점만이 아니라 모든 업체가 같은 기준을 따르게 하려면 분명한 규칙이 있어야 하니까요.",
+      "key": "get every business, not just big chains, to follow the same standard",
+      "frame": "get + 대상 + to 동사 (~가 …하게 만들다) · When it comes to ~, I’d say ~ (두 번째 질문으로 넘어가는 말)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무",
+          "en": "Part of my job is getting our suppliers in China to ship parts on time, which usually means calling them before problems start.",
+          "ko": "제 업무 중 하나는 중국 협력사들이 부품을 제때 보내도록 챙기는 건데, 보통은 문제가 생기기 전에 미리 전화하는 게 핵심이에요.",
+          "key": "getting our suppliers in China to ship parts on time"
+        },
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "The best way to get younger employees to participate in safety training is to make it interactive rather than lecture-based.",
+          "ko": "젊은 직원들이 안전 교육에 참여하게 하는 가장 좋은 방법은 강의식이 아니라 직접 해 보는 방식으로 바꾸는 거예요.",
+          "key": "get younger employees to participate in safety training"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문 — 과거",
+          "en": "Last year, I finally got my father to switch to a smartphone by filling it with photos of his grandchildren.",
+          "ko": "작년에 손주들 사진을 가득 넣어 드려서 드디어 아버지가 스마트폰으로 바꾸시게 했어요.",
+          "key": "got my father to switch to a smartphone"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 결론",
+      "en": "The bottom line is that good technology should make life easier for everyone, not just for the people who grew up with it.",
+      "ko": "결국 핵심은, 좋은 기술이라면 그걸 쓰며 자란 세대만이 아니라 모두의 삶을 더 편하게 해 줘야 한다는 거예요.",
+      "key": "make life easier for everyone",
+      "frame": "make + 대상 + 형용사 비교급(+ for 사람)",
+      "examples": [
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This foldable e-bike will make your commute faster and cheaper, and it fits under your desk when you get to work.",
+          "ko": "이 접이식 전기 자전거면 출퇴근이 더 빠르고 저렴해지고, 회사에 도착하면 책상 밑에 쏙 들어가요.",
+          "key": "make your commute faster and cheaper"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약 — 과거",
+          "en": "The passage explains how moving the factory closer to its main customers made deliveries faster and far more reliable.",
+          "ko": "이 지문은 공장을 주요 고객사 가까이로 옮겼더니 배송이 더 빨라지고 훨씬 믿을 만해졌다는 내용이에요.",
+          "key": "made deliveries faster and far more reliable"
+        },
+        {
+          "tag": "Part 4 · 찬반 근거",
+          "en": "Letting employees choose their own start times would make mornings far less stressful for working parents.",
+          "ko": "직원이 출근 시간을 직접 고르게 하면 일하는 부모들의 아침이 훨씬 덜 힘들어질 거예요.",
+          "key": "make mornings far less stressful for working parents"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 4 · 해결책",
+    "scope": "Part 4 의견 · 두 조각 해결책 질문(어떻게 도울까 + 누가 앞장서야 하나) · 전체 답변 — 오늘 문장 ④⑤⑥⑨가 들어 있어요.",
+    "question": {
+      "en": "Many older people have trouble using kiosks and mobile apps, which are now almost everywhere. How could we help them? And who do you think should take the lead, businesses or the government?",
+      "ko": "요즘은 어디에나 키오스크와 모바일 앱이 있는데, 이걸 쓰는 데 어려움을 겪는 어르신이 많습니다. 어떻게 하면 이분들을 도울 수 있을까요? 그리고 기업과 정부 중 누가 앞장서야 한다고 생각하나요?"
+    },
+    "passage": null,
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      {
+        "en": "I firmly believe technology should meet seniors halfway.",
+        "ko": "저는 기술과 어르신이 서로 한 걸음씩 다가가야 한다고 굳게 믿어요."
+      },
+      {
+        "en": "First, a senior mode with bigger buttons and voice guidance would let older customers order at their own pace.",
+        "ko": "첫째, 버튼이 더 크고 음성 안내가 나오는 ‘어르신 모드’가 있으면 나이 든 손님도 자기 속도로 주문할 수 있을 거예요.",
+        "key": "let older customers order at their own pace"
+      },
+      {
+        "en": "Last month, I watched my mother struggle with a café kiosk that kept timing out, and she left without her coffee.",
+        "ko": "지난달에 어머니가 자꾸 처음 화면으로 돌아가 버리는 카페 키오스크 앞에서 쩔쩔매시다가 결국 커피도 못 사고 나오시는 걸 지켜봤거든요.",
+        "key": "watched my mother struggle with a café kiosk"
+      },
+      {
+        "en": "Second, community centers could have college students teach free hands-on classes, so seniors can practice without pressure.",
+        "ko": "둘째, 주민센터에서 대학생들이 무료 실습 수업을 하게 하면, 어르신들이 부담 없이 연습하실 수 있어요.",
+        "key": "have college students teach free hands-on classes"
+      },
+      {
+        "en": "It’s true that redesigning kiosks would cost businesses money, but it would also earn them the loyalty of seniors, who now make up over a fifth of Korea’s population.",
+        "ko": "물론 키오스크를 새로 설계하면 기업에 돈이 들겠죠. 하지만 그만큼 어르신 고객의 마음을 얻을 수 있어요. 지금은 65세 이상이 한국 인구의 5분의 1이 넘으니까요.",
+        "key": "earn them the loyalty of seniors"
+      },
+      {
+        "en": "When it comes to who should take the lead, I’d say the government, since only clear rules can get every business, not just big chains, to follow the same standard.",
+        "ko": "누가 앞장서야 하느냐고 하면 저는 정부라고 봐요. 큰 체인점만이 아니라 모든 업체가 같은 기준을 따르게 하려면 분명한 규칙이 있어야 하니까요.",
+        "key": "get every business, not just big chains, to follow the same standard"
+      },
+      {
+        "en": "That way, nobody gets left behind.",
+        "ko": "그래야 아무도 뒤처지지 않아요."
+      }
+    ],
+    "checkup": null,
+    "flow": "주장(기술과 어르신이 서로 다가가기) → 근거 1(어르신 모드) → 예시(어머니와 키오스크) → 근거 2(무료 실습 수업) → 반론 인정(비용) → 재반박(어르신 고객 = 인구 5분의 1) → 두 번째 조각(정부가 앞장) → 결론"
+  },
+  "sources": [
+    {
+      "title": "1 in 5 Koreans aged 65 and older in 2026: data (The Korea Times · Yonhap, 2026-10-01)",
+      "url": "https://www.koreatimes.co.kr/southkorea/20261001/1-in-5-south-koreans-aged-65-and-older-in-2026-data"
+    }
+  ]
+}
