@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-29",
+  "title": "영상 하나로 20센트에 만든 디지털 트윈 — 초안용, 치수 검증은 필요",
+  "source": {
+    "title": "From Video to Digital Twin: An Exploratory Study of World Models and Gaussian Splatting on In-the-Wild Video",
+    "url": "https://arxiv.org/abs/2611.10013",
+    "publisher": "arXiv (independent researcher)",
+    "published": "2026-11"
+  },
+  "script": [
+    {
+      "en": "May I share a recent study on low-cost digital twins?",
+      "ko": "저비용 디지털 트윈에 관한 최근 연구를 보고드려도 될까요?",
+      "key": "May I share a recent study on"
+    },
+    {
+      "en": "In short, a simple video may now be enough for a rough digital twin.",
+      "ko": "요약하면, 이제는 간단한 영상만으로도 대략적인 디지털 트윈을 만들기에 충분할 수 있습니다.",
+      "key": "may now be enough for",
+      "more": [
+        "may now be enough는 '이제는 ~로도 될 수 있다'를 단정하지 않고 공손하게 말하는 방식이에요. ✗ will be enough는 너무 확신에 차 들려요."
+      ]
+    },
+    {
+      "en": "In the study, one researcher used only an online news video of a warehouse.",
+      "ko": "이 연구에서 한 연구자는 물류창고를 찍은 온라인 뉴스 영상 하나만 사용했습니다.",
+      "key": "used only an online news video"
+    },
+    {
+      "en": "An AI tool built a 3D model from just 20 frames, without any scans.",
+      "ko": "AI 도구가 스캔 없이 단 20장의 프레임으로 3D 모델을 만들었습니다.",
+      "key": "built a 3D model from just 20 frames",
+      "more": [
+        "without any + 복수명사는 '~가 전혀 없이'예요. any가 '전혀'를 강조해요(without any help, without any delay)."
+      ]
+    },
+    {
+      "en": "Notably, the cloud cost for this step was only about 20 US cents.",
+      "ko": "특히, 이 단계의 클라우드 비용은 약 20센트에 불과했습니다.",
+      "key": "the cloud cost for this step was only",
+      "more": [
+        "Notably는 '특히 눈여겨볼 점은'이라는 격식 있는 연결어예요. 발음은 '노-터블리', 강세는 첫 음절 NO에 있어요."
+      ]
+    },
+    {
+      "en": "For us, this may help with existing lines that lack up-to-date 3D models.",
+      "ko": "저희에게는, 최신 3D 모델이 없는 기존 라인에 도움이 될 수 있습니다.",
+      "key": "lack up-to-date 3D models",
+      "more": [
+        "동사 lack은 전치사 없이 바로 목적어를 받아요(✗ lack of models). 명사로 쓸 때만 a lack of models예요."
+      ]
+    },
+    {
+      "en": "Even a short walk-through video could give us a first draft for layout reviews.",
+      "ko": "짧은 현장 촬영 영상만으로도 레이아웃 검토용 초안을 얻을 수 있을 것입니다.",
+      "key": "could give us a first draft",
+      "more": [
+        "walk-through는 '현장을 걸으며 보여 주는 것'이에요. 동사 walk A through B(A에게 B를 차근차근 설명하다)와 구분해요."
+      ]
+    },
+    {
+      "en": "However, the model covers only what the camera saw, and its scale is unverified.",
+      "ko": "다만, 모델은 카메라에 찍힌 부분만 담고 있고, 치수(스케일)도 검증되지 않았습니다.",
+      "key": "covers only what the camera saw",
+      "more": [
+        "scale은 여기서 '실제 크기와 맞는 비율', 즉 치수예요. its scale is unverified = 실제 치수와 맞는지 확인되지 않았다."
+      ]
+    },
+    {
+      "en": "In addition, Omniverse showed the video-based parts only in plain gray.",
+      "ko": "또한, 옴니버스에서는 영상 기반 부분이 회색으로만 표시되었습니다.",
+      "key": "only in plain gray"
+    },
+    {
+      "en": "Therefore, I would suggest a small trial on one robot cell first.",
+      "ko": "따라서, 우선 로봇 셀 하나에서 소규모로 시범 적용해 볼 것을 제안드립니다.",
+      "key": "I would suggest a small trial"
+    },
+    {
+      "en": "With your approval, I will check the accuracy and report back in two weeks.",
+      "ko": "승인해 주시면, 정확도를 확인하고 2주 안에 다시 보고드리겠습니다.",
+      "key": "check the accuracy and report back",
+      "more": [
+        "report back은 '알아본 뒤 다시 보고하다'예요. report back to you by Friday처럼 대상과 기한을 붙여 써요."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "May I share a recent study on ___?",
+      "use": "보고를 시작할 때",
+      "example": {
+        "en": "May I share a recent study on battery safety?",
+        "ko": "배터리 안전에 관한 최근 연구를 보고드려도 될까요?",
+        "key": "May I share a recent study on"
+      }
+    },
+    {
+      "frame": "In short, ___ may now be enough for ___.",
+      "use": "핵심 결론을 말할 때",
+      "example": {
+        "en": "In short, one shift may now be enough for this volume.",
+        "ko": "요약하면, 이제 이 물량은 한 개 조로도 충분할 것으로 보입니다.",
+        "key": "may now be enough for"
+      }
+    },
+    {
+      "frame": "For us, this may help with ___.",
+      "use": "우리에게 주는 의미",
+      "example": {
+        "en": "For us, this may help with faster model changeovers.",
+        "ko": "저희에게는 차종 교체를 더 빠르게 하는 데 도움이 될 수 있습니다.",
+        "key": "For us, this may help with"
+      }
+    },
+    {
+      "frame": "___ could give us a first draft for ___.",
+      "use": "빠른 초안을 제안할 때",
+      "example": {
+        "en": "Last year's data could give us a first draft for the budget.",
+        "ko": "작년 데이터로 예산안 초안을 잡을 수 있을 것입니다.",
+        "key": "could give us a first draft for"
+      }
+    },
+    {
+      "frame": "With your approval, I will ___ and report back ___.",
+      "use": "승인 요청하며 마무리",
+      "example": {
+        "en": "With your approval, I will call the supplier and report back today.",
+        "ko": "승인해 주시면, 협력사와 통화한 뒤 오늘 중으로 다시 보고드리겠습니다.",
+        "key": "and report back today"
+      }
+    }
+  ],
+  "words": [
+    { "en": "be enough for", "ko": "~에 충분하다" },
+    { "en": "without any", "ko": "~ 전혀 없이" },
+    { "en": "Notably", "ko": "특히, 주목할 점은" },
+    {
+      "en": "up-to-date",
+      "ko": "최신의",
+      "more": [
+        "명사 앞에서는 하이픈을 넣고(up-to-date models), 서술어로 쓸 때는 보통 빼요(The model is up to date)."
+      ]
+    },
+    { "en": "walk-through video", "ko": "현장을 걸으며 찍은 영상" },
+    { "en": "first draft", "ko": "초안" },
+    { "en": "unverified", "ko": "검증되지 않은" },
+    { "en": "report back", "ko": "(알아본 뒤) 다시 보고하다" }
+  ],
+  "plain": [
+    { "ko": "3D 모델 현행화", "en": "keep the 3D model up to date" },
+    { "ko": "현장 실사", "en": "a site visit / see the line in person" },
+    { "ko": "정합성 검증", "en": "check how well it matches the real line" },
+    { "ko": "실측", "en": "measure it on site / real measurements" }
+  ],
+  "qa": [
+    {
+      "q": { "en": "How accurate is the model?", "ko": "모델 정확도는 어느 정도인가요?" },
+      "a": {
+        "en": "The study did not check its size against real measurements. That is exactly what our trial would check.",
+        "ko": "연구에서는 실제 치수와 대조하지 않았습니다. 바로 그 부분을 저희 시범 적용에서 확인하겠습니다.",
+        "key": "check its size against real measurements"
+      }
+    },
+    {
+      "q": { "en": "Could we use this for virtual commissioning?", "ko": "이걸 가상 시운전에도 쓸 수 있을까요?" },
+      "a": {
+        "en": "Not at this stage, I'm afraid. It is only a visual draft, so it suits early layout reviews.",
+        "ko": "아쉽지만 현 단계에서는 어렵습니다. 시각적인 초안이라 초기 레이아웃 검토에 적합합니다.",
+        "key": "It is only a visual draft"
+      }
+    }
+  ]
+}
