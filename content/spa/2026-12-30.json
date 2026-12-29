@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-30",
+  "title": "Day 29 · Part 1 추천·과정 — 새해 습관 하나 추천하고 몸에 배게 하기",
+  "day": 29,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 추천",
+      "en": "The one habit I’d recommend is reading on your commute, which makes an hour on the subway feel like time well spent.",
+      "ko": "제가 추천하고 싶은 습관 하나는 출퇴근길 독서예요. 지하철에서 보내는 한 시간이 알차게 쓴 시간처럼 느껴지거든요.",
+      "key": "makes an hour on the subway feel like time well spent",
+      "frame": "make + 대상 + 동사원형(feel like ~: ~처럼 느껴지게 하다) · , which = 출퇴근길 독서(그 습관)",
+      "examples": [
+        {
+          "tag": "Part 4 · 동기 부여",
+          "en": "Praising good work in front of the whole team makes people want to keep it up far more than a small cash bonus does.",
+          "ko": "팀 전체 앞에서 잘한 일을 칭찬하면, 소액 현금 보너스를 줄 때보다 사람들이 훨씬 더 계속 잘하고 싶어져요.",
+          "key": "makes people want to keep it up"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "The speaker says her first trip abroad made her realize how little she knew about other cultures.",
+          "ko": "화자는 처음 해외여행을 가서 자신이 다른 문화에 대해 아는 게 얼마나 없었는지 깨달았다고 해요.",
+          "key": "made her realize how little she knew"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "These noise-canceling headphones make even a packed subway car feel like a quiet library, and the battery lasts thirty hours.",
+          "ko": "이 노이즈 캔슬링 헤드폰은 꽉 찬 지하철 안도 조용한 도서관처럼 느껴지게 해 주고, 배터리는 30시간이나 가요.",
+          "key": "make even a packed subway car feel like a quiet library"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 습관이 자리 잡은 계기",
+      "en": "A coworker got me to participate in a monthly book club last spring, and having to discuss each book has kept me reading ever since.",
+      "ko": "지난봄에 회사 동료 덕분에 월간 독서 모임에 참여하게 됐는데, 매번 책 이야기를 나눠야 하다 보니 그 뒤로 지금까지 계속 읽고 있어요.",
+      "key": "got me to participate in a monthly book club",
+      "frame": "get + 사람 + to 동사((설득·권유해서) ~하게 하다) · participate in(in 꼭) · 덤: keep + 사람 + -ing(계속 ~하게 하다)",
+      "examples": [
+        {
+          "tag": "Part 4 · 회의 문화",
+          "en": "Free snacks won’t get people to actually participate in meetings; sharing the agenda a day ahead will.",
+          "ko": "간식을 준다고 사람들이 회의에 적극적으로 참여하지는 않아요. 안건을 하루 전에 공유하는 게 효과가 있죠.",
+          "key": "get people to actually participate in meetings"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "In the story, a young engineer finally got her skeptical boss to test her design by building a prototype on her own time.",
+          "ko": "이야기에서 한 젊은 엔지니어는 개인 시간을 들여 시제품을 만든 끝에, 반신반의하던 상사가 자기 설계를 테스트해 보게 만들었어요.",
+          "key": "got her skeptical boss to test her design"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The woman seems to be trying to get the little boy to eat his broccoli, since she’s holding a spoonful up to his mouth.",
+          "ko": "여자가 브로콜리 한 숟가락을 남자아이 입에 가져다 대고 있는 걸 보니, 아이에게 브로콜리를 먹이려고 애쓰는 것 같아요.",
+          "key": "get the little boy to eat his broccoli"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 지문 요약",
+      "en": "The passage explains how a small change, like putting fruit at eye level in the cafeteria, can lead employees to make healthier choices without realizing it.",
+      "ko": "지문은 구내식당에서 과일을 눈높이에 두는 것 같은 작은 변화가 어떻게 직원들이 자기도 모르게 더 건강한 선택을 하게 만드는지 설명해요.",
+      "key": "lead employees to make healthier choices",
+      "frame": "lead + 대상 + to 동사(결국 ~하게 만들다, to 꼭)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "Struggling through calls with our German partners has led me to sign up for a Saturday business English class.",
+          "ko": "독일 협력사와 통화할 때마다 진땀을 빼다 보니, 결국 토요일 비즈니스 영어 수업에 등록하게 됐어요.",
+          "key": "led me to sign up for a Saturday business English class"
+        },
+        {
+          "tag": "Part 4 · 주거",
+          "en": "Rising rents in Seoul are leading more young workers to move out to Gyeonggi Province, even if it means a two-hour commute.",
+          "ko": "서울 월세가 오르면서, 출퇴근에 두 시간이 걸리더라도 경기도로 나가는 젊은 직장인이 늘고 있어요.",
+          "key": "leading more young workers to move out to Gyeonggi Province"
+        },
+        {
+          "tag": "Part 3 · Check-up",
+          "en": "The passage says the pilot’s success at one plant led the company to roll out the program to all twelve of its factories.",
+          "ko": "지문에 따르면, 공장 한 곳에서 시범 운영이 성공하자 회사는 공장 12곳 전체로 그 프로그램을 확대했어요.",
+          "key": "led the company to roll out the program"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · 꼬리질문(내 경험)",
+      "en": "That reminds me of last year’s company step challenge, which encouraged even my least active coworkers to get off the bus a stop early.",
+      "ko": "그 얘기를 들으니 작년에 저희 회사에서 했던 걸음 수 챌린지가 생각나요. 그 덕분에 운동이라곤 안 하던 동료들까지 버스에서 한 정거장 일찍 내려 걷게 됐거든요.",
+      "key": "encouraged even my least active coworkers to get off the bus a stop early",
+      "frame": "encourage + 사람 + to 동사(~하도록 북돋우다·장려하다, to 꼭) · That reminds me of ~ = 그러고 보니 ~가 생각나요",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "My mentor encouraged me to give my first client presentation in English last month, and it went far better than I expected.",
+          "ko": "지난달 멘토가 용기를 줘서 처음으로 고객 앞에서 영어 발표를 했는데, 생각보다 훨씬 잘됐어요.",
+          "key": "encouraged me to give my first client presentation in English"
+        },
+        {
+          "tag": "Part 4 · 환경",
+          "en": "Charging 300 won for every disposable cup would encourage more office workers to bring their own reusable cups.",
+          "ko": "일회용 컵 하나에 300원을 받으면, 개인 컵을 들고 다니는 직장인이 더 늘어날 거예요.",
+          "key": "encourage more office workers to bring their own reusable cups"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "This smart water bottle lights up every hour, which encourages you to drink enough water even on your busiest days.",
+          "ko": "이 스마트 물병은 한 시간마다 불이 들어와서, 아무리 바쁜 날에도 물을 충분히 마시게 해 줘요.",
+          "key": "encourages you to drink enough water"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 의견 주장",
+      "en": "I’d argue that a no-phone rule would make our meetings far more focused, since nobody could quietly answer emails while pretending to listen.",
+      "ko": "저는 회의 중 휴대폰 금지 규칙이 있으면 회의 집중도가 훨씬 높아질 거라고 봐요. 듣는 척하면서 몰래 이메일 답장을 할 수 없을 테니까요.",
+      "key": "make our meetings far more focused",
+      "frame": "make + 대상 + 형용사 비교급(far more ~, become ✗) · I’d argue that ~ = 저는 ~라고 봐요(의견 첫 문장)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "Switching to an earlier bus has made my mornings much more relaxed, since I no longer have to sprint to the office.",
+          "ko": "버스를 한 대 일찍 타기 시작한 뒤로 아침이 훨씬 여유로워졌어요. 이제 회사까지 전력 질주할 필요가 없거든요.",
+          "key": "made my mornings much more relaxed"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "According to the speaker, moving the team’s desks closer together made communication much smoother almost overnight.",
+          "ko": "화자에 따르면, 팀원들 책상을 더 가까이 붙였더니 거의 하룻밤 새 소통이 훨씬 매끄러워졌어요.",
+          "key": "made communication much smoother"
+        },
+        {
+          "tag": "Part 5 · 그래프 이유",
+          "en": "I’d guess falling battery prices made electric scooters more affordable than ever in 2025, which would explain the jump in sales.",
+          "ko": "제 추측엔 배터리 가격이 내려가면서 2025년에 전동 킥보드가 그 어느 때보다 저렴해졌고, 그래서 판매가 확 뛴 것 같아요.",
+          "key": "made electric scooters more affordable than ever"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "Those who worry about missing an urgent call have a point, but a five-minute break halfway through the meeting would give them plenty of time to check their phones.",
+      "ko": "급한 전화를 놓칠까 봐 걱정하는 사람들 말도 일리가 있지만, 회의 중간에 5분만 쉬어도 휴대폰을 확인할 시간은 충분할 거예요.",
+      "key": "give them plenty of time to check their phones",
+      "frame": "give + 사람 + 사물(4형식) · Those who ~ have a point, but ~ = ~하는 사람들 말도 일리가 있지만(복수 주어 + have)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 경험",
+          "en": "Participating in our company’s mentoring program last year gave me a chance to get honest feedback from a senior director.",
+          "ko": "작년에 회사 멘토링 프로그램에 참여하면서, 고위 임원에게 솔직한 피드백을 받을 기회가 생겼어요.",
+          "key": "gave me a chance to get honest feedback from a senior director"
+        },
+        {
+          "tag": "Part 4 · 교육",
+          "en": "Online classes give students in rural areas access to top teachers they would never get to learn from otherwise.",
+          "ko": "온라인 수업 덕분에 시골 학생들도 평소라면 수업을 들을 수 없는 일류 강사에게도 배울 수 있어요.",
+          "key": "give students in rural areas access to top teachers"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "Buy this coffee machine by Sunday, and we’ll give you fifty free capsules on top of 15 percent off.",
+          "ko": "이번 주 일요일까지 이 커피 머신을 사시면 15% 할인에 더해 캡슐 50개를 무료로 드려요.",
+          "key": "give you fifty free capsules"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 인물 사진 묘사",
+      "en": "On the beach, dozens of people in thick winter coats are watching the sun rise over the sea, and many of them are holding up their phones.",
+      "ko": "바닷가에서 두꺼운 겨울 외투를 입은 사람 수십 명이 바다 위로 해가 떠오르는 걸 지켜보고 있고, 그중 많은 사람이 휴대폰을 들어 그 모습을 찍고 있어요.",
+      "key": "watching the sun rise over the sea",
+      "frame": "watch + 대상 + 동사원형(~가 ~하는 걸 지켜보다) · dozens of / many of them + are",
+      "examples": [
+        {
+          "tag": "Part 1 · 기억에 남는 일",
+          "en": "Watching my nephew learn to ride a bike last spring taught me more about patience than any management book ever has.",
+          "ko": "지난봄 조카가 자전거 타는 법을 배우는 걸 지켜보면서, 어떤 경영서보다 인내심에 대해 더 많이 배웠어요.",
+          "key": "Watching my nephew learn to ride a bike"
+        },
+        {
+          "tag": "Part 4 · 직원 교육",
+          "en": "Junior engineers learn far more by watching senior colleagues troubleshoot real problems than by sitting through classroom training.",
+          "ko": "주니어 엔지니어는 강의실 교육을 듣는 것보다 선배들이 실제 문제를 해결하는 걸 지켜볼 때 훨씬 많이 배워요.",
+          "key": "watching senior colleagues troubleshoot real problems"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "As a child, the speaker would watch her father repair old radios, and that’s what got her interested in engineering.",
+          "ko": "화자는 어릴 때 아버지가 낡은 라디오를 고치는 모습을 지켜보곤 했는데, 그게 공학에 관심을 갖게 된 계기였어요.",
+          "key": "watch her father repair old radios"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 이유",
+      "en": "I’d chalk up the January spike in gym sign-ups to New Year’s resolutions, which keep gyms packed for a few weeks until most people run out of steam.",
+      "ko": "1월에 헬스장 등록이 확 뛴 건 새해 결심 때문으로 봐요. 대부분 의욕이 꺾이기 전까지 몇 주 동안은 새해 결심 덕에 헬스장이 꽉 차거든요.",
+      "key": "keep gyms packed for a few weeks",
+      "frame": "keep + 대상 + 형용사(packed: 꽉 찬) · chalk A up to B = A를 B 때문으로 보다 · which = resolutions(복수 → keep)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 습관",
+          "en": "I keep my desk clear except for my laptop and a notepad, because clutter makes it hard for me to focus.",
+          "ko": "저는 책상에 노트북과 메모장만 두고 나머지는 싹 치워 둬요. 어수선하면 집중이 잘 안 되거든요.",
+          "key": "keep my desk clear"
+        },
+        {
+          "tag": "Part 2 · 설명형",
+          "en": "According to the passage, new packaging kept the strawberries fresh for two weeks, which let the farm export them to Singapore.",
+          "ko": "지문에 따르면, 새 포장재 덕분에 딸기가 2주 동안 신선하게 유지돼서 그 농장은 싱가포르로 수출할 수 있었어요.",
+          "key": "kept the strawberries fresh for two weeks"
+        },
+        {
+          "tag": "Part 4 · 소비",
+          "en": "Subscription services keep customers hooked with low monthly fees, but those fees quietly add up over a year.",
+          "ko": "구독 서비스는 낮은 월 요금으로 고객을 붙잡아 두지만, 그 요금이 1년이면 어느새 꽤 큰돈이 돼요.",
+          "key": "keep customers hooked"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 방법·과정 설명",
+      "en": "The trick is to start small, say ten pages a day, because an easy goal lets you build momentum.",
+      "ko": "요령은 하루 열 쪽 정도로 작게 시작하는 거예요. 목표가 쉬우면 탄력이 붙거든요.",
+      "key": "lets you build momentum",
+      "frame": "let + 대상 + 동사원형(to 없이, 과거형도 let) · The trick is to ~ = 요령은 ~하는 거예요",
+      "examples": [
+        {
+          "tag": "Part 1 · 여가",
+          "en": "My Sunday-morning tennis lessons let me forget about work completely, which is why I never skip them, even in winter.",
+          "ko": "일요일 아침 테니스 레슨을 받는 동안은 일을 완전히 잊을 수 있어서, 겨울에도 절대 빠지지 않아요.",
+          "key": "let me forget about work completely"
+        },
+        {
+          "tag": "Part 4 · 저출산",
+          "en": "Mandatory paternity leave would let more fathers stay home with their newborns without worrying about their careers.",
+          "ko": "남성 육아휴직을 의무화하면, 더 많은 아빠가 경력 걱정 없이 갓난아기 곁에 있을 수 있을 거예요.",
+          "key": "let more fathers stay home with their newborns"
+        },
+        {
+          "tag": "Part 3 · Check-up",
+          "en": "According to the passage, the new scheduling software let nurses swap shifts with each other without having to go through their manager.",
+          "ko": "지문에 따르면, 새 근무표 프로그램 덕분에 간호사들은 관리자를 거치지 않고도 서로 근무를 바꿀 수 있었어요.",
+          "key": "let nurses swap shifts with each other"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 결론",
+      "en": "Give it a couple of months, and before you know it, you’ll find yourself reaching for a book instead of your phone.",
+      "ko": "두어 달만 해 보세요. 그러면 어느새 휴대폰 대신 책에 손이 가고 있을 거예요.",
+      "key": "find yourself reaching for a book instead of your phone",
+      "frame": "find + 자신(oneself) + -ing(어느새 ~하고 있다) · Give it + 기간, and before you know it, ~ = ~만 해 보면 어느새 ~",
+      "examples": [
+        {
+          "tag": "Part 1 · 재택근무",
+          "en": "Working from home, I kept finding myself answering emails at 10 p.m., so now I shut my laptop at seven sharp.",
+          "ko": "재택근무를 하다 보니 밤 10시에 이메일 답장을 하고 있을 때가 많았어요. 그래서 요즘은 7시 정각에 노트북을 덮어요.",
+          "key": "finding myself answering emails at 10 p.m."
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "After moving to a small town in Canada, the speaker found herself chatting with strangers at the grocery store, something she never did in Seoul.",
+          "ko": "캐나다의 작은 마을로 이사한 뒤, 화자는 어느새 마트에서 낯선 사람들과 스스럼없이 이야기를 나누고 있었는데, 서울에서는 한 번도 안 하던 일이었어요.",
+          "key": "found herself chatting with strangers"
+        },
+        {
+          "tag": "Part 5 · 사진 2장 선호",
+          "en": "If I lived in the studio apartment in Picture B, I’d probably find myself ordering takeout every night, since its kitchen is tiny.",
+          "ko": "사진 B의 원룸에 산다면 부엌이 너무 좁아서 아마 매일 밤 배달 음식을 시키고 있을 거예요.",
+          "key": "find myself ordering takeout every night"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 1 · 추천·과정",
+    "scope": "Part 1 개인질문 · 추천 + 과정(두 조각 질문) · 전체 답변 · 문장 ①②⑨⑩ 포함",
+    "question": {
+      "en": "What’s one habit you would recommend to someone who wants to make a fresh start in the new year? And what steps should they take to make it stick?",
+      "ko": "새해에 새 출발을 하고 싶은 사람에게 추천하고 싶은 습관 하나는 무엇인가요? 그리고 그 습관이 몸에 배려면 어떤 단계를 밟아야 할까요?"
+    },
+    "passage": null,
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      {
+        "en": "The one habit I’d recommend is reading on your commute, which makes an hour on the subway feel like time well spent.",
+        "ko": "제가 추천하고 싶은 습관 하나는 출퇴근길 독서예요. 지하철에서 보내는 한 시간이 알차게 쓴 시간처럼 느껴지거든요.",
+        "key": "makes an hour on the subway feel like time well spent"
+      },
+      {
+        "en": "To make it stick, the trick is to start small, say ten pages a day, because an easy goal lets you build momentum.",
+        "ko": "습관으로 만들려면, 요령은 하루 열 쪽 정도로 작게 시작하는 거예요. 목표가 쉬우면 탄력이 붙거든요.",
+        "key": "lets you build momentum"
+      },
+      {
+        "en": "Then, make it social.",
+        "ko": "그다음엔 혼자 말고 함께하세요."
+      },
+      {
+        "en": "A coworker got me to participate in a monthly book club, and having to discuss each book has kept me reading ever since.",
+        "ko": "저는 회사 동료 덕분에 월간 독서 모임에 참여하게 됐는데, 매번 책 이야기를 나눠야 하다 보니 그 뒤로 지금까지 계속 읽고 있어요.",
+        "key": "got me to participate in a monthly book club"
+      },
+      {
+        "en": "Give it a couple of months, and before you know it, you’ll find yourself reaching for a book instead of your phone.",
+        "ko": "두어 달만 해 보세요. 그러면 어느새 휴대폰 대신 책에 손이 가고 있을 거예요.",
+        "key": "find yourself reaching for a book instead of your phone"
+      }
+    ],
+    "checkup": null,
+    "flow": "추천(습관) + 이유 → 두 번째 질문: 단계 1(작게 시작 + 이유) → 단계 2(함께하기 + 내 경험) → 마무리(두어 달 뒤의 변화)"
+  },
+  "sources": []
+}
