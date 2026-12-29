@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-30",
+  "title": "AI 합성 데이터, 다 쓰면 역효과 — 걸러 쓰니 성공률 50%→67%",
+  "source": {
+    "title": "Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics",
+    "url": "https://arxiv.org/abs/2612.08489",
+    "publisher": "arXiv (KAIST, NYU)",
+    "published": "2026-12"
+  },
+  "script": [
+    {
+      "en": "I'd like to give you a brief update on synthetic data for robot training.",
+      "ko": "로봇 학습용 합성 데이터에 관해 간단히 보고드리겠습니다.",
+      "key": "give you a brief update on"
+    },
+    {
+      "en": "The key point is that more synthetic data is not always better.",
+      "ko": "핵심은 합성 데이터가 많다고 항상 좋은 것은 아니라는 점입니다.",
+      "key": "is not always better",
+      "more": [
+        "not always는 '항상 ~한 건 아니다'라는 부분 부정이에요. ✗ is always not better라고 하면 '늘 안 좋다'로 뜻이 바뀌어요."
+      ]
+    },
+    {
+      "en": "Researchers from KAIST and NYU used NVIDIA's Cosmos model to create robot task videos.",
+      "ko": "KAIST와 뉴욕대 연구진이 NVIDIA의 Cosmos 모델로 로봇 작업 영상을 만들었습니다.",
+      "key": "used NVIDIA's Cosmos model to create"
+    },
+    {
+      "en": "Then another model replayed each motion and filtered out videos that did not match.",
+      "ko": "이어서 다른 모델로 각 동작을 다시 재현해 보고, 영상과 맞지 않는 것은 걸러냈습니다.",
+      "key": "filtered out videos that did not match",
+      "more": [
+        "filter out은 '걸러내다'예요. 목적어가 대명사면 filter them out처럼 사이에 넣어요."
+      ]
+    },
+    {
+      "en": "Without this check, the extra videos actually lowered the success rate.",
+      "ko": "이 검사 없이 영상을 추가하자, 오히려 성공률이 떨어졌습니다.",
+      "key": "actually lowered the success rate",
+      "more": [
+        "actually는 여기서 '뜻밖에도, 오히려'예요. 예상과 반대인 결과를 말할 때 동사 앞에 두면 자연스러워요."
+      ]
+    },
+    {
+      "en": "With the check, the success rate in simulation rose from about 50% to 67%.",
+      "ko": "검사를 거친 영상만 쓰자, 시뮬레이션 성공률이 약 50%에서 67%로 올랐습니다.",
+      "key": "rose from about 50% to 67%",
+      "more": [
+        "오를 때는 rose from A to B, 내릴 때는 dropped/fell from A to B로 말해요. 앞 문장 Without this check와 짝을 이루면 대비가 또렷해져요."
+      ]
+    },
+    {
+      "en": "For us, this matters because collecting data on real lines is slow and costly.",
+      "ko": "저희에게 이 점이 중요한 이유는, 실제 라인에서 데이터를 모으는 일이 느리고 비용이 크기 때문입니다.",
+      "key": "For us, this matters because",
+      "more": [
+        "costly는 -ly로 끝나지만 형용사예요(a costly delay). expensive보다 '부담·손실이 크다'는 느낌이 있어요."
+      ]
+    },
+    {
+      "en": "A similar check could help us add AI-generated videos to our Isaac Sim data.",
+      "ko": "비슷한 검사를 두면, AI가 만든 영상을 저희 Isaac Sim 데이터에 더하는 데 도움이 될 수 있습니다.",
+      "key": "A similar check could help us"
+    },
+    {
+      "en": "However, the check looks only at the robot, not at the objects it moves.",
+      "ko": "다만, 이 검사는 로봇만 보고, 로봇이 옮기는 물체는 보지 않습니다.",
+      "key": "looks only at the robot",
+      "more": [
+        "look only at A, not at B는 '~만 보고 ~는 안 본다'로 한계를 짚을 때 좋아요. only는 at 앞에 두는 것이 자연스러워요."
+      ]
+    },
+    {
+      "en": "As a next step, I would suggest a small pilot on one part-picking task.",
+      "ko": "다음 단계로, 부품 피킹 작업 하나에서 소규모 시범 적용을 제안드립니다.",
+      "key": "I would suggest a small pilot",
+      "more": [
+        "pilot은 '시범 운영'이에요. run a pilot, a pilot on Line 3처럼 써요. 발음은 '파일럿'."
+      ]
+    },
+    {
+      "en": "If you agree, I will share a short test plan early next week.",
+      "ko": "동의해 주시면, 다음 주 초에 간단한 테스트 계획을 공유드리겠습니다.",
+      "key": "share a short test plan",
+      "more": [
+        "early next week 앞에는 전치사를 붙이지 않아요(✗ in early next week). 기한을 말할 때는 by early next week."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "The key point is that ___ is not always better.",
+      "use": "통념 뒤집는 결론",
+      "example": {
+        "en": "The key point is that more overtime is not always better.",
+        "ko": "핵심은 잔업이 많다고 늘 좋은 건 아니라는 점입니다.",
+        "key": "is not always better"
+      }
+    },
+    {
+      "frame": "For us, this matters because ___.",
+      "use": "우리에게 중요한 이유",
+      "example": {
+        "en": "For us, this matters because our launch date is very tight.",
+        "ko": "저희에게 중요한 이유는 양산 일정이 매우 빠듯하기 때문입니다.",
+        "key": "For us, this matters because"
+      }
+    },
+    {
+      "frame": "A similar ___ could help us ___.",
+      "use": "비슷한 방법 응용 제안",
+      "example": {
+        "en": "A similar checklist could help us catch errors before launch.",
+        "ko": "비슷한 체크리스트가 있으면 양산 전에 오류를 잡는 데 도움이 될 수 있습니다.",
+        "key": "A similar checklist could help us"
+      }
+    },
+    {
+      "frame": "However, it looks only at ___, not at ___.",
+      "use": "한계 짚기",
+      "example": {
+        "en": "However, it looks only at speed, not at quality.",
+        "ko": "다만, 이 방식은 속도만 보고 품질은 보지 않습니다.",
+        "key": "looks only at speed, not at quality"
+      }
+    },
+    {
+      "frame": "As a next step, I would suggest ___.",
+      "use": "다음 단계 제안",
+      "example": {
+        "en": "As a next step, I would suggest a meeting with the supplier.",
+        "ko": "다음 단계로, 협력사와의 미팅을 제안드립니다.",
+        "key": "As a next step, I would suggest"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "give you a brief update on",
+      "ko": "간단히 보고드리다"
+    },
+    {
+      "en": "not always better",
+      "ko": "항상 좋은 건 아닌"
+    },
+    {
+      "en": "filter out",
+      "ko": "걸러내다"
+    },
+    {
+      "en": "actually",
+      "ko": "(예상과 달리) 오히려"
+    },
+    {
+      "en": "slow and costly",
+      "ko": "느리고 비용이 큰"
+    },
+    {
+      "en": "AI-generated",
+      "ko": "AI가 만든"
+    },
+    {
+      "en": "a small pilot",
+      "ko": "소규모 시범 운영"
+    },
+    {
+      "en": "early next week",
+      "ko": "다음 주 초"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "데이터 정제",
+      "en": "filter out bad data"
+    },
+    {
+      "ko": "품질 검증 체계 구축",
+      "en": "set up a quality check"
+    },
+    {
+      "ko": "데이터 증강",
+      "en": "create more data from what we have"
+    },
+    {
+      "ko": "현장 적용성 검증",
+      "en": "see if it works on a real line"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "Did they test it on real robots?",
+        "ko": "실제 로봇으로도 시험했나요?"
+      },
+      "a": {
+        "en": "Yes, and the check helped there too, but the tests were small. Our own pilot would show if it works for our parts.",
+        "ko": "네, 실제 로봇에서도 효과가 있었지만 시험 규모가 작았습니다. 저희 시범 적용으로 저희 부품에도 통하는지 확인할 수 있습니다.",
+        "key": "the tests were small"
+      }
+    },
+    {
+      "q": {
+        "en": "How much would the pilot cost?",
+        "ko": "시범 적용 비용은 얼마나 들까요?"
+      },
+      "a": {
+        "en": "I'd like to confirm that with the team first. I will get back to you early next week.",
+        "ko": "먼저 팀과 확인하고 싶습니다. 다음 주 초에 다시 말씀드리겠습니다.",
+        "key": "get back to you early next week"
+      }
+    }
+  ]
+}
