@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-31",
+  "title": "신제품이 늘어도 잊지 않고 배우는 보전 AI — 유지보수 비용 40%↓",
+  "source": {
+    "title": "Predictive maintenance in manufacturing: The operational value of continual machine learning",
+    "url": "https://arxiv.org/abs/2611.18636",
+    "publisher": "arXiv (Bosch Center for AI, LMU Munich)",
+    "published": "2026-11"
+  },
+  "script": [
+    {
+      "en": "May I give you a short update on a new study from Bosch?",
+      "ko": "보쉬의 새 연구에 관해 간단히 보고드려도 될까요?",
+      "key": "give you a short update on"
+    },
+    {
+      "en": "In short, maintenance AI needs to keep learning as a plant adds new products.",
+      "ko": "요약하면, 공장에 새 제품이 늘어날 때마다 설비 보전 AI도 계속 학습해야 한다는 것입니다.",
+      "key": "needs to keep learning",
+      "more": [
+        "keep 뒤에는 -ing가 와요: keep learning, keep improving. ✗ keep to learn."
+      ]
+    },
+    {
+      "en": "The team used several years of tool data from machines that make steering parts.",
+      "ko": "연구팀은 조향 부품을 만드는 설비에서 모은 수년 치 공구 데이터를 활용했습니다.",
+      "key": "several years of tool data",
+      "more": [
+        "원문은 5년 치 데이터예요. 숫자를 하나 줄이려고 several years로 말했어요. several은 '서너 개 이상'이라 5년에 맞아요."
+      ]
+    },
+    {
+      "en": "Their AI uses continual learning, which lets it learn new products without forgetting old ones.",
+      "ko": "이 AI는 '지속 학습' 방식을 써서, 기존 제품을 잊지 않고 새 제품을 익힙니다.",
+      "key": "which lets it learn new products",
+      "more": [
+        "continual은 '끊임없이 되풀이되는', continuous는 '끊김 없이 이어지는'이에요. AI 용어는 continual learning으로 굳어 있어요. 발음은 '컨티뉴얼'.",
+        "낯선 용어를 꺼낸 뒤 바로 which lets it ~로 '그래서 뭘 할 수 있는지'를 붙이면, 임원이 한 번에 이해해요."
+      ]
+    },
+    {
+      "en": "As a result, maintenance costs fell by more than 40% compared with standard approaches.",
+      "ko": "그 결과, 일반적인 AI 방식에 비해 유지보수 비용이 40% 넘게 줄었습니다.",
+      "key": "fell by more than 40%",
+      "more": [
+        "줄어든 폭은 by로 말해요: fell by 40%. fell to 40%는 '40%가 됐다'는 뜻이라 전혀 달라요."
+      ]
+    },
+    {
+      "en": "This is relevant to us because our product mix changes with every new model.",
+      "ko": "이 연구가 저희와 관련이 있는 이유는, 신차가 나올 때마다 생산 제품 구성이 바뀌기 때문입니다.",
+      "key": "This is relevant to us because",
+      "more": [
+        "product mix는 '어떤 제품을 얼마나 만드는지'의 구성이에요. a change in product mix처럼 회의에서 자주 써요.",
+        "For us, this matters because ~와 같은 뜻이에요. 매번 같은 말을 피하고 싶을 때 번갈아 쓰세요."
+      ]
+    },
+    {
+      "en": "We may be able to apply this to our welding tips and cutting tools.",
+      "ko": "저희 용접 팁과 절삭 공구에도 이를 적용해 볼 수 있을 것 같습니다.",
+      "key": "We may be able to apply this to",
+      "more": [
+        "welding tip은 스폿 용접 건 끝의 전극 팁이에요. electrode tip이라고도 해요."
+      ]
+    },
+    {
+      "en": "That said, the study used only three machines, so results at scale are still unknown.",
+      "ko": "다만, 이 연구는 설비 3대만 다뤄서, 규모를 키웠을 때의 결과는 아직 알 수 없습니다.",
+      "key": "results at scale are still unknown",
+      "more": [
+        "That said는 '그렇긴 하지만'이에요. 앞의 좋은 결과를 인정한 뒤 한계를 꺼낼 때 However보다 부드럽게 들려요.",
+        "at scale은 '대규모로, 규모를 키워서'예요. work at scale, test at scale처럼 써요."
+      ]
+    },
+    {
+      "en": "With your approval, we would like to review the tool data we already collect.",
+      "ko": "승인해 주시면, 저희가 이미 수집하고 있는 공구 데이터부터 검토해 보겠습니다.",
+      "key": "With your approval, we would like to",
+      "more": [
+        "the tool data (that) we already collect처럼 목적격 that은 빼고 말하는 게 더 자연스러워요."
+      ]
+    },
+    {
+      "en": "I'll send you a one-page summary by Monday.",
+      "ko": "월요일까지 한 장짜리 요약본을 보내드리겠습니다.",
+      "key": "a one-page summary by Monday",
+      "more": [
+        "기한은 by Monday(월요일까지)예요. until Monday는 '월요일까지 계속'이라 기한에는 쓰지 않아요."
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "In short, ___ needs to ___.",
+      "use": "결론을 한 문장으로",
+      "example": {
+        "en": "In short, the paint shop needs to reduce rework first.",
+        "ko": "요약하면, 도장 공장은 재작업부터 줄여야 합니다.",
+        "key": "In short, the paint shop needs to"
+      }
+    },
+    {
+      "frame": "It uses ___, which lets it ___.",
+      "use": "기술을 쉽게 풀 때",
+      "example": {
+        "en": "The new camera uses AI, which lets it spot small dents.",
+        "ko": "새 카메라는 AI를 써서 작은 찍힘도 잡아낼 수 있습니다.",
+        "key": "uses AI, which lets it spot"
+      }
+    },
+    {
+      "frame": "As a result, ___ fell by more than ___.",
+      "use": "결과를 숫자로",
+      "example": {
+        "en": "As a result, setup time fell by more than half.",
+        "ko": "그 결과, 셋업 시간이 절반 넘게 줄었습니다.",
+        "key": "fell by more than half"
+      }
+    },
+    {
+      "frame": "This is relevant to us because ___.",
+      "use": "우리와 관련된 이유",
+      "example": {
+        "en": "This is relevant to us because our supplier uses the same robots.",
+        "ko": "협력사가 같은 로봇을 쓰고 있어서 저희와도 관련이 있습니다.",
+        "key": "This is relevant to us because"
+      }
+    },
+    {
+      "frame": "We may be able to apply this to ___.",
+      "use": "우리 쪽 적용 제안",
+      "example": {
+        "en": "We may be able to apply this to our battery line.",
+        "ko": "이를 저희 배터리 라인에도 적용할 수 있을 것 같습니다.",
+        "key": "We may be able to apply this to"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "continual learning",
+      "ko": "지속 학습"
+    },
+    {
+      "en": "fell by more than",
+      "ko": "~넘게 줄었다"
+    },
+    {
+      "en": "compared with",
+      "ko": "~에 비해"
+    },
+    {
+      "en": "product mix",
+      "ko": "생산 제품 구성"
+    },
+    {
+      "en": "relevant to us",
+      "ko": "우리와 관련 있는"
+    },
+    {
+      "en": "welding tips",
+      "ko": "용접 팁(전극)"
+    },
+    {
+      "en": "at scale",
+      "ko": "규모를 키워서"
+    },
+    {
+      "en": "With your approval",
+      "ko": "승인해 주시면"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "예지 보전",
+      "en": "fix machines before they break"
+    },
+    {
+      "ko": "공구 교체 주기 최적화",
+      "en": "change tools at the right time"
+    },
+    {
+      "ko": "다품종 대응",
+      "en": "handle many product types"
+    },
+    {
+      "ko": "확장성 검증",
+      "en": "test it on more machines"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "Why did the costs drop so much?",
+        "ko": "왜 비용이 그렇게 많이 줄었나요?"
+      },
+      "a": {
+        "en": "The AI predicted tool wear better, so it chose better times to change tools.",
+        "ko": "AI가 공구 마모를 더 잘 예측해서, 공구 교체 시점을 더 잘 골랐기 때문입니다.",
+        "key": "chose better times to change tools"
+      }
+    },
+    {
+      "q": {
+        "en": "Do we have the right data for this?",
+        "ko": "저희에게 이에 맞는 데이터가 있나요?"
+      },
+      "a": {
+        "en": "I'm not certain yet. I'll review each line's tool data and report back by Monday.",
+        "ko": "아직 확실하지 않습니다. 라인별 공구 데이터를 검토해서 월요일까지 다시 보고드리겠습니다.",
+        "key": "report back by Monday"
+      }
+    }
+  ]
+}
