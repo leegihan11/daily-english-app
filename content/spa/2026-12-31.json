@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-31",
+  "title": "Day 30 · Part 5 사진 2장 비교+선호 — 칸막이 사무실 vs 탁 트인 사무실",
+  "day": 30,
+  "round": 1,
+  "sentences": [
+    {
+      "tag": "Part 1 · 자기계발",
+      "en": "Teaching myself Python in my spare time last year eventually got me transferred to our data analytics team, which was exactly where I wanted to be.",
+      "ko": "작년에 남는 시간에 파이썬을 독학했는데, 그 덕분에 결국 데이터 분석팀으로 옮기게 됐어요. 딱 제가 가고 싶던 팀이었죠.",
+      "key": "got me transferred",
+      "frame": "get + 대상 + p.p.(~되게 하다 / 맡겨서 ~받다: got me transferred = 그 덕분에 부서를 옮기게 됐다)",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "Hiring two more support staff would get most customer complaints resolved within hours instead of days.",
+          "ko": "상담 직원을 두 명만 더 뽑아도 고객 불만 대부분이 며칠이 아니라 몇 시간 안에 해결될 거예요.",
+          "key": "get most customer complaints resolved"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The man in the navy suit is probably getting his pants hemmed, since a tailor is kneeling beside him with a pincushion.",
+          "ko": "재단사가 핀쿠션을 들고 옆에 무릎을 꿇고 있는 걸 보니, 남색 정장을 입은 남자는 바지 기장을 줄이는 중인 것 같아요.",
+          "key": "getting his pants hemmed"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "According to the passage, working on a project in Brazil got the young engineer promoted to team leader within two years.",
+          "ko": "지문에 따르면, 그 젊은 엔지니어는 브라질 프로젝트를 맡아 일한 덕분에 2년 만에 팀장으로 승진했어요.",
+          "key": "got the young engineer promoted"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 동료가 보는 나",
+      "en": "My coworkers often ask me to look over their emails to overseas clients before they hit send, since I’m good at catching small mistakes that others tend to miss.",
+      "ko": "동료들이 해외 고객에게 이메일을 보내기 전에 저한테 한번 봐 달라고 자주 부탁해요. 남들이 놓치기 쉬운 작은 실수를 제가 잘 잡아내거든요.",
+      "key": "ask me to look over their emails",
+      "frame": "ask + 사람 + to 동사(~해 달라고 부탁하다, to 꼭) · look over = 검토하다",
+      "examples": [
+        {
+          "tag": "Part 4 · 근무 형태",
+          "en": "Many companies are now asking remote workers to come in a few days a week, a compromise that seems to make both sides happy.",
+          "ko": "요즘 많은 회사가 재택근무자들에게 일주일에 며칠은 출근해 달라고 하는데, 양쪽 다 만족하는 절충안인 것 같아요.",
+          "key": "asking remote workers to come in"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "In the story, the hotel manager asked every employee to greet regular guests by name, and complaints dropped sharply within a month.",
+          "ko": "이야기에서 호텔 지배인은 모든 직원에게 단골손님을 이름으로 불러 인사하라고 했고, 한 달 만에 불만이 크게 줄었어요.",
+          "key": "asked every employee to greet regular guests by name"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The speaker seems to be asking the audience to raise their hands, since several people in the front row have their hands up.",
+          "ko": "앞줄에 몇 사람이 손을 들고 있는 걸 보니, 발표자가 청중에게 손을 들어 달라고 하는 것 같아요.",
+          "key": "asking the audience to raise their hands"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 지문 요약",
+      "en": "The passage explains how a bank cut its printing costs by 40 percent simply by adding a pop-up that reminds employees to print only what they really need.",
+      "ko": "지문은 한 은행이 꼭 필요한 것만 인쇄하라고 알려 주는 팝업 하나로 인쇄 비용을 40% 줄인 과정을 설명해요.",
+      "key": "reminds employees to print only what they really need",
+      "frame": "remind + 사람 + to 동사(~하라고 일깨워 주다) · that = 팝업을 받는 관계대명사",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 습관",
+          "en": "Every Friday at four, my calendar reminds me to clear out my inbox, so I can start Monday with a clean slate.",
+          "ko": "매주 금요일 4시면 캘린더가 받은편지함을 정리하라고 알려 줘서, 월요일을 깔끔하게 새로 시작할 수 있어요.",
+          "key": "reminds me to clear out my inbox"
+        },
+        {
+          "tag": "Part 5 · 배경 사진 추측",
+          "en": "Judging by the sign reminding customers to bring their own bags, this supermarket must be trying to cut down on plastic.",
+          "ko": "손님들에게 장바구니를 챙겨 오라고 알리는 안내판을 보니, 이 슈퍼마켓은 비닐 사용을 줄이려고 애쓰는 게 틀림없어요.",
+          "key": "reminding customers to bring their own bags"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문(내 경험)",
+          "en": "At my company, free annual health checkups have reminded many employees in their forties to take their health more seriously.",
+          "ko": "저희 회사에서는 무료 연례 건강검진이 40대 직원 상당수에게 건강을 더 진지하게 챙겨야 한다는 걸 일깨워 줬어요.",
+          "key": "reminded many employees in their forties to take their health more seriously"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · 꼬리질문(내 경험)",
+      "en": "I’ve seen a similar approach work at my own company, where a weekly email showing each team’s printing costs led us to go almost entirely paperless within six months.",
+      "ko": "저희 회사에서도 비슷한 방식이 통하는 걸 직접 봤어요. 팀별 인쇄 비용을 보여 주는 이메일이 매주 오니까, 저희는 6개월 만에 거의 완전히 종이 없이 일하게 됐거든요.",
+      "key": "led us to go almost entirely paperless",
+      "frame": "lead + 사람 + to 동사(결국 ~하게 만들다, to 꼭) · 덤: see + 대상 + 동사원형(I’ve seen ~ work = ~가 통하는 걸 봤다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 일과 삶의 균형",
+          "en": "Missing my daughter’s school play because of a meeting that ran late led me to set a firm rule: no work calls after 7 p.m.",
+          "ko": "회의가 늦게 끝나는 바람에 딸의 학예회를 놓치고 나서, 저녁 7시 이후엔 업무 전화를 받지 않는다는 원칙을 확실히 세웠어요.",
+          "key": "led me to set a firm rule"
+        },
+        {
+          "tag": "Part 4 · 원인·이유",
+          "en": "Affordable design apps are leading more small business owners to create their own ads instead of hiring an agency.",
+          "ko": "저렴한 디자인 앱 덕분에 광고 대행사를 쓰는 대신 직접 광고를 만드는 소상공인이 늘고 있어요.",
+          "key": "leading more small business owners to create their own ads"
+        },
+        {
+          "tag": "Part 3 · Check-up",
+          "en": "According to the passage, the pop-up also led most employees to switch to double-sided printing for everyday documents.",
+          "ko": "지문에 따르면, 그 팝업 덕분에 직원 대부분이 평소 문서는 양면으로 인쇄하게 됐어요.",
+          "key": "led most employees to switch to double-sided printing"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 의견 주장",
+      "en": "From where I stand, raising the retirement age to 65 would keep seasoned engineers working long enough to pass on their know-how to younger colleagues.",
+      "ko": "제 입장에서는, 정년을 65세로 늘리면 노련한 엔지니어들이 후배들에게 노하우를 전수할 수 있을 만큼 오래 일하게 될 거라고 봐요.",
+      "key": "keep seasoned engineers working",
+      "frame": "keep + 대상 + -ing(계속 ~하게 하다) · From where I stand = 제 입장에서는(의견 첫 문장)",
+      "examples": [
+        {
+          "tag": "Part 1 · 주말",
+          "en": "My two kids keep me running around all weekend, so Monday at the office almost feels like a break.",
+          "ko": "아이 둘 때문에 주말 내내 정신없이 뛰어다니다 보니, 월요일 회사가 오히려 휴식처럼 느껴질 정도예요.",
+          "key": "keep me running around"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "According to the passage, the owner kept the family noodle shop running through the pandemic by switching to delivery.",
+          "ko": "지문에 따르면, 주인은 배달로 방식을 바꿔 팬데믹 내내 가족이 하는 국숫집을 계속 꾸려 나갔어요.",
+          "key": "kept the family noodle shop running"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "This portable speaker keeps the music playing for up to twenty hours on a single charge.",
+          "ko": "이 휴대용 스피커는 한 번 충전으로 최대 20시간까지 음악을 계속 틀어 줘요.",
+          "key": "keeps the music playing"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "Critics are right that later retirement could leave young job seekers competing for fewer openings, but with birth rates this low, we’ll soon run short of workers, not jobs.",
+      "ko": "정년이 늦춰지면 젊은 구직자들이 더 적은 일자리를 놓고 경쟁하게 될 수 있다는 비판도 맞아요. 하지만 출산율이 이렇게 낮으니, 곧 모자라는 건 일자리가 아니라 일할 사람일 거예요.",
+      "key": "leave young job seekers competing for fewer openings",
+      "frame": "leave + 사람 + -ing(~한 처지로 만들다) · Critics are right that ~, but ~ = ~라는 비판도 맞지만(복수 주어 + are)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 고충",
+          "en": "Back-to-back meetings on Mondays often leave me catching up on emails late into the night.",
+          "ko": "월요일마다 회의가 줄줄이 이어지다 보니, 밤늦게까지 밀린 이메일을 처리할 때가 많아요.",
+          "key": "leave me catching up on emails"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "The speaker says a last-minute flight cancellation left her sleeping on a bench at Frankfurt Airport the night before a big pitch.",
+          "ko": "화자는 막판에 항공편이 취소되는 바람에, 중요한 발표 전날 밤 프랑크푸르트 공항 벤치에서 자야 했다고 해요.",
+          "key": "left her sleeping on a bench"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "The woman has her arms full of shopping bags, which leaves her juggling her phone and car keys as well.",
+          "ko": "여자가 양손 가득 쇼핑백을 들고 있어서, 휴대폰과 자동차 키까지 함께 들고 쩔쩔매고 있어요.",
+          "key": "leaves her juggling her phone and car keys"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 2장 차이점",
+      "en": "The floor-to-ceiling windows in Picture B make the whole office look bright and airy, whereas the closed blinds in Picture A make that office feel a little gloomy.",
+      "ko": "사진 B는 천장까지 닿는 통유리 창 덕분에 사무실 전체가 밝고 탁 트여 보이는 반면, 사진 A는 블라인드가 내려져 있어서 좀 칙칙한 느낌이에요.",
+      "key": "make the whole office look bright and airy",
+      "frame": "make + 대상 + 동사원형(look·feel) + 형용사(~가 …해 보이게 하다) · whereas = 반면에",
+      "examples": [
+        {
+          "tag": "Part 1 · 집",
+          "en": "Hanging a big mirror on the wall has made my tiny studio look much more spacious.",
+          "ko": "벽에 큰 거울을 하나 달았더니 좁은 원룸이 훨씬 넓어 보여요.",
+          "key": "made my tiny studio look much more spacious"
+        },
+        {
+          "tag": "Part 5 · 판매",
+          "en": "This slim aluminum case makes even an old laptop look brand-new, and it also protects against scratches and drops.",
+          "ko": "이 슬림한 알루미늄 케이스를 씌우면 오래된 노트북도 새것처럼 보이고, 긁힘과 낙하 충격도 막아 줘요.",
+          "key": "makes even an old laptop look brand-new"
+        },
+        {
+          "tag": "Part 4 · 복장 규정",
+          "en": "Strict dress codes make many young employees feel uncomfortable, and people who feel uneasy rarely speak up in meetings.",
+          "ko": "엄격한 복장 규정은 젊은 직원들을 불편하게 만들고, 마음이 불편한 사람은 회의에서 좀처럼 의견을 내지 않아요.",
+          "key": "make many young employees feel uncomfortable"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 추측(근거)",
+      "en": "In Picture A, the manager’s desk facing the whole team gives me the impression that this is a fairly traditional, top-down company.",
+      "ko": "사진 A는 팀장 책상이 팀원 전체를 바라보고 있는 걸 보니, 꽤 전통적이고 위계적인 회사라는 인상을 받아요.",
+      "key": "gives me the impression that",
+      "frame": "give + 사람 + the impression that ~(4형식: ~라는 인상을 주다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 첫인상",
+          "en": "My first interview here gave me the impression that the company truly valued work-life balance, and it turned out I was right.",
+          "ko": "이 회사 첫 면접 때 일과 삶의 균형을 정말 중시하는 회사라는 인상을 받았는데, 알고 보니 제 생각이 맞았어요.",
+          "key": "gave me the impression that"
+        },
+        {
+          "tag": "Part 4 · 고객 응대",
+          "en": "Slow replies give customers the impression that a company doesn’t care, even when its employees are working hard behind the scenes.",
+          "ko": "답장이 늦으면, 직원들이 뒤에서 아무리 열심히 일하고 있어도 고객은 회사가 신경을 안 쓴다는 인상을 받아요.",
+          "key": "give customers the impression that"
+        },
+        {
+          "tag": "Part 3 · Check-up",
+          "en": "The passage says the CEO’s handwritten thank-you notes gave employees the impression that someone at the top was paying attention.",
+          "ko": "지문에 따르면, CEO가 손으로 쓴 감사 카드 덕분에 직원들은 회사 맨 위의 누군가가 자신들에게 관심을 기울이고 있다는 인상을 받았어요.",
+          "key": "gave employees the impression that"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 내 경험으로 근거 대기",
+      "en": "Since my company took down its partitions last spring, I’ve noticed people asking each other quick questions instead of trading emails.",
+      "ko": "지난봄에 저희 회사가 칸막이를 없앤 뒤로, 사람들이 이메일을 주고받는 대신 서로 간단한 질문을 바로바로 주고받는 게 눈에 띄어요.",
+      "key": "noticed people asking each other quick questions",
+      "frame": "notice + 대상 + -ing(~가 …하는 게 눈에 띄다) · Since + 과거형 절, I’ve p.p. = ~한 뒤로 (쭉) ~했어요",
+      "examples": [
+        {
+          "tag": "Part 1 · 스트레스 관리",
+          "en": "Since I started participating in a company mindfulness program, I’ve noticed myself staying calm in meetings that used to stress me out.",
+          "ko": "회사 마음챙김 프로그램에 참여한 뒤로, 예전엔 스트레스받던 회의에서도 제가 침착함을 유지한다는 걸 느껴요.",
+          "key": "noticed myself staying calm"
+        },
+        {
+          "tag": "Part 5 · 배경 사진",
+          "en": "In the background, I notice a security guard checking people’s ID badges at the gate, so this is probably a factory or a corporate campus.",
+          "ko": "뒤쪽에 경비원이 정문에서 사람들 출입증을 확인하는 게 보이니까, 여기는 아마 공장이나 기업 사옥 단지인 것 같아요.",
+          "key": "notice a security guard checking people’s ID badges"
+        },
+        {
+          "tag": "Part 4 · 청소년 스마트폰",
+          "en": "Parents often don’t notice their kids spending four or five hours a day on their phones until their grades start to slip.",
+          "ko": "부모들은 아이 성적이 떨어지기 시작하고 나서야 아이가 하루 네다섯 시간씩 휴대폰을 붙잡고 있다는 걸 알아차리는 경우가 많아요.",
+          "key": "notice their kids spending four or five hours a day on their phones"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 결론(선호)",
+      "en": "When it comes down to it, I’d rather work somewhere that makes me want to come in every morning.",
+      "ko": "결국 따지고 보면, 저는 매일 아침 출근하고 싶어지는 곳에서 일하고 싶어요.",
+      "key": "makes me want to come in",
+      "frame": "make + 사람 + 동사원형(want to: ~하고 싶게 만들다) · When it comes down to it = 결국 따지고 보면(결론) · that = somewhere를 받는 관계대명사",
+      "examples": [
+        {
+          "tag": "Part 1 · 동네",
+          "en": "The smell of fresh bread from the bakery downstairs makes me want to give up on my diet every single morning.",
+          "ko": "아래층 빵집에서 갓 구운 빵 냄새가 올라와서, 매일 아침 다이어트를 포기하고 싶어져요.",
+          "key": "makes me want to give up on my diet"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "The speaker says participating in a robotics competition in high school made her want to become an engineer.",
+          "ko": "화자는 고등학교 때 로봇 대회에 참가한 경험 덕분에 엔지니어가 되고 싶어졌다고 해요.",
+          "key": "made her want to become an engineer"
+        },
+        {
+          "tag": "Part 4 · 유연 근무",
+          "en": "Ninety-minute commutes can make even the most dedicated employees want to quit, so I’d encourage companies to offer flexible start times.",
+          "ko": "출퇴근에 90분씩 걸리면 아무리 성실한 직원도 그만두고 싶어질 수 있으니, 회사가 출근 시간을 유연하게 해 주면 좋겠어요.",
+          "key": "make even the most dedicated employees want to quit"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 5 · 사진 2장 비교+선호",
+    "scope": "Part 5 사진 2장 · 공통점·차이점 + 선호·이유(두 조각 질문) · 전체 답변 · 문장 ⑦⑧⑨⑩ 포함",
+    "question": {
+      "en": "Here are two pictures of different offices. What do they have in common, and how are they different? And which office would you rather work in? Why?",
+      "ko": "서로 다른 사무실을 찍은 사진 두 장이에요. 두 사진의 공통점은 무엇이고, 어떻게 다른가요? 그리고 어느 사무실에서 일하고 싶나요? 그 이유는요?"
+    },
+    "passage": null,
+    "scenes": [
+      {
+        "label": "사진 A",
+        "text": "회색 칸막이 책상이 줄지어 있고, 셔츠에 넥타이를 맨 직원 6명이 각자 모니터만 보며 일하고 있다. 대화하는 사람은 없다.\n맨 앞 창가에 팀원들을 바라보는 방향으로 팀장 책상이 있고, 팀장은 전화 통화 중이다.\n책상마다 서류 더미와 명패가 있다. 블라인드가 내려져 있고 천장 형광등이 켜져 있다."
+      },
+      {
+        "label": "사진 B",
+        "text": "칸막이 없는 긴 원목 테이블에서 니트·후드티 차림의 직원 5명이 노트북으로 일하고 있다.\n두 사람은 화이트보드에 포스트잇을 붙이며 웃고 있고, 한 사람은 헤드폰을 끼고 소파에서 일한다.\n천장까지 닿는 통유리 창으로 햇살이 들어오고, 화분과 커피 머신, 벽 쪽에 1인용 전화 부스가 있다."
+      }
+    ],
+    "chart": null,
+    "lines": [
+      {
+        "en": "Both pictures show teams working on computers, but the atmosphere couldn’t be more different.",
+        "ko": "두 사진 모두 여러 사람이 팀으로 컴퓨터 작업을 하는 모습이지만, 분위기는 정반대예요."
+      },
+      {
+        "en": "In Picture A, employees in ties sit silently in cubicles, and the manager’s desk facing them gives me the impression that this is a traditional company.",
+        "ko": "사진 A에서는 넥타이를 맨 직원들이 칸막이 책상에 말없이 앉아 있고, 팀장 책상이 그들을 바라보고 있어서 전통적인 회사라는 인상을 받아요.",
+        "key": "gives me the impression that"
+      },
+      {
+        "en": "In Picture B, casually dressed people share one long table, and floor-to-ceiling windows make the whole office look bright and airy.",
+        "ko": "사진 B에서는 편한 옷차림의 사람들이 긴 테이블 하나를 함께 쓰고, 천장까지 닿는 통유리 창 덕분에 사무실 전체가 밝고 탁 트여 보여요.",
+        "key": "make the whole office look bright and airy"
+      },
+      {
+        "en": "I’d go with Picture B.",
+        "ko": "저는 사진 B를 고르겠어요."
+      },
+      {
+        "en": "Since my company took down its partitions last spring, I’ve noticed people asking each other quick questions instead of trading emails.",
+        "ko": "지난봄에 저희 회사가 칸막이를 없앤 뒤로, 사람들이 이메일을 주고받는 대신 서로 간단한 질문을 바로바로 주고받는 게 눈에 띄거든요.",
+        "key": "noticed people asking each other quick questions"
+      },
+      {
+        "en": "When it comes down to it, Picture B looks like a place that would make me want to come in every morning.",
+        "ko": "결국 따지고 보면, 사진 B는 매일 아침 출근하고 싶어지는 곳 같아요.",
+        "key": "make me want to come in"
+      }
+    ],
+    "checkup": null,
+    "flow": "공통점(팀·컴퓨터 작업) → 차이점 1(사진 A: 넥타이·칸막이·팀장 책상 → 전통적인 회사로 추측) → 차이점 2(사진 B: 편한 옷차림·긴 테이블·통유리 창 → 밝고 탁 트임) → 선호(B) → 이유(내 회사 경험) → 결론(사진 B로 돌아와 마무리)"
+  },
+  "sources": [
+    {
+      "title": "Korea's births rise 6.7% to 254,300 in 2025 — 합계출산율 0.8명 (Korea Times · Yonhap, 2026-08-26)",
+      "url": "https://koreatimes.co.kr/southkorea/society/20260826/koreas-births-rise-67-to-254300-in-2025"
+    }
+  ]
+}
