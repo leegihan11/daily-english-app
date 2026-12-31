@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-01",
+  "title": "로봇 고장 시 빠른 모델로 10초 만에 재계획 — 정밀 모델만 쓰면 4~7분",
+  "source": {
+    "title": "A confidence-aware multi-fidelity digital twin framework for time-critical incident-driven AMR fleet management",
+    "url": "https://link.springer.com/article/10.1007/s00170-026-18802-2",
+    "publisher": "International Journal of Advanced Manufacturing Technology (Springer)",
+    "published": "2026"
+  },
+  "script": [
+    {
+      "en": "May I share a brief update on a new study about mobile robots in factories?",
+      "ko": "공장 내 이동 로봇에 관한 새로운 연구를 간단히 보고드려도 될까요?",
+      "key": "May I share a brief update"
+    },
+    {
+      "en": "In short, a good plan in seconds is better than a perfect plan in minutes.",
+      "ko": "요약하면, 몇 초 만에 세운 좋은 계획이 몇 분 걸려 세운 완벽한 계획보다 낫습니다.",
+      "key": "a good plan in seconds"
+    },
+    {
+      "en": "The team built a digital twin with a fast model and a detailed model.",
+      "ko": "연구팀은 빠른 모델과 정밀 모델을 함께 갖춘 디지털 트윈을 만들었습니다.",
+      "key": "built a digital twin with"
+    },
+    {
+      "en": "When a robot or machine breaks down, the fast model makes a new plan.",
+      "ko": "로봇이나 설비가 고장 나면, 빠른 모델이 새 계획을 세웁니다.",
+      "key": "When a robot or machine breaks down"
+    },
+    {
+      "en": "After that, the detailed model double-checks the plan.",
+      "ko": "그다음, 정밀 모델이 그 계획을 다시 한번 점검합니다.",
+      "key": "double-checks the plan"
+    },
+    {
+      "en": "As a result, replanning took about ten seconds instead of four to seven minutes.",
+      "ko": "그 결과, 재계획에 4~7분이 아니라 약 10초가 걸렸습니다.",
+      "key": "took about ten seconds instead of"
+    },
+    {
+      "en": "For us, this is relevant because the test case was a battery assembly line.",
+      "ko": "실험 대상이 배터리 조립 라인이었기 때문에 저희에게도 의미가 있습니다.",
+      "key": "For us, this is relevant because"
+    },
+    {
+      "en": "We may be able to pair a similar fast model with Isaac Sim.",
+      "ko": "비슷한 빠른 모델을 Isaac Sim과 함께 쓸 수 있을 것으로 보입니다.",
+      "key": "pair a similar fast model with"
+    },
+    {
+      "en": "That said, the results come only from simulation, not from a real line.",
+      "ko": "다만, 이 결과는 시뮬레이션에서만 나온 것이고 실제 라인 결과는 아닙니다.",
+      "key": "That said, the results come only from"
+    },
+    {
+      "en": "As a next step, I would suggest a small test using our own logistics data.",
+      "ko": "다음 단계로, 저희 물류 데이터를 활용한 소규모 테스트를 제안드립니다.",
+      "key": "As a next step, I would suggest"
+    },
+    {
+      "en": "I'd be happy to walk you through the details at your convenience.",
+      "ko": "편하실 때 자세한 내용을 차근차근 설명드리겠습니다.",
+      "key": "walk you through the details"
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "May I share a brief update on ___?",
+      "use": "보고를 시작할 때",
+      "example": {
+        "en": "May I share a brief update on the paint shop pilot?",
+        "ko": "도장 공장 시범 사업을 간단히 보고드려도 될까요?",
+        "key": "May I share a brief update on"
+      }
+    },
+    {
+      "frame": "In short, a ___ is better than a ___.",
+      "use": "결론을 한 줄로",
+      "example": {
+        "en": "In short, a small pilot is better than a big launch.",
+        "ko": "요약하면, 대규모 도입보다 작은 시범이 낫습니다.",
+        "key": "In short, a small pilot is better than"
+      }
+    },
+    {
+      "frame": "We may be able to pair ___ with ___.",
+      "use": "함께 쓰자고 제안할 때",
+      "example": {
+        "en": "We may be able to pair this tool with our current system.",
+        "ko": "이 도구를 현재 시스템과 함께 쓸 수 있을 것 같습니다.",
+        "key": "pair this tool with"
+      }
+    },
+    {
+      "frame": "That said, the results come only from ___.",
+      "use": "한계를 말할 때",
+      "example": {
+        "en": "That said, the results come only from one pilot line.",
+        "ko": "다만, 결과는 시범 라인 한 곳에서만 나왔습니다.",
+        "key": "the results come only from"
+      }
+    },
+    {
+      "frame": "I would suggest a small test using ___.",
+      "use": "다음 단계 제안",
+      "example": {
+        "en": "I would suggest a small test using last month's data.",
+        "ko": "지난달 데이터로 소규모 테스트를 제안드립니다.",
+        "key": "I would suggest a small test using"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "brief update",
+      "ko": "간단한 보고"
+    },
+    {
+      "en": "In short",
+      "ko": "요약하면"
+    },
+    {
+      "en": "break down",
+      "ko": "(기계가) 고장 나다"
+    },
+    {
+      "en": "double-check",
+      "ko": "다시 한번 확인하다"
+    },
+    {
+      "en": "pair A with B",
+      "ko": "A를 B와 함께 쓰다"
+    },
+    {
+      "en": "That said",
+      "ko": "다만, 그렇긴 해도"
+    },
+    {
+      "en": "walk you through",
+      "ko": "차근차근 설명하다"
+    },
+    {
+      "en": "at your convenience",
+      "ko": "편하실 때"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "돌발 상황 대응",
+      "en": "handle sudden breakdowns"
+    },
+    {
+      "ko": "이원화 구조",
+      "en": "a two-model setup"
+    },
+    {
+      "ko": "실시간 의사결정",
+      "en": "decide within seconds"
+    },
+    {
+      "ko": "적용 가능성 검토",
+      "en": "see if it works for us"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "How accurate is the fast model?",
+        "ko": "빠른 모델은 얼마나 정확한가요?"
+      },
+      "a": {
+        "en": "In the study, its results stayed within about one percent of the detailed model.",
+        "ko": "연구에서는 정밀 모델 결과와 약 1% 이내로 차이가 났습니다.",
+        "key": "within about one percent of"
+      }
+    },
+    {
+      "q": {
+        "en": "How long would the test take?",
+        "ko": "테스트에는 얼마나 걸릴까요?"
+      },
+      "a": {
+        "en": "Let me check with the team and get back to you by tomorrow.",
+        "ko": "팀과 확인해서 내일까지 말씀드리겠습니다.",
+        "key": "get back to you by tomorrow"
+      }
+    }
+  ]
+}
