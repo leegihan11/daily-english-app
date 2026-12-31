@@ -1,0 +1,317 @@
+{
+  "date": "2027-01-01",
+  "title": "Day 1 · Part 1 묘사 — 사는 동네와 그동안의 변화",
+  "day": 1,
+  "round": 2,
+  "sentences": [
+    {
+      "tag": "Part 1 · 동네 묘사",
+      "en": "On weekend mornings, you’ll see retirees in full hiking gear walking laps around the lake near my apartment, even though there isn’t a mountain in sight.",
+      "ko": "주말 아침이면 등산복을 제대로 갖춰 입은 어르신들이 저희 아파트 근처 호수를 몇 바퀴씩 도는 모습을 볼 수 있어요. 주변에 산이라곤 하나도 없는데 말이죠.",
+      "key": "see retirees in full hiking gear walking laps",
+      "frame": "see + 대상 + -ing(~가 …하고 있는 게 보이다) · not a ~ in sight = ~라곤 하나도 안 보이는",
+      "examples": [
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "In this picture, I can see a delivery rider squeezing between two lanes of traffic with a large insulated bag strapped to his scooter.",
+          "ko": "이 사진에는 스쿠터에 커다란 보온 가방을 묶은 배달 기사가 두 차선 사이로 비집고 지나가는 모습이 보여요.",
+          "key": "see a delivery rider squeezing between two lanes of traffic"
+        },
+        {
+          "tag": "Part 2 · 이야기형(1인칭 화자)",
+          "en": "The speaker says she often saw her father working past midnight at his print shop, and that inspired her to open her own business.",
+          "ko": "화자는 아버지가 인쇄소에서 자정이 넘도록 일하시는 모습을 자주 봤고, 그게 자기 가게를 차리는 계기가 됐다고 해요.",
+          "key": "saw her father working past midnight"
+        },
+        {
+          "tag": "Part 4 · 원인·이유",
+          "en": "These days, you see a lot more young people turning to freelance work, since stable jobs at big companies are harder to land.",
+          "ko": "요즘은 대기업의 안정적인 일자리를 구하기가 더 어려워져서, 프리랜서 일로 눈을 돌리는 젊은 사람들이 훨씬 많이 보여요.",
+          "key": "see a lot more young people turning to freelance work"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 동네 변화",
+      "en": "Since I moved here eight years ago, a new subway station has shaved half an hour off my commute and made the neighborhood far more popular with young professionals.",
+      "ko": "8년 전 제가 이사 온 뒤로 새 지하철역이 생겨서 출퇴근 시간이 30분이나 줄었고, 동네도 젊은 직장인들에게 훨씬 인기가 많아졌어요.",
+      "key": "made the neighborhood far more popular",
+      "frame": "make + 대상 + 형용사 비교급(far more ~: 훨씬 더 ~하게 만들다, become ✗) · shave A off B = B에서 A를 줄이다",
+      "examples": [
+        {
+          "tag": "Part 4 · 기술 장단점",
+          "en": "Navigation apps have made driving in unfamiliar cities a lot less nerve-wracking, but they’ve also made us worse at reading maps.",
+          "ko": "내비게이션 앱 덕분에 낯선 도시에서 운전하는 게 훨씬 덜 긴장되지만, 그 대신 우리는 지도를 점점 못 읽게 됐어요.",
+          "key": "made driving in unfamiliar cities a lot less nerve-wracking"
+        },
+        {
+          "tag": "Part 5 · 그래프 이유",
+          "en": "Resale apps like Karrot have made buying used goods much more convenient, and that’s probably why the line climbs so steeply after 2020.",
+          "ko": "당근 같은 중고 거래 앱 덕분에 중고 물건 사기가 훨씬 편해졌으니, 2020년 이후 선이 그렇게 가파르게 올라가는 것도 아마 그 때문일 거예요.",
+          "key": "made buying used goods much more convenient"
+        },
+        {
+          "tag": "Part 2 · 설명형",
+          "en": "According to the passage, switching to LED streetlights made the city’s streets brighter and far cheaper to light, which led other towns to follow suit.",
+          "ko": "지문에 따르면, LED 가로등으로 바꾸자 그 도시의 거리는 더 밝아지고 조명 비용도 훨씬 싸져서, 다른 도시들도 뒤따라 바꿨어요.",
+          "key": "made the city’s streets brighter and far cheaper to light"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 지문 요약 첫 문장",
+      "en": "The passage explains how a rural town encouraged young families to move in by offering them free housing for the first two years.",
+      "ko": "지문은 한 시골 마을이 처음 2년간 집을 무료로 내주는 방법으로 젊은 가족들이 이사 오도록 이끈 과정을 설명해요.",
+      "key": "encouraged young families to move in",
+      "frame": "encourage + 사람 + to 동사(~하도록 이끌다·장려하다, to 꼭) · 덤: offer + 사람 + 사물(4형식)",
+      "examples": [
+        {
+          "tag": "Part 1 · 여가",
+          "en": "Last fall, a neighbor encouraged me to set up a table at our complex’s flea market, and I’ve sold dozens of old books there since.",
+          "ko": "작년 가을에 이웃 한 분이 단지 벼룩시장에 자리를 한번 펴 보라고 권해 줘서, 그 뒤로 거기서 헌책을 수십 권이나 팔았어요.",
+          "key": "encouraged me to set up a table at our complex’s flea market"
+        },
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "Offering a paid half-day off to anyone who gives blood would encourage more office workers to donate regularly.",
+          "ko": "헌혈하는 사람에게 유급 반차를 주면, 더 많은 직장인이 꾸준히 헌혈하게 될 거예요.",
+          "key": "encourage more office workers to donate regularly"
+        },
+        {
+          "tag": "Part 5 · 배경 사진",
+          "en": "The banner over the entrance seems to be encouraging visitors to try regional specialties, so this is probably a local food fair.",
+          "ko": "입구 위 현수막이 방문객들에게 지역 특산 음식을 맛보라고 권하는 것 같으니, 여기는 아마 지역 먹거리 장터일 거예요.",
+          "key": "encouraging visitors to try regional specialties"
+        }
+      ]
+    },
+    {
+      "tag": "Part 3 · 꼬리질문(내 의견)",
+      "en": "Free housing alone wouldn’t persuade me to leave the Seoul area, because most of the jobs in my field are concentrated in and around the capital.",
+      "ko": "무료 주택만으로는 수도권을 떠날 마음이 들지 않을 거예요. 제 분야 일자리는 대부분 서울과 그 주변에 몰려 있거든요.",
+      "key": "persuade me to leave the Seoul area",
+      "frame": "persuade + 사람 + to 동사(설득해서 ~하게 하다) · most of the jobs ~ are(복수 주어 + are)",
+      "examples": [
+        {
+          "tag": "Part 1 · 경험",
+          "en": "Last spring, I persuaded my team leader to try no-meeting Wednesdays, and the whole team has loved them ever since.",
+          "ko": "작년 봄에 제가 팀장님을 설득해서 ‘수요일 회의 없는 날’을 시작했는데, 그 뒤로 팀 전체가 아주 좋아해요.",
+          "key": "persuaded my team leader to try no-meeting Wednesdays"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "If you’re still on the fence, free installation should persuade you to get this dash cam before your next road trip.",
+          "ko": "아직 망설여지신다면, 무료 설치 혜택을 보시면 다음 여행 전에 이 블랙박스를 장만하고 싶어지실 거예요.",
+          "key": "persuade you to get this dash cam"
+        },
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "Companies that want to persuade employees to use all their vacation days need managers who actually take time off themselves.",
+          "ko": "직원들이 휴가를 다 쓰게 하고 싶은 회사라면, 관리자부터 실제로 휴가를 써야 해요.",
+          "key": "persuade employees to use all their vacation days"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 의견 주장",
+      "en": "If you ask me, moving more company headquarters out of the Seoul area would help young people build their careers without leaving their hometowns.",
+      "ko": "제 생각엔, 더 많은 기업 본사를 수도권 밖으로 옮기면 젊은 사람들이 고향을 떠나지 않고도 경력을 쌓는 데 도움이 될 거예요.",
+      "key": "help young people build their careers",
+      "frame": "help + 사람 + 동사원형(~가 …하도록 돕다, to 없이) · If you ask me = 제 생각엔요(의견 첫 문장)",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무",
+          "en": "Our new project management tool helps me see every team’s progress at a glance, so I spend far less time chasing updates.",
+          "ko": "새로 들인 프로젝트 관리 툴 덕분에 모든 팀의 진행 상황을 한눈에 볼 수 있어서, 진행 상황을 일일이 물어보러 다니는 시간이 훨씬 줄었어요.",
+          "key": "helps me see every team’s progress"
+        },
+        {
+          "tag": "Part 3 · Check-up",
+          "en": "The passage mentions that the free housing program helped the town reopen its elementary school, which had been closed for ten years.",
+          "ko": "지문에 따르면, 무료 주택 사업 덕분에 그 마을은 10년 동안 문을 닫았던 초등학교를 다시 열 수 있었어요.",
+          "key": "helped the town reopen its elementary school"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This air fryer helps you make crispy snacks in minutes with barely any oil, so cleanup takes almost no time.",
+          "ko": "이 에어프라이어로는 기름을 거의 안 쓰고도 몇 분 만에 바삭한 간식을 만들 수 있어서, 설거지도 금방 끝나요.",
+          "key": "helps you make crispy snacks in minutes"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "I understand the concern that moving headquarters could cost a company some of its best engineers, but generous housing support would keep most of them on board.",
+      "ko": "본사를 옮기면 회사가 뛰어난 엔지니어 몇 명을 잃을 수 있다는 우려는 이해해요. 하지만 주거 지원을 넉넉히 해 주면 대부분은 회사에 남을 거예요.",
+      "key": "cost a company some of its best engineers",
+      "frame": "cost + 대상 + 잃는 것(4형식: ~에게서 ~를 잃게 하다) · I understand the concern that ~, but ~ = ~라는 우려는 이해하지만(반론 인정 → 재반박) · 덤: keep + 사람 + on board(계속 함께하게 하다)",
+      "examples": [
+        {
+          "tag": "Part 1 · 실수 경험",
+          "en": "Missing one small detail in a contract once cost my team a major client, so now I read everything twice.",
+          "ko": "예전에 계약서의 작은 내용 하나를 놓쳐서 저희 팀이 큰 고객을 잃은 적이 있어요. 그래서 지금은 뭐든 두 번씩 읽어요.",
+          "key": "cost my team a major client"
+        },
+        {
+          "tag": "Part 5 · 인물 사진 추측",
+          "en": "Judging by the tools scattered around the car, that flat tire has probably already cost the driver quite a bit of time.",
+          "ko": "차 주변에 공구가 널려 있는 걸 보니, 운전자는 펑크 난 타이어 때문에 벌써 시간을 꽤 잡아먹은 것 같아요.",
+          "key": "cost the driver quite a bit of time"
+        },
+        {
+          "tag": "Part 2 · 설명형",
+          "en": "The passage says the factory fire cost the company nearly three months of production, but no one was seriously hurt.",
+          "ko": "지문에 따르면, 공장 화재로 회사는 거의 석 달 치 생산을 날렸지만 크게 다친 사람은 없었어요.",
+          "key": "cost the company nearly three months of production"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 묘사 + 추측",
+      "en": "On the right, I notice an elderly man shoveling snow off the sidewalk in front of a small shop, so he probably runs the place.",
+      "ko": "오른쪽에 할아버지 한 분이 작은 가게 앞 인도에서 눈을 삽으로 치우고 있는 게 보여요. 아마 그 가게 주인인 것 같아요.",
+      "key": "notice an elderly man shoveling snow",
+      "frame": "notice + 대상 + -ing(~가 …하고 있는 게 눈에 띄다) · so he probably ~ = 보이는 근거 → 추측",
+      "examples": [
+        {
+          "tag": "Part 1 · 동료가 보는 나",
+          "en": "In my last review, my manager said she’d noticed me stepping up to fix small problems before anyone asked me to.",
+          "ko": "지난번 평가 때 팀장님이, 제가 누가 시키기도 전에 작은 문제를 나서서 해결하는 걸 봤다고 하셨어요.",
+          "key": "noticed me stepping up to fix small problems"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "According to the passage, a warehouse supervisor noticed workers lifting heavy boxes the wrong way, so she redesigned the shelves to prevent back injuries.",
+          "ko": "지문에 따르면, 한 창고 관리자는 작업자들이 무거운 상자를 잘못된 자세로 드는 걸 보고, 허리 부상을 막으려고 선반을 다시 설계했어요.",
+          "key": "noticed workers lifting heavy boxes the wrong way"
+        },
+        {
+          "tag": "Part 4 · 고령화",
+          "en": "Adult children who live far away often don’t notice their aging parents struggling until a fall or a hospital visit makes it obvious.",
+          "ko": "멀리 사는 자녀들은 부모님이 넘어지시거나 병원에 가시고 나서야 부모님이 힘들어하신다는 걸 알아차리는 경우가 많아요.",
+          "key": "notice their aging parents struggling"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 묘사",
+      "en": "According to the graph, more than 60 percent of respondents consider a short commute the most important factor in choosing where to live.",
+      "ko": "그래프를 보면, 응답자의 60% 이상이 살 곳을 고를 때 짧은 출퇴근 거리를 가장 중요한 요소로 꼽아요.",
+      "key": "consider a short commute the most important factor",
+      "frame": "consider + 대상 + 명사(~를 …로 여기다) · More than 60 percent of + 복수명사 → 복수 동사(consider)",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 생활",
+          "en": "Many of my coworkers consider our annual sports day a waste of time, but I actually enjoy running in the relay.",
+          "ko": "동료들 상당수는 연례 체육대회를 시간 낭비라고 생각하지만, 저는 사실 계주 뛰는 게 즐거워요.",
+          "key": "consider our annual sports day a waste of time"
+        },
+        {
+          "tag": "Part 4 · 영어 중요성",
+          "en": "Many companies now consider strong English skills a basic requirement rather than a nice-to-have, especially for overseas sales roles.",
+          "ko": "요즘 많은 회사가 뛰어난 영어 실력을 ‘있으면 좋은 것’이 아니라 기본 요건으로 여겨요. 특히 해외 영업 직무에서는요.",
+          "key": "consider strong English skills a basic requirement"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "In the passage, the villagers considered the old stone bridge a symbol of their village, so they pooled their own money to restore it.",
+          "ko": "지문 속 마을 사람들은 오래된 돌다리를 마을의 상징으로 여겨서, 자기들 돈을 모아 다리를 복원했어요.",
+          "key": "considered the old stone bridge a symbol of their village"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 장점 뒤 단점 꺼내기",
+      "en": "The flip side is that weekend crowds at the lake have forced me to take my walks at 6 a.m., which is brutal in winter.",
+      "ko": "반면 주말마다 호숫가에 사람이 몰리다 보니 저는 아침 6시에 산책을 나가야 하는데, 겨울엔 그게 정말 고역이에요.",
+      "key": "forced me to take my walks",
+      "frame": "force + 대상 + to 동사(어쩔 수 없이 ~하게 만들다, to 꼭) · The flip side is that ~ = 반면 안 좋은 점은 ~ · which = 앞 내용 전체",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 경험",
+          "en": "A parts shortage forced our plant to shut down the line for three days last month, and I spent all week calling suppliers.",
+          "ko": "지난달 부품이 모자라서 공장 라인을 사흘이나 세워야 했고, 저는 일주일 내내 협력사에 전화를 돌렸어요.",
+          "key": "forced our plant to shut down the line"
+        },
+        {
+          "tag": "Part 5 · 배경 사진",
+          "en": "The heavy rain seems to have forced everyone at the bus stop to squeeze under the shelter.",
+          "ko": "폭우 때문에 버스 정류장에 있던 사람들이 모두 지붕 밑으로 비집고 들어가 비를 피한 것 같아요.",
+          "key": "forced everyone at the bus stop to squeeze under the shelter"
+        },
+        {
+          "tag": "Part 4 · 찬반",
+          "en": "Requiring all employees to participate in an English program would force busy staff to give up their lunch breaks or stay late, which could backfire.",
+          "ko": "전 직원에게 영어 프로그램 참여를 의무화하면 바쁜 직원들은 점심시간을 포기하거나 늦게까지 남아야 할 텐데, 오히려 역효과가 날 수 있어요.",
+          "key": "force busy staff to give up their lunch breaks or stay late"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 결론",
+      "en": "On the whole, I’d say these changes have made my neighborhood a better place to live, even if I sometimes miss how quiet it used to be.",
+      "ko": "전체적으로 보면, 이런 변화 덕분에 우리 동네가 더 살기 좋은 곳이 됐다고 봐요. 예전의 조용함이 가끔 그립긴 하지만요.",
+      "key": "made my neighborhood a better place to live",
+      "frame": "make + 대상 + 명사(~를 …로 만들다) · On the whole = 전체적으로 보면(결론) · how quiet it used to be = 예전에 얼마나 조용했는지(복합 시제)",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사 생활",
+          "en": "Our new manager has made the office a much more open place to work by asking all of us to participate in decision-making.",
+          "ko": "새로 온 팀장님이 저희 모두에게 의사 결정에 참여해 달라고 하시면서, 사무실이 훨씬 열린 분위기가 됐어요.",
+          "key": "made the office a much more open place to work"
+        },
+        {
+          "tag": "Part 4 · 기술·건강",
+          "en": "In my view, streaming services have made binge-watching a nightly habit for many office workers, which isn’t great for their sleep.",
+          "ko": "제 생각엔 OTT 서비스 때문에 많은 직장인에게 몰아 보기가 매일 밤 습관이 됐는데, 잠에는 좋을 게 없죠.",
+          "key": "made binge-watching a nightly habit"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "According to the passage, one bold advertising campaign made the small sneaker brand a household name within a year.",
+          "ko": "지문에 따르면, 과감한 광고 캠페인 하나로 그 작은 운동화 브랜드는 1년 만에 모르는 사람이 없는 브랜드가 됐어요.",
+          "key": "made the small sneaker brand a household name"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 1 · 묘사",
+    "scope": "Part 1 개인질문 · 묘사 + 변화(두 조각 질문) · 전체 답변 · 문장 ①②⑨ 포함",
+    "question": {
+      "en": "Could you describe the neighborhood where you live? And how has it changed since you first moved there?",
+      "ko": "사는 동네를 묘사해 주시겠어요? 그리고 처음 이사 왔을 때와 비교해 어떻게 달라졌나요?"
+    },
+    "passage": null,
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      {
+        "en": "I live in a newer suburb south of Seoul.",
+        "ko": "저는 서울 남쪽의 비교적 새로 생긴 신도시에 살아요."
+      },
+      {
+        "en": "On weekend mornings, you’ll see retirees in full hiking gear walking laps around the lake near my apartment, even though there isn’t a mountain in sight.",
+        "ko": "주말 아침이면 등산복을 제대로 갖춰 입은 어르신들이 저희 아파트 근처 호수를 몇 바퀴씩 도는 모습을 볼 수 있어요. 주변에 산이라곤 하나도 없는데 말이죠.",
+        "key": "see retirees in full hiking gear walking laps"
+      },
+      {
+        "en": "Since I moved here eight years ago, a new subway station has shaved half an hour off my commute and made the neighborhood far more popular with young professionals.",
+        "ko": "8년 전 제가 이사 온 뒤로 새 지하철역이 생겨서 출퇴근 시간이 30분이나 줄었고, 동네도 젊은 직장인들에게 훨씬 인기가 많아졌어요.",
+        "key": "made the neighborhood far more popular"
+      },
+      {
+        "en": "The flip side is that weekend crowds at the lake have forced me to take my walks at 6 a.m., which is brutal in winter.",
+        "ko": "반면 주말마다 호숫가에 사람이 몰리다 보니 저는 아침 6시에 산책을 나가야 하는데, 겨울엔 그게 정말 고역이에요.",
+        "key": "forced me to take my walks"
+      },
+      {
+        "en": "Still, I love it here.",
+        "ko": "그래도 저는 여기가 정말 좋아요."
+      }
+    ],
+    "checkup": null,
+    "flow": "묘사(어디 · 무엇이 보이나) → 두 번째 질문: 변화 1(지하철역 → 출퇴근 · 인기) → 변화 2(호숫가 주말 인파 → 새벽 산책) → 마무리(그래도 이 동네가 좋다)"
+  },
+  "sources": []
+}
