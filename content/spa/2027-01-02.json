@@ -1,0 +1,346 @@
+{
+  "date": "2027-01-02",
+  "title": "Day 2 · Part 2 설명형 — 도시 열섬 현상",
+  "day": 2,
+  "round": 2,
+  "sentences": [
+    {
+      "tag": "Part 1 · 좋아하는 계절",
+      "en": "I’m definitely more of a winter person, since the cold, dry air keeps me alert all day, while the sticky heat of summer just wears me out.",
+      "ko": "저는 확실히 겨울 체질이에요. 차갑고 건조한 공기 덕분에 하루 종일 정신이 또렷하거든요. 반면 여름의 끈적한 더위는 그냥 사람을 지치게 해요.",
+      "key": "keeps me alert all day",
+      "frame": "keep + 대상 + 형용사(~를 계속 …한 상태로 두다) · wear ~ out = ~를 지치게 하다",
+      "examples": [
+        {
+          "tag": "Part 4 · 사무실 환경",
+          "en": "Natural light and fresh air keep employees more focused than any energy drink, so companies should put desks, not storage cabinets, by the windows.",
+          "ko": "자연광과 맑은 공기는 어떤 에너지 음료보다도 직원들을 더 집중하게 해 줘요. 그러니 회사는 창가 자리에 수납장 말고 책상을 둬야 해요.",
+          "key": "keep employees more focused"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This insulated tumbler keeps your coffee hot for up to six hours, so your first sip and your last sip taste exactly the same.",
+          "ko": "이 보온 텀블러는 커피를 최대 6시간까지 뜨겁게 지켜 줘서, 첫 모금과 마지막 모금 맛이 똑같아요.",
+          "key": "keeps your coffee hot"
+        },
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "Last year, a weekly English study group with three coworkers kept me accountable, even when I was working late most nights.",
+          "ko": "작년엔 동료 세 명과 매주 하던 영어 스터디 덕분에, 야근이 잦던 때에도 빼먹지 않고 공부할 수 있었어요.",
+          "key": "kept me accountable"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 회사 행사·봉사",
+      "en": "Last spring, our HR team asked all of us to participate in a tree-planting event by the Han River, and I’ve been volunteering there every month since.",
+      "ko": "작년 봄에 인사팀이 저희 모두에게 한강 변 나무 심기 행사에 참여해 달라고 했는데, 그 뒤로 저는 매달 거기서 봉사하고 있어요.",
+      "key": "asked all of us to participate in",
+      "frame": "ask + 사람 + to 동사(~해 달라고 하다, to 꼭) · participate in(in 꼭) · have been -ing since = 그 뒤로 쭉 ~하고 있다",
+      "examples": [
+        {
+          "tag": "Part 4 · 해결책",
+          "en": "To save energy in summer, companies could ask employees to dress down so the air conditioning can stay at 26 degrees instead of 22.",
+          "ko": "여름에 에너지를 아끼려면, 회사가 직원들에게 편한 옷차림으로 출근하라고 해서 에어컨을 22도 대신 26도에 맞춰 둘 수 있어요.",
+          "key": "ask employees to dress down"
+        },
+        {
+          "tag": "Part 2 · 이야기형 요약",
+          "en": "According to the passage, the mayor asked residents to report streets without shade, and the city planted over 500 trees within a year.",
+          "ko": "지문에 따르면, 시장이 주민들에게 그늘 없는 거리를 알려 달라고 했고, 시는 1년 만에 나무를 500그루 넘게 심었어요.",
+          "key": "asked residents to report streets without shade"
+        },
+        {
+          "tag": "Part 5 · 사진 추측",
+          "en": "The receptionist seems to be asking the guests to fill out a form, since she’s handing them a clipboard and pen.",
+          "ko": "안내 데스크 직원이 손님들에게 서류를 작성해 달라고 하는 것 같아요. 클립보드와 펜을 건네고 있거든요.",
+          "key": "asking the guests to fill out a form"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 설명형 요약 첫 문장",
+      "en": "The passage is mainly about how buildings and roads soak up the sun’s heat and make cities hotter than the countryside, a problem known as the urban heat island effect.",
+      "ko": "지문은 주로 건물과 도로가 햇빛의 열을 빨아들여 도시를 시골보다 더 덥게 만든다는 내용이에요. 이걸 도시 열섬 현상이라고 해요.",
+      "key": "make cities hotter than the countryside",
+      "frame": "make + 대상 + 비교급 형용사(hotter, become ✗) · The passage is mainly about how ~ = 지문은 주로 ~에 관한 내용이에요(요약 첫 문장) · soak up = 빨아들이다",
+      "examples": [
+        {
+          "tag": "Part 1 · 업무 도구",
+          "en": "Switching to a dual-monitor setup has made my daily reports much faster to put together, especially when I’m comparing sales figures.",
+          "ko": "모니터를 두 대로 바꾼 뒤로 일일 보고서를 훨씬 빨리 만들 수 있게 됐어요. 매출 수치를 비교할 때는 특히 그래요.",
+          "key": "made my daily reports much faster to put together"
+        },
+        {
+          "tag": "Part 4 · 원격근무",
+          "en": "Working from home twice a week would make our team happier and more productive, since nobody would lose two hours a day to commuting.",
+          "ko": "일주일에 두 번 재택근무를 하면 저희 팀은 더 행복하고 생산성도 더 높아질 거예요. 하루 두 시간씩 출퇴근에 버리는 사람이 없을 테니까요.",
+          "key": "make our team happier and more productive"
+        },
+        {
+          "tag": "Part 5 · 그래프 이유",
+          "en": "One likely reason for the rise in EV sales from 2021 to 2025 is that cheaper batteries have made electric cars more affordable than ever.",
+          "ko": "2021년부터 2025년까지 전기차 판매가 늘어난 이유 중 하나는, 배터리가 싸지면서 전기차를 그 어느 때보다 부담 없이 살 수 있게 됐기 때문일 거예요.",
+          "key": "made electric cars more affordable"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 요약 — 숫자 바꿔 말하기",
+      "en": "According to the EPA, all that concrete can leave American cities up to seven degrees Fahrenheit warmer than rural areas during the day and up to five at night.",
+      "ko": "미국 환경보호청(EPA)에 따르면, 이렇게 콘크리트로 뒤덮인 탓에 미국 도시는 시골보다 낮에는 최대 화씨 7도(섭씨 약 4도), 밤에는 최대 화씨 5도(섭씨 약 3도)까지 더 따뜻해질 수 있어요.",
+      "key": "leave American cities up to seven degrees Fahrenheit warmer",
+      "frame": "leave + 대상 + 비교급 형용사(결과적으로 ~를 …한 상태로 만들다) · 1~7°F higher → up to seven degrees warmer",
+      "examples": [
+        {
+          "tag": "Part 1 · 주말",
+          "en": "A two-hour hike on Saturday mornings leaves me more refreshed than sleeping in ever could, so I rarely skip it.",
+          "ko": "토요일 아침마다 두 시간씩 산을 타면 늦잠 자는 것보다 훨씬 개운해서, 거의 빼먹지 않아요.",
+          "key": "leaves me more refreshed"
+        },
+        {
+          "tag": "Part 4 · 단점",
+          "en": "Cutting the training budget might save money this year, but it would leave new hires less prepared for the job.",
+          "ko": "교육 예산을 줄이면 올해 돈은 아낄 수 있겠지만, 신입 사원들은 준비가 덜 된 채로 일을 시작하게 될 거예요.",
+          "key": "leave new hires less prepared"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문(내 경험)",
+          "en": "Last August, a heat wave left our whole office building without power for an afternoon, so we ended up working from a café.",
+          "ko": "작년 8월엔 폭염 때문에 사무실 건물 전체가 한나절 동안 정전돼서, 결국 카페에서 일했어요.",
+          "key": "left our whole office building without power",
+          "note": "변형: leave + 대상 + without 명사"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 의견 주장",
+      "en": "The way I see it, the city should require all new office buildings to have rooftop gardens, since green roofs help cool the air and absorb rainwater.",
+      "ko": "제가 보기엔, 시가 새로 짓는 사무용 건물에는 모두 옥상 정원을 의무화해야 해요. 옥상 녹화는 공기를 식히고 빗물을 흡수하는 데 도움이 되거든요.",
+      "key": "require all new office buildings to have rooftop gardens",
+      "frame": "require + 대상 + to 동사(~가 …하도록 의무화하다) · The way I see it = 제가 보기엔(의견 첫 문장) · green roofs help(복수 주어)",
+      "examples": [
+        {
+          "tag": "Part 1 · 입사 경험",
+          "en": "My company required all new hires to participate in a two-week boot camp, which is where I met my closest work friends.",
+          "ko": "저희 회사는 신입 사원 전원을 2주짜리 신입 집중 교육에 참여하게 했는데, 제일 친한 회사 동료들을 거기서 만났어요.",
+          "key": "required all new hires to participate in"
+        },
+        {
+          "tag": "Part 4 · 환경 정책",
+          "en": "I’d support a rule requiring delivery apps to offer reusable containers, since a single weekend of orders can leave my recycling bin overflowing.",
+          "ko": "배달 앱이 다회용기를 제공하도록 의무화하는 규정이라면 찬성해요. 주말 한 번만 시켜 먹어도 분리수거함이 넘쳐 나거든요.",
+          "key": "requiring delivery apps to offer reusable containers"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "According to the passage, the new law requires restaurants to list calorie counts on their menus, which has led many diners to choose lighter meals.",
+          "ko": "지문에 따르면, 새 법은 식당이 메뉴에 칼로리를 표시하도록 의무화하는데, 그 덕분에 많은 손님이 더 가벼운 메뉴를 고르게 됐어요.",
+          "key": "requires restaurants to list calorie counts"
+        }
+      ]
+    },
+    {
+      "tag": "Part 4 · 반론 인정 + 재반박",
+      "en": "I realize green roofs cost developers more to build, but in the long run, those roofs could save tenants a lot on their summer cooling bills.",
+      "ko": "옥상 녹화는 개발 업체 입장에서 짓는 비용이 더 든다는 건 알아요. 하지만 길게 보면 그 옥상 덕분에 입주자들이 여름 냉방비를 크게 아낄 수 있어요.",
+      "key": "save tenants a lot on their summer cooling bills",
+      "frame": "save + 사람 + 사물(4형식: ~에게 ~를 아껴 주다) · 덤: cost + 사람 + 비용(4형식) · I realize ~, but ~ = ~인 건 알지만(반론 인정 → 재반박)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "Switching from driving to the subway has saved me about 200,000 won a month on gas and parking.",
+          "ko": "차 대신 지하철로 바꾼 뒤로 기름값과 주차비가 한 달에 20만 원쯤 굳었어요.",
+          "key": "saved me about 200,000 won a month"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This two-pack saves you 30 percent, but the offer ends this Sunday, so don’t miss out.",
+          "ko": "이 두 개 묶음으로 사시면 30% 아끼실 수 있어요. 다만 행사가 이번 주 일요일에 끝나니 놓치지 마세요.",
+          "key": "saves you 30 percent"
+        },
+        {
+          "tag": "Part 4 · 장단점",
+          "en": "Online meetings save everyone the trouble of traveling, but they make it harder to read the room.",
+          "ko": "온라인 회의를 하면 다들 이동하는 수고를 덜지만, 분위기를 읽기는 더 어려워요.",
+          "key": "save everyone the trouble of traveling"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 사진 묘사 + 추측",
+      "en": "In the foreground, I can see a woman fanning herself with a folder and squinting in the bright sun, so it must be a hot day.",
+      "ko": "앞쪽에 한 여자가 서류철로 부채질을 하면서 강한 햇빛에 눈을 찡그리고 있는 게 보여요. 그러니 더운 날인 게 분명해요.",
+      "key": "see a woman fanning herself with a folder",
+      "frame": "see + 대상 + -ing(~가 …하고 있는 게 보이다) · must be ~ = ~임이 틀림없다(보이는 근거 두 개 → 추측)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "These days, I see more and more commuters riding electric scooters from the station to our office park.",
+          "ko": "요즘은 역에서 저희 회사 단지까지 전동 킥보드를 타고 오는 출근족이 점점 더 많이 보여요.",
+          "key": "see more and more commuters riding electric scooters"
+        },
+        {
+          "tag": "Part 4 · 사회 변화",
+          "en": "You rarely see young people reading newspapers on the subway anymore, since almost everyone gets their news from YouTube or news apps.",
+          "ko": "요즘은 지하철에서 신문 읽는 젊은 사람을 거의 볼 수 없어요. 다들 유튜브나 뉴스 앱으로 뉴스를 보거든요.",
+          "key": "see young people reading newspapers"
+        },
+        {
+          "tag": "Part 3 · 꼬리질문(내 경험)",
+          "en": "Last summer, I saw dozens of people sleeping on mats by the Han River, probably because their apartments were too hot at night.",
+          "ko": "작년 여름엔 한강 변에서 돗자리를 깔고 자는 사람들을 수십 명이나 봤어요. 아마 밤에 집이 너무 더워서였을 거예요.",
+          "key": "saw dozens of people sleeping on mats"
+        }
+      ]
+    },
+    {
+      "tag": "Part 5 · 그래프 이유",
+      "en": "The sharp jump in electricity use in August was most likely due to a heat wave that drove many households to run their air conditioners around the clock.",
+      "ko": "8월에 전력 사용량이 크게 뛴 건 아마 폭염 때문일 거예요. 폭염에 많은 가정이 에어컨을 24시간 내내 틀었을 테니까요.",
+      "key": "drove many households to run their air conditioners",
+      "frame": "drive + 대상 + to 동사(~를 …하게 몰아가다, to 꼭) · around the clock = 24시간 내내",
+      "examples": [
+        {
+          "tag": "Part 4 · 원인·이유",
+          "en": "Rising rents in Seoul are driving many young workers to move to satellite cities, even if it means a longer commute.",
+          "ko": "서울 월세가 오르면서, 출퇴근이 길어지더라도 위성 도시로 이사 가는 젊은 직장인이 많아지고 있어요.",
+          "key": "driving many young workers to move"
+        },
+        {
+          "tag": "Part 1 · 휴가 경험",
+          "en": "Last fall, burnout from back-to-back overseas projects drove me to take my first real vacation in three years.",
+          "ko": "해외 프로젝트가 연달아 이어지며 번아웃이 와서, 작년 가을에 3년 만에 처음으로 제대로 된 휴가를 냈어요.",
+          "key": "drove me to take my first real vacation"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "According to the passage, higher fuel prices drove the airline to replace its older planes with lighter, more efficient models.",
+          "ko": "지문에 따르면, 연료비가 오르자 그 항공사는 낡은 비행기를 더 가볍고 연비 좋은 기종으로 바꿨어요.",
+          "key": "drove the airline to replace its older planes"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 예시 꺼내기",
+      "en": "A good example is the street outside my office, which turns into an oven every August because there isn’t a single tree to block the sun.",
+      "ko": "좋은 예가 저희 사무실 앞 길인데요, 햇빛을 가려 줄 나무가 한 그루도 없어서 8월마다 찜통이 돼요.",
+      "key": "A good example is the street outside my office, which",
+      "frame": "A good example is + 명사, which/who + 동사(관계대명사로 예시를 한 문장에 붙이기) · turn into an oven = 찜통이 되다",
+      "examples": [
+        {
+          "tag": "Part 1 · 닮고 싶은 사람",
+          "en": "The best leaders make room for everyone, and a good example is my team leader, who always encourages the quietest person to speak up first.",
+          "ko": "좋은 리더는 모두에게 말할 자리를 만들어 줘요. 좋은 예가 저희 팀장님인데요, 늘 제일 조용한 사람에게 먼저 말해 보라고 권하세요.",
+          "key": "a good example is my team leader, who"
+        },
+        {
+          "tag": "Part 4 · 근거 예시",
+          "en": "A good example is my previous company, which let employees pick their own hours and saw turnover drop by almost half within a year.",
+          "ko": "좋은 예가 제가 전에 다니던 회사인데요, 직원들이 근무 시간을 직접 고르게 했더니 1년 만에 이직률이 거의 절반으로 줄었어요.",
+          "key": "A good example is my previous company, which"
+        },
+        {
+          "tag": "Part 5 · 사진 2장 비교",
+          "en": "Newer cafés tend to look brighter, and a good example is the café in Picture B, which has yellow walls and huge windows.",
+          "ko": "요즘 카페는 더 밝아 보이게 꾸미는 편인데요, 좋은 예가 사진 B의 카페예요. 벽이 노란색이고 창문이 아주 크거든요.",
+          "key": "a good example is the café in Picture B, which"
+        }
+      ]
+    },
+    {
+      "tag": "어느 Part나 · 해결책으로 마무리",
+      "en": "Fortunately, steps like planting more trees and adding green roofs, cool roofs, and cool pavements could make summers in the city a lot more bearable.",
+      "ko": "다행히 나무를 더 심고 옥상 녹화, 쿨루프(햇빛을 반사하는 지붕), 쿨 포장도로를 도입하는 것 같은 조치로 도시의 여름을 훨씬 견딜 만하게 만들 수 있어요.",
+      "key": "make summers in the city a lot more bearable",
+      "frame": "make + 대상 + more 형용사(비교급 more, become ✗) · Fortunately, ~ could ~ = 다행히 ~하면 ~할 수 있어요(해결책으로 마무리)",
+      "examples": [
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "The new express bus has made my commute a lot less exhausting, since I can finally get a seat and nap for forty minutes.",
+          "ko": "새로 생긴 광역버스 덕분에 출퇴근이 훨씬 덜 힘들어졌어요. 드디어 앉아서 40분 동안 눈을 붙일 수 있거든요.",
+          "key": "made my commute a lot less exhausting"
+        },
+        {
+          "tag": "Part 4 · 결론",
+          "en": "To sum up, flexible hours would make working parents far more likely to stay with the company long-term.",
+          "ko": "정리하면, 유연 근무제가 있으면 일하는 부모들이 회사에 오래 남을 가능성이 훨씬 커질 거예요.",
+          "key": "make working parents far more likely to stay"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "The four spinner wheels make this suitcase much easier to roll through crowded airports than ordinary two-wheel models.",
+          "ko": "360도 바퀴 네 개 덕분에 이 여행 가방은 붐비는 공항에서도 일반 두 바퀴 가방보다 훨씬 쉽게 끌고 다닐 수 있어요.",
+          "key": "make this suitcase much easier to roll"
+        }
+      ]
+    }
+  ],
+  "answer": {
+    "label": "Part 2 · 설명형",
+    "scope": "Part 2 지문 요약 · 설명형(환경 용어) · 요약 전체 + Check-up 한 줄 · 오늘 문장 ③④⑩ 포함",
+    "question": {
+      "en": "You’ll hear a short passage about an environmental issue twice. After listening, please summarize the main points in your own words.",
+      "ko": "환경 문제에 관한 짧은 지문을 두 번 들려 드릴게요. 듣고 나서 핵심 내용을 본인의 말로 요약해 주세요."
+    },
+    "passage": {
+      "en": "A city often feels hotter than the countryside, especially in summer. This is known as the urban heat island effect. In cities with little greenery, buildings and roads absorb and re-emit more of the sun’s heat than natural landscapes such as forests and lakes. According to the U.S. Environmental Protection Agency, daytime temperatures in American cities are about 1 to 7 degrees Fahrenheit higher than in outlying areas, and nighttime temperatures are about 2 to 5 degrees higher. This extra heat raises the risk of heat stroke and contributes to air pollution. Ways to cool things down include planting more trees and installing green roofs, cool roofs, and cool pavements.",
+      "ko": "도시는 시골보다 더 덥게 느껴질 때가 많은데, 여름엔 특히 그렇다. 이것을 도시 열섬 현상이라고 한다. 녹지가 적은 도시에서는 건물과 도로가 숲이나 호수 같은 자연 지형보다 햇빛의 열을 더 많이 흡수했다가 다시 내뿜는다. 미국 환경보호청(EPA)에 따르면, 미국 도시의 낮 기온은 외곽 지역보다 화씨 1~7도가량 높고, 밤 기온은 화씨 2~5도가량 높다. 이렇게 늘어난 열은 열사병 위험을 높이고 대기 오염을 부추긴다. 도시를 식히는 방법으로는 나무를 더 심는 것, 그리고 옥상 녹화·쿨루프(햇빛을 반사하는 지붕)·쿨 포장도로를 설치하는 것 등이 있다."
+    },
+    "scenes": null,
+    "chart": null,
+    "lines": [
+      {
+        "en": "The passage is mainly about how buildings and roads soak up the sun’s heat and make cities hotter than the countryside, a problem known as the urban heat island effect.",
+        "ko": "지문은 주로 건물과 도로가 햇빛의 열을 빨아들여 도시를 시골보다 더 덥게 만든다는 내용이에요. 이걸 도시 열섬 현상이라고 해요.",
+        "key": "make cities hotter than the countryside",
+        "more": [
+          "바꿔 말하기: absorb → soak up(동의어 구동사). 원문 동사를 그대로 쓰지 않는 것만으로도 요약 점수가 올라가요."
+        ]
+      },
+      {
+        "en": "According to the EPA, all that concrete can leave American cities up to seven degrees Fahrenheit warmer than rural areas during the day and up to five at night.",
+        "ko": "미국 환경보호청(EPA)에 따르면, 이렇게 콘크리트로 뒤덮인 탓에 미국 도시는 시골보다 낮에는 최대 화씨 7도, 밤에는 최대 화씨 5도까지 더 따뜻해질 수 있어요.",
+        "key": "leave American cities up to seven degrees Fahrenheit warmer",
+        "more": [
+          "숫자 바꿔 말하기: about 1 to 7 degrees higher → up to seven degrees warmer. buildings and roads → all that concrete, outlying areas → rural areas."
+        ]
+      },
+      {
+        "en": "That extra heat isn’t just uncomfortable; it also makes heat stroke more likely and worsens air quality.",
+        "ko": "이렇게 늘어난 열은 그저 불편한 정도가 아니라, 열사병 위험을 높이고 공기 질도 나쁘게 만들어요.",
+        "key": "makes heat stroke more likely",
+        "more": [
+          "구조 바꾸기: raises the risk of heat stroke → makes heat stroke more likely(make + 대상 + 형용사). contributes to air pollution → worsens air quality."
+        ]
+      },
+      {
+        "en": "Fortunately, steps like planting more trees and adding green roofs, cool roofs, and cool pavements could make summers in the city a lot more bearable.",
+        "ko": "다행히 나무를 더 심고 옥상 녹화, 쿨루프, 쿨 포장도로를 도입하는 것 같은 조치로 도시의 여름을 훨씬 견딜 만하게 만들 수 있어요.",
+        "key": "make summers in the city a lot more bearable"
+      }
+    ],
+    "checkup": {
+      "q": {
+        "en": "According to the passage, how do buildings and roads compare with natural landscapes?",
+        "ko": "지문에 따르면, 건물과 도로는 자연 지형과 비교해 어떤가요?"
+      },
+      "a": {
+        "en": "They take in more of the sun’s heat than forests or lakes do and then give it off again.",
+        "ko": "숲이나 호수보다 햇빛의 열을 더 많이 흡수했다가 다시 내뿜어요.",
+        "key": "take in more of the sun’s heat"
+      }
+    },
+    "flow": "핵심(무슨 현상인가) → 수치(낮·밤 온도 차) → 영향(건강·대기) → 해결책으로 마무리"
+  },
+  "sources": [
+    {
+      "title": "EPA — Learn About Heat Island Effects",
+      "url": "https://www.epa.gov/heatislands/learn-about-heat-island-effects"
+    },
+    {
+      "title": "EPA — Frequent Heat Island Questions and Resources",
+      "url": "https://www.epa.gov/heatislands/frequent-heat-island-questions-and-resources"
+    }
+  ]
+}
