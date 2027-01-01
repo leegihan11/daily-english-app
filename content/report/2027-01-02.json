@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-02",
+  "title": "디지털 트윈은 검증한 용도까지만 믿는다 — 움직임은 OK, 전류는 아직",
+  "source": {
+    "title": "Digital Twins for Manufacturing Machine Tools: Architecture and Validation Principles",
+    "url": "https://arxiv.org/abs/2612.35557",
+    "publisher": "arXiv (Texas A&M University)",
+    "published": "2026-12"
+  },
+  "script": [
+    {
+      "en": "I'd like to briefly share a study on when to trust a digital twin.",
+      "ko": "디지털 트윈을 언제 신뢰할 수 있는지에 관한 연구를 간단히 보고드리겠습니다.",
+      "key": "I'd like to briefly share"
+    },
+    {
+      "en": "The key point is that a twin earns trust one job at a time.",
+      "ko": "핵심은 트윈의 신뢰가 용도 하나하나씩 쌓인다는 점입니다.",
+      "key": "earns trust one job at a time"
+    },
+    {
+      "en": "A team at Texas A&M University tested this idea on a real CNC machine.",
+      "ko": "텍사스 A&M 대학교 연구팀이 실제 CNC 장비로 이 생각을 시험했습니다.",
+      "key": "tested this idea on"
+    },
+    {
+      "en": "The twin matched the machine's movement well: most points stayed within 0.1 millimeters.",
+      "ko": "트윈은 장비의 움직임과 잘 맞았고, 대부분의 지점이 0.1mm 이내였습니다.",
+      "key": "most points stayed within"
+    },
+    {
+      "en": "However, the twin did not fully match the real motor current.",
+      "ko": "하지만 실제 모터 전류와는 완전히 일치하지 않았습니다.",
+      "key": "did not fully match"
+    },
+    {
+      "en": "Therefore, the team trusts it for movement checks, but not yet for electrical ones.",
+      "ko": "따라서 연구팀은 이 트윈을 움직임 점검에는 신뢰하지만, 전기 점검에는 아직 신뢰하지 않습니다.",
+      "key": "but not yet for electrical ones"
+    },
+    {
+      "en": "For us, this is relevant because our twins serve very different purposes.",
+      "ko": "저희 트윈들도 용도가 서로 매우 다르기 때문에 저희에게도 의미가 있습니다.",
+      "key": "serve very different purposes"
+    },
+    {
+      "en": "A simple model may work for layout reviews, but PLC tests need stronger evidence.",
+      "ko": "레이아웃 검토에는 단순한 모델로도 충분할 수 있지만, PLC 테스트에는 더 확실한 근거가 필요합니다.",
+      "key": "need stronger evidence"
+    },
+    {
+      "en": "That said, the study tested only one machine, not a full production line.",
+      "ko": "다만, 이번 연구는 장비 한 대만 시험했고 전체 생산 라인은 아닙니다.",
+      "key": "tested only one machine, not"
+    },
+    {
+      "en": "If you agree, we could list the purpose and test results of each twin.",
+      "ko": "동의해 주시면, 트윈별로 용도와 검증 결과를 정리해 보겠습니다.",
+      "key": "If you agree, we could"
+    },
+    {
+      "en": "I'd be happy to share a one-page summary if that would be helpful.",
+      "ko": "도움이 되신다면 한 페이지 요약본을 공유드리겠습니다.",
+      "key": "if that would be helpful"
+    }
+  ],
+  "patterns": [
+    {
+      "frame": "The key point is that ___ one ___ at a time.",
+      "use": "핵심 원칙을 한 줄로",
+      "example": {
+        "en": "The key point is that we fix one issue at a time.",
+        "ko": "핵심은 문제를 하나씩 차례로 해결하는 것입니다.",
+        "key": "one issue at a time"
+      }
+    },
+    {
+      "frame": "However, ___ did not fully match ___.",
+      "use": "결과의 차이를 말할 때",
+      "example": {
+        "en": "However, the cycle time did not fully match our plan.",
+        "ko": "하지만 사이클 타임이 계획과 완전히 맞지는 않았습니다.",
+        "key": "did not fully match"
+      }
+    },
+    {
+      "frame": "A simple ___ may work for ___.",
+      "use": "가볍게 가도 될 때",
+      "example": {
+        "en": "A simple checklist may work for the first review.",
+        "ko": "첫 검토는 간단한 체크리스트로도 충분할 수 있습니다.",
+        "key": "A simple checklist may work for"
+      }
+    },
+    {
+      "frame": "That said, we tested only ___, not ___.",
+      "use": "시험 범위의 한계",
+      "example": {
+        "en": "That said, we tested only one shift, not a full week.",
+        "ko": "다만, 한 교대만 시험했고 일주일 전체는 아닙니다.",
+        "key": "we tested only one shift, not"
+      }
+    },
+    {
+      "frame": "I'd be happy to ___ if that would be helpful.",
+      "use": "정중한 마무리·제안",
+      "example": {
+        "en": "I'd be happy to send the data if that would be helpful.",
+        "ko": "도움이 되신다면 데이터를 보내드리겠습니다.",
+        "key": "if that would be helpful"
+      }
+    }
+  ],
+  "words": [
+    {
+      "en": "earn trust",
+      "ko": "신뢰를 얻다"
+    },
+    {
+      "en": "one job at a time",
+      "ko": "용도 하나씩 차례로"
+    },
+    {
+      "en": "not fully match",
+      "ko": "완전히 맞지 않다"
+    },
+    {
+      "en": "Therefore",
+      "ko": "따라서"
+    },
+    {
+      "en": "serve different purposes",
+      "ko": "용도가 서로 다르다"
+    },
+    {
+      "en": "stronger evidence",
+      "ko": "더 확실한 근거"
+    },
+    {
+      "en": "If you agree",
+      "ko": "동의하시면"
+    },
+    {
+      "en": "if that would be helpful",
+      "ko": "도움이 되신다면"
+    }
+  ],
+  "plain": [
+    {
+      "ko": "정합성",
+      "en": "how well it matches the real machine"
+    },
+    {
+      "ko": "신뢰성 확보",
+      "en": "earn trust"
+    },
+    {
+      "ko": "검증 체계 수립",
+      "en": "set up a clear way to test it"
+    },
+    {
+      "ko": "적용 범위 명확화",
+      "en": "make clear what it can be used for"
+    }
+  ],
+  "qa": [
+    {
+      "q": {
+        "en": "How accurate was the twin?",
+        "ko": "트윈은 얼마나 정확했나요?"
+      },
+      "a": {
+        "en": "For movement, about 60 to 90 percent of points stayed within 0.1 millimeters.",
+        "ko": "움직임에서는 약 60~90%의 지점이 0.1mm 이내였습니다.",
+        "key": "stayed within 0.1 millimeters"
+      }
+    },
+    {
+      "q": {
+        "en": "How long would this take?",
+        "ko": "이 작업은 얼마나 걸릴까요?"
+      },
+      "a": {
+        "en": "I'd like to confirm with the team first and get back to you tomorrow.",
+        "ko": "먼저 팀과 확인한 뒤 내일 말씀드리겠습니다.",
+        "key": "get back to you tomorrow"
+      }
+    }
+  ]
+}
