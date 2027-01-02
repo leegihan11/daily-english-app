@@ -172,7 +172,9 @@ content/
 
 - `book`: `unit`(교재 단원·Part·유형), `pages`(선택), `points`(선택, 이 페이지의 요점을 내 말로 쓴 한국어 문자열 배열).
 - `sentences`: 외울 문장. spa의 `sentences`와 같은 형식(문장·`frame`·응용 예문, 모두 `key`). 문장마다 `swaps` 1개.
+- `origin`: 문장과 패턴마다 꼭 적는다. 교재 어느 원문을 활용했고 어느 칸에 적는지("p.20 Level 5 Step 1 문장을 활용 · p.19 Step 1에 적기"). 패턴은 교재 쪽 순서로 놓는다. 원문 자체는 옮기지 않는다.
+- `answers[].lines[].step`: 교재의 칸 이름("Step 1 · 소개", "Key Detail 1"). 이어진 같은 이름끼리 한 묶음으로 보인다. `scope`에는 적을 쪽수를 쓴다. 아침 복습판(spa)도 복습 문장·답변의 `origin`·`step`을 그대로 가져간다.
 - `answers`: 교재 Make Your Answer 질문마다 모범 답변 하나. 답변마다 `frames`와 `swaps` 2개. spa의 `answer`와 같은 형식(`label`, `scope`, `question`, `passage`, `scenes`, `chart`, `lines`, `checkup`, `flow`, `points`).
-- 앱은 교재 날을 외울 문장 → 외울 답변 → 참고(교재 요점·활용 패턴·단어, 접어 둠) 순서로 보여 준다.
+- 앱은 교재 날을 외울 문장 → 외울 답변 → 참고(교재 원문 활용·교재 요점·단어, 접어 둠) 순서로 보여 준다.
 - 교재 패턴이 모두 이미 다른 날에 있어서 그날 새 패턴이 없으면 `patterns`는 `[]`로 둘 수 있다(`count`는 0).
 - 저장소가 공개이므로 교재의 지문·예문·예시 답변 원문은 옮기지 않는다. 교재의 질문과 패턴 틀만 그대로 쓰고, 예문·답변은 모두 새로 쓴다.

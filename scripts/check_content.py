@@ -246,6 +246,8 @@ def check_mine(where, doc):
             else:
                 frames_seen[key] = at
         has_text(at, pattern, "meaning")
+        if isinstance(book, dict) or "origin" in pattern:
+            has_text(at, pattern, "origin")
         for field in ("use", "tip"):
             if field in pattern:
                 has_text(at, pattern, field)
@@ -258,9 +260,14 @@ def check_mine(where, doc):
     is_book = isinstance(book, dict)
     if is_book or doc.get("sentences") is not None:
         check_sentences(where, doc, is_book)
+        for i, sentence in enumerate(doc.get("sentences") or [], 1):
+            if is_book:
+                has_text(f"{where} sentences[{i}]", sentence, "origin")
     if is_book or doc.get("answers") is not None:
         for i, answer in enumerate(check_list(where, doc, "answers"), 1):
             check_answer(f"{where} answers[{i}]", answer, is_book)
+            for j, line in enumerate(answer.get("lines") or [] if is_book and isinstance(answer, dict) else [], 1):
+                has_text(f"{where} answers[{i}].lines[{j}]", line, "step")
     if doc.get("answer") is not None:
         check_answer(f"{where} answer", doc["answer"])
 

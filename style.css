@@ -429,6 +429,8 @@ mark {
 /* SPA 문장 */
 .frame-line { margin-top: 8px; font-size: 14px; }
 .frame-line b { margin-right: 4px; color: var(--muted); font-weight: 600; }
+.step-name { margin: 16px 0 8px; font-size: 15px; font-weight: 700; color: var(--type); }
+.sub-block h3 + .step-name { margin-top: 0; }
 .examples { margin-top: 10px; }
 .examples summary {
   display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px;

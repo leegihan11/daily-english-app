@@ -17,8 +17,8 @@ function bookBody(c) {
       <div class="folds">${answers.map((a, i) => fold(`${i + 1}. ${esc(a.question.ko)}`, fullAnswerHtml(a), { open: i === 0, play: true, note: esc(a.label) })).join('')}</div>`) : '',
     block('참고', `<p class="block-help">외우지 않아도 돼요. 찾아볼 때만 열어 보세요.</p>
       <div class="folds">${[
+        c.patterns.length ? fold(`교재 원문 활용 ${c.patterns.length}`, `<ol class="patterns">${c.patterns.map(p => patternHtml(p, { compact: true })).join('')}</ol>`, { note: '책을 펴고 그 쪽 원문을 읽은 다음, 여기 활용 예문을 읽어 보세요' }) : '',
         points.length ? fold('교재 요점', `<ul class="points">${points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`, { note: [c.book.unit, c.book.pages].filter(Boolean).map(esc).join(' · ') }) : '',
-        c.patterns.length ? fold(`활용 패턴 ${c.patterns.length}`, `<ol class="patterns">${c.patterns.map(p => patternHtml(p, { compact: true })).join('')}</ol>`) : '',
         c.words?.length ? fold(`단어·표현 ${c.words.length}`, wordsHtml(c.words)) : '',
       ].join('')}</div>`),
   ].join('');
@@ -33,6 +33,7 @@ export function patternHtml(p, { compact = false, meta = '' } = {}) {
   const folded = compact ? p.examples.slice(1) : [];
   return `<li class="pattern mine">
     ${meta ? `<p class="pattern-meta">${meta}</p>` : ''}
+    ${p.origin ? `<p class="line-tag">교재 ${esc(p.origin)}</p>` : ''}
     <p class="frame" lang="en">${esc(p.frame)}</p>
     <p class="meaning">${esc(p.meaning)}</p>
     ${p.use ? `<p class="use"><b>언제</b>${esc(p.use)}</p>` : ''}

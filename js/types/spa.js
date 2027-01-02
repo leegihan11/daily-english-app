@@ -23,7 +23,7 @@ function chartHtml(chart) {
 /** 외울 문장 목록: 문장마다 틀 한 줄과 접힌 응용 예문. 내 패턴(교재 날)도 같은 모양을 쓴다. */
 export function sentencesHtml(list) {
   const items = list.map(s => lineHtml(s, {
-    extra: `<p class="frame-line"><b>틀</b> ${esc(s.frame)}</p>
+    extra: `<p class="frame-line"><b>틀</b> ${esc(s.frame)}</p>${s.origin ? `<p class="frame-line"><b>교재</b> ${esc(s.origin)}</p>` : ''}
       ${s.examples.length ? `<details class="examples"><summary>응용 예문 ${s.examples.length}개</summary>
         <ul class="lines">${s.examples.map(e => lineHtml(e, { cls: 'ex' })).join('')}</ul></details>` : ''}`,
   })).join('');
@@ -47,6 +47,16 @@ export function swapSets(sentences = [], answers = []) {
 /** 답변에서 빈칸 퀴즈가 될 문장. */
 export const answerQuizLines = a => [...a.lines, a.checkup?.a];
 
+/* 답변 문장들. step(교재의 Step 1·2·3 같은 칸)이 있으면 칸마다 제목을 달아 나눈다. */
+function answerLinesHtml(lines) {
+  const groups = [];
+  for (const line of lines) {
+    if (!groups.length || groups.at(-1).step !== line.step) groups.push({ step: line.step, lines: [] });
+    groups.at(-1).lines.push(line);
+  }
+  return groups.map(g => `${g.step ? `<p class="step-name">${esc(g.step)}</p>` : ''}<ul class="lines">${g.lines.map(line => lineHtml(line)).join('')}</ul>`).join('');
+}
+
 /** 답변 하나: 질문, (지문·사진·그래프), 모범 답변, Check-up, 흐름, 고득점 포인트. 내 패턴의 Make Your Answer도 같은 모양을 쓴다. */
 export function answerHtml(a) {
   return [
@@ -56,7 +66,7 @@ export function answerHtml(a) {
     a.scenes?.length ? subBlock('사진', `<div class="scenes">${a.scenes.map(s =>
       `<div class="scene"><p class="scene-label">${esc(s.label)}</p><p class="scene-text">${esc(s.text)}</p></div>`).join('')}</div>`) : '',
     a.chart ? subBlock('그래프', chartHtml(a.chart)) : '',
-    subBlock(a.passage ? '모범 요약' : '모범 답변', `<ul class="lines">${a.lines.map(line => lineHtml(line)).join('')}</ul>`),
+    subBlock(a.passage ? '모범 요약' : '모범 답변', answerLinesHtml(a.lines)),
     a.checkup ? subBlock('Check-up', lineHtml(a.checkup.q, { tag: 'div', cls: 'q' }) + lineHtml(a.checkup.a, { tag: 'div' })) : '',
     a.flow ? `<p class="flow"><b>흐름</b> ${esc(a.flow)}</p>` : '',
     a.points?.length ? subBlock('고득점 포인트', `<ul class="points">${a.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>`) : '',
