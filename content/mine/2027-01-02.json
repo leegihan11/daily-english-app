@@ -1,0 +1,981 @@
+{
+  "date": "2027-01-02",
+  "title": "교재 L01 Describing·L02 공지 요약 — 패턴 14개 + 답변 4개",
+  "from": "교재 S.P.A. Prep Best Practices 1 · Lesson 01–02 (p.16–29) 사진",
+  "book": {
+    "unit": "Lesson 01 Describing(Part 1) · Lesson 02 Announcement Paragraphs(Part 2 요약)",
+    "pages": "p.16–29",
+    "points": [
+      "Describing: 대상은 한두 문장으로 짧게 소개 → 특징 2개 → 그중 하나를 구체적인 장면·개인 경험으로 자세히.",
+      "nice·good·convenient처럼 막연한 말을 되풀이하지 말고 구체적인 형용사와 장면으로 보여 준다.",
+      "공지 요약: 누구를 위한 공지인지 + 무엇이 바뀌는지(Main Idea) → 세부 2개 → 결과 순서로.",
+      "원칙과 예외(사물함 택배 vs 안 들어가는 큰 택배, 5일 기한)를 섞지 말고 구분해서 말한다."
+    ]
+  },
+  "patterns": [
+    {
+      "frame": "___ is one of my favorite ___ (복수명사)",
+      "meaning": "~는 내가 제일 좋아하는 ~ 중 하나야",
+      "use": "Part 1 Describing Step 1 · 대상을 한 문장으로 소개하며 시작할 때",
+      "tip": "소개는 한 문장으로 끝내고 빈도(at least twice a week)나 이유(mainly because ~)를 붙여 바로 Step 2로 넘어가. 소개에 시간을 오래 쓰는 게 교재가 짚은 흔한 실수야.",
+      "more": [
+        "favorite 뒤는 복수명사: one of my favorite places ✓ / one of my favorite place ✗. 뒤집어서 One of my favorite places is ~라고 할 때도 주어는 one이라 동사는 is.",
+        "교재 어휘로 바꿔 쓰기: my go-to spot for ___(~할 때 늘 가는 곳), a hidden gem(숨은 명소), a neighborhood spot(동네에서 즐겨 찾는 곳)."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 단골 가게",
+          "en": "A small bookstore near Gangnam Station is one of my favorite hidden gems, mainly because the owner writes a short review for every book he sells.",
+          "ko": "강남역 근처 작은 서점은 제가 제일 좋아하는 숨은 명소 중 하나예요. 무엇보다 사장님이 파는 책마다 짧은 추천 글을 직접 써 두시거든요.",
+          "key": "is one of my favorite hidden gems"
+        },
+        {
+          "tag": "SPA · Part 1 존경하는 동료",
+          "en": "My current team leader is one of my favorite people to work with because she makes sure everyone gets a chance to speak up in meetings.",
+          "ko": "지금 팀장님은 제가 제일 즐겁게 함께 일하는 사람 중 한 명이에요. 회의에서 누구나 의견을 말할 기회를 꼭 챙겨 주시거든요.",
+          "key": "is one of my favorite people"
+        },
+        {
+          "tag": "회화",
+          "en": "Honestly, this place is one of my favorite spots in the whole city.",
+          "ko": "솔직히 여기는 이 도시 통틀어 내가 제일 좋아하는 곳 중 하나야.",
+          "key": "is one of my favorite spots"
+        }
+      ]
+    },
+    {
+      "frame": "___ is a good ___ for people who ___",
+      "meaning": "~는 ~하는 사람들에게 좋은 ~야",
+      "use": "Part 1 Step 1 · 소개하면서 누구에게 좋은지까지 한 문장에 (추천 질문에도 그대로)",
+      "tip": "who 뒤에 구체적인 행동을 넣으면 관계대명사 점수가 바로 생겨. good이 겹치면 great·ideal·perfect로 바꿔.",
+      "more": [
+        "수 일치: people who want ✓ / people who wants ✗ (people이 복수).",
+        "교재 비슷한 틀: A good place to ___ is ___. (A good place to grab a quick lunch is ~) — to부정사가 place를 꾸며."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 추천하기",
+          "en": "The riverside trail near my apartment is a great spot for people who want to clear their heads after a long day at work.",
+          "ko": "우리 아파트 근처 강변 산책로는 퇴근 후 머리를 식히고 싶은 사람들에게 딱 좋은 곳이에요.",
+          "key": "a great spot for people who want"
+        },
+        {
+          "tag": "SPA · Part 4 원격근무",
+          "en": "Remote work is a good option for people who can manage their own time, but it can leave new hires feeling isolated.",
+          "ko": "원격근무는 자기 시간을 스스로 관리할 수 있는 사람들에게는 좋은 선택이지만, 신입사원들은 고립감을 느낄 수 있어요.",
+          "key": "a good option for people who can manage"
+        },
+        {
+          "tag": "회화",
+          "en": "That café is a good place for people who need a quiet corner to work in.",
+          "ko": "그 카페는 조용히 일할 자리가 필요한 사람한테 좋아.",
+          "key": "a good place for people who need"
+        }
+      ]
+    },
+    {
+      "frame": "___ is a person I ___",
+      "meaning": "~는 내가 ~하는 사람이야 (목적격 관계대명사 생략)",
+      "use": "Part 1 Describing · 사람 묘사(존경하는 사람, 동료, 친구)의 첫 문장",
+      "tip": "I 뒤에 look up to, can always count on, learned a lot from 같은 구동사를 넣으면 관계까지 한 번에 드러나. 바로 다음 문장에 이유를 붙여.",
+      "more": [
+        "a person (who/that) I admire에서 who/that이 빠진 것. 말할 때는 빼는 게 더 자연스러워.",
+        "전치사로 끝나도 맞아: a person I can rely on ✓, someone I look up to ✓.",
+        "a person 대신 someone을 쓰면 더 회화체야: She's someone I really look up to."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 존경하는 사람",
+          "en": "My first mentor at Hyundai is a person I still look up to because he taught me to question every simulation result.",
+          "ko": "현대차에서 만난 첫 멘토는 제가 지금도 존경하는 분이에요. 모든 시뮬레이션 결과를 의심해 보라고 가르쳐 주셨거든요.",
+          "key": "is a person I still look up to"
+        },
+        {
+          "tag": "SPA · Part 1 동료 묘사",
+          "en": "Min-jun is a person I can always count on, especially when a deadline suddenly gets moved up.",
+          "ko": "민준 씨는 제가 언제나 믿고 기댈 수 있는 사람이에요. 특히 마감이 갑자기 앞당겨질 때요.",
+          "key": "is a person I can always count on"
+        },
+        {
+          "tag": "회화",
+          "en": "She's a person I really enjoy talking to.",
+          "ko": "그 사람은 얘기하는 게 정말 즐거운 사람이야.",
+          "key": "a person I really enjoy talking to"
+        }
+      ]
+    },
+    {
+      "frame": "I enjoy V-ing ___",
+      "meaning": "나는 ~하는 걸 즐겨",
+      "use": "Part 1 Step 1 · 습관처럼 하는 일로 대상을 꺼낼 때. 다음 문장에 빈도 + 목적(I usually go there ~ to ~)",
+      "tip": "빈도(once or twice a month, a few times a week)와 목적(to grab ~)을 바로 붙이면 소개가 단번에 구체적이 돼.",
+      "more": [
+        "enjoy 뒤는 -ing: I enjoy browsing ✓ / I enjoy to browse ✗. 같은 동사: finish, avoid, keep, mind.",
+        "stop by(잠깐 들르다) ≈ swing by(더 캐주얼). 이 둘은 뒤에 장소가 없어도 되지만, pop into는 꼭 장소가 있어야 해: pop into the store ✓."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 단골 가게",
+          "en": "I enjoy browsing the shelves at a small bookstore near Gangnam Station, and I usually stop by twice a month on my way home.",
+          "ko": "강남역 근처 작은 서점에서 책장 구경하는 걸 좋아하는데, 보통 한 달에 두 번은 퇴근길에 들러요.",
+          "key": "I enjoy browsing the shelves"
+        },
+        {
+          "tag": "SPA · Part 1 여가",
+          "en": "On weekends, I enjoy riding my bike along the Han River, and I usually head out early to avoid the crowds.",
+          "ko": "주말에는 한강을 따라 자전거 타는 걸 즐기는데, 사람 붐비는 걸 피하려고 보통 일찍 나가요.",
+          "key": "I enjoy riding my bike"
+        },
+        {
+          "tag": "회화",
+          "en": "I really enjoy cooking for friends, but I hate doing the dishes afterward.",
+          "ko": "친구들한테 요리해 주는 건 정말 좋은데, 끝나고 설거지하는 건 싫어.",
+          "key": "I really enjoy cooking for friends"
+        }
+      ]
+    },
+    {
+      "frame": "One thing I love about ___ is that ~",
+      "meaning": "~에서 내가 좋아하는 점 하나는 ~라는 거야",
+      "use": "Part 1 Step 2 · 특징을 꺼내는 신호. 두 번째 특징은 Another thing I like is that ~",
+      "tip": "특징 두 개를 One thing ~ / Another thing ~으로 나눠 말하면 구조가 또렷해서 언어구사 점수가 올라. is that 뒤에는 완전한 문장.",
+      "more": [
+        "교재 변형: One great thing about ___ is that it ___. 둘 다 is that + 주어 + 동사.",
+        "교재 팁: nice·good·convenient를 되풀이하지 말 것. cozy, reasonably priced, well-organized처럼 구체적인 형용사로."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 회사 공간",
+          "en": "One thing I love about our break room is that it lets people from different teams mingle over a cup of coffee.",
+          "ko": "우리 휴게실에서 제가 좋아하는 점 하나는 다른 팀 사람들이 커피 마시며 자연스럽게 어울리게 해 준다는 거예요.",
+          "key": "One thing I love about our break room"
+        },
+        {
+          "tag": "SPA · Part 1 동네",
+          "en": "One great thing about my neighborhood is that almost everything I need is within a ten-minute walk.",
+          "ko": "우리 동네의 좋은 점 하나는 필요한 게 거의 다 걸어서 10분 안에 있다는 거예요.",
+          "key": "One great thing about my neighborhood"
+        },
+        {
+          "tag": "회화",
+          "en": "One thing I love about this song is that it never gets old.",
+          "ko": "이 노래에서 내가 좋아하는 점은 아무리 들어도 안 질린다는 거야.",
+          "key": "One thing I love about this song"
+        }
+      ]
+    },
+    {
+      "frame": "It's the kind of place where ~",
+      "meaning": "~하는 그런 곳이야 (관계부사 where)",
+      "use": "➕ 업그레이드 · Part 1 Step 2·3 · 장소의 분위기를 '사람들이 거기서 뭘 하는지'로 보여 줄 때 (교재 People ___ and ___ there.를 한 단계 올린 틀)",
+      "tip": "형용사를 나열하는 대신 where 뒤에 장면을 넣으면 묘사가 살아나고 문장구성 점수도 올라. Part 5 배경 사진 추측에도 그대로 써.",
+      "more": [
+        "사람이면 the kind of person who ~: She's the kind of person who never misses a deadline.",
+        "where 뒤는 완전한 문장: the kind of place where people chat ✓ / the kind of place where is quiet ✗ (→ that is quiet)."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 회사 공간",
+          "en": "Our lounge is the kind of place where engineers blow off steam after a long test run and end up solving problems over snacks.",
+          "ko": "우리 라운지는 엔지니어들이 긴 테스트를 마치고 스트레스를 풀다가 간식 먹으면서 결국 문제까지 해결하게 되는 그런 곳이에요.",
+          "key": "the kind of place where engineers"
+        },
+        {
+          "tag": "SPA · Part 5 배경 사진",
+          "en": "It looks like the kind of place where locals gather on weekends, since I can see several families sitting on the grass.",
+          "ko": "주말이면 동네 사람들이 모이는 그런 곳 같아요. 잔디에 앉아 있는 가족들이 여럿 보이거든요.",
+          "key": "the kind of place where locals gather"
+        },
+        {
+          "tag": "회화",
+          "en": "It's the kind of place where you can stay for hours without feeling rushed.",
+          "ko": "눈치 안 보고 몇 시간이고 있을 수 있는 그런 곳이야.",
+          "key": "the kind of place where you can stay"
+        }
+      ]
+    },
+    {
+      "frame": "___ is so ___ that ~",
+      "meaning": "~가 너무 ~해서 ~할 정도야",
+      "use": "Part 1 Step 3 · 특징 하나를 눈에 보이는 결과로 강조할 때 (Part 5 묘사에도)",
+      "tip": "that 뒤에 보이는 결과(줄이 선다, 자리가 없다)를 넣으면 very 없이도 강조가 돼. very 반복은 네 약점이니까 이걸로 바꿔.",
+      "more": [
+        "so + 형용사 + that / such + (a) 형용사 + 명사 + that: so popular that ✓ / such a popular place that ✓ / so popular place ✗.",
+        "말할 때는 that을 자주 빼: It was so loud I couldn't hear anything."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 업무",
+          "en": "My schedule is so packed on Mondays that I usually eat lunch at my desk while reviewing test results.",
+          "ko": "월요일엔 일정이 너무 빽빽해서 보통 테스트 결과를 보면서 자리에서 점심을 먹어요.",
+          "key": "is so packed on Mondays that"
+        },
+        {
+          "tag": "SPA · Part 4 직장 문화",
+          "en": "Some meetings are so packed with slides that nobody has time to ask questions, which makes the whole session less useful.",
+          "ko": "어떤 회의는 슬라이드가 너무 많아서 아무도 질문할 시간이 없고, 그러면 회의 자체가 별 도움이 안 돼요.",
+          "key": "are so packed with slides that"
+        },
+        {
+          "tag": "회화",
+          "en": "The movie was so good that I watched it twice in one weekend.",
+          "ko": "영화가 너무 재밌어서 한 주말에 두 번 봤어.",
+          "key": "was so good that"
+        }
+      ]
+    },
+    {
+      "frame": "___, especially the ones that ~",
+      "meaning": "~(를 좋아해), 특히 ~한 것들",
+      "use": "Part 1 Step 3 · 좋아하는 것 중 특히 어떤 것인지 좁혀서 구체화할 때",
+      "tip": "the ones that 뒤에 현재완료를 넣으면(especially the ones that have been on the menu for years) 한 문장에 관계대명사와 복합 시제가 함께 들어가 문장구성 점수가 올라.",
+      "more": [
+        "단수면 the one that: I like all their branches, especially the one that opened downtown.",
+        "비슷한 좁히기: particularly ~, ~ in particular(문장 끝): I enjoy thrillers in particular."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 단골 가게",
+          "en": "I love most of the side dishes at my favorite lunch spot, especially the ones that the owner's mother still makes from scratch every morning.",
+          "ko": "제가 제일 좋아하는 점심 식당은 반찬이 거의 다 맛있는데, 특히 사장님 어머님이 아직도 매일 아침 직접 만드시는 것들이 좋아요.",
+          "key": "especially the ones that"
+        },
+        {
+          "tag": "SPA · Part 1 여가",
+          "en": "I enjoy reading articles about new technology, especially the ones that explain how factories are using AI to catch defects.",
+          "ko": "저는 신기술에 관한 기사 읽는 걸 좋아하는데, 특히 공장이 AI로 불량을 잡아내는 방법을 설명하는 것들이요.",
+          "key": "especially the ones that explain"
+        },
+        {
+          "tag": "회화",
+          "en": "I like all of his songs, especially the ones he wrote in his twenties.",
+          "ko": "그 사람 노래 다 좋아하는데, 특히 20대에 쓴 곡들.",
+          "key": "especially the ones he wrote"
+        }
+      ]
+    },
+    {
+      "frame": "I look forward to V-ing ___ because ~",
+      "meaning": "~하는 게 기다려져, 왜냐하면 ~",
+      "use": "Part 1 Step 3 · 그곳·그 일을 기대하는 이유로 마무리할 때 (Part 1 계획 질문에도)",
+      "tip": "because 뒤에 '갈 때마다 새로운 점'이나 '나에게 주는 것'을 넣으면 특징 설명과 마무리가 한 번에 돼.",
+      "more": [
+        "to는 전치사라 뒤에 -ing나 명사: look forward to seeing ✓ / look forward to see ✗ (교재 Watch it).",
+        "같은 to + -ing: be used to V-ing, when it comes to V-ing, be committed to V-ing."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 업무",
+          "en": "I always look forward to visiting the plant for line trials because they let me see whether our simulations match what happens on the real line.",
+          "ko": "라인 시운전 때 공장에 가는 게 늘 기다려져요. 우리 시뮬레이션이 실제 라인에서 일어나는 일과 맞는지 직접 볼 수 있거든요.",
+          "key": "look forward to visiting the plant"
+        },
+        {
+          "tag": "SPA · Part 1 가족 전통",
+          "en": "Toward the end of every year, I start looking forward to our family drive to the east coast because it always feels like a fresh start.",
+          "ko": "매년 연말이 다가오면 가족과 동해안으로 드라이브 가는 게 기다려지기 시작해요. 늘 새롭게 시작하는 기분이 들거든요.",
+          "key": "looking forward to our family drive",
+          "note": "변형: look forward to + 명사"
+        },
+        {
+          "tag": "회화",
+          "en": "I'm really looking forward to seeing you this weekend!",
+          "ko": "이번 주말에 보는 거 진짜 기대돼!",
+          "key": "looking forward to seeing you"
+        }
+      ]
+    },
+    {
+      "frame": "___ make(s) ___ more + 형용사",
+      "meaning": "~ 덕분에 ~가 더 ~해져 (make + 목적어 + 비교급 형용사)",
+      "use": "Part 1 Step 3 마무리 · 그 대상이 내 생활에 주는 효과로 끝낼 때 (Part 4 근거에도)",
+      "tip": "마지막 문장을 효과로 닫으면 답이 깔끔하게 끝나. 네 반복 오류 두 개(make + O + 형용사, 비교급 more)를 한 번에 연습하는 틀이야.",
+      "more": [
+        "✗ make my day more enjoyably / ✗ make me more happy → make my day more enjoyable ✓, make me happier ✓ (짧은 형용사는 -er. 단, fun은 예외로 more fun).",
+        "✗ It makes me to relax → It helps me relax ✓ / It makes me feel relaxed ✓."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 단골 가게",
+          "en": "A warm bowl of noodles on a cold day makes my afternoon meetings a lot more bearable.",
+          "ko": "추운 날 따뜻한 국수 한 그릇 먹고 나면 오후 회의가 훨씬 견딜 만해져요.",
+          "key": "makes my afternoon meetings a lot more bearable"
+        },
+        {
+          "tag": "SPA · Part 4 환경",
+          "en": "More bike lanes would make our city much safer for the kids who ride to school every day.",
+          "ko": "자전거 도로가 늘어나면 매일 자전거로 등교하는 아이들에게 우리 도시가 훨씬 안전한 곳이 될 거예요.",
+          "key": "make our city much safer",
+          "note": "변형: 짧은 형용사는 -er (safer)"
+        },
+        {
+          "tag": "회화",
+          "en": "Good music makes long drives so much more fun.",
+          "ko": "좋은 음악이 있으면 장거리 운전이 훨씬 재밌어.",
+          "key": "makes long drives so much more fun"
+        }
+      ]
+    },
+    {
+      "frame": "The highlight of my day is V-ing ___",
+      "meaning": "하루 중 제일 좋은 순간은 ~하는 거야",
+      "use": "Part 1 Step 1·3 · 일상 속 그 장소·활동이 얼마나 소중한지 한 문장으로 (교재 '원어민처럼')",
+      "tip": "I like it very much 대신 이 한 문장이면 감정과 장면이 같이 전달돼.",
+      "more": [
+        "주 단위면 the highlight of my week, 해 단위면 the highlight of the year.",
+        "교재 '원어민처럼' 표현: swing by(잠깐 들르다), pop into(쏙 들어가다), a cup of joe(커피 한 잔, 구어), in stock(재고가 있는)."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 1 일과",
+          "en": "The highlight of my day is having dinner with my family and hearing about everyone's day.",
+          "ko": "하루 중 제일 좋은 순간은 가족과 저녁 먹으면서 각자 하루 얘기를 듣는 거예요.",
+          "key": "The highlight of my day is having dinner"
+        },
+        {
+          "tag": "SPA · Part 1 출퇴근",
+          "en": "The highlight of my week is swinging by a small coffee stand near the plant gate every Friday morning.",
+          "ko": "한 주 중 제일 좋은 순간은 금요일 아침마다 공장 출입문 근처 작은 커피 가게에 들르는 거예요.",
+          "key": "The highlight of my week is swinging by",
+          "note": "변형: the highlight of my week"
+        },
+        {
+          "tag": "회화",
+          "en": "Honestly, seeing you guys was the highlight of my month.",
+          "ko": "솔직히 너희 만난 게 이번 달 최고의 순간이었어.",
+          "key": "was the highlight of my month"
+        }
+      ]
+    },
+    {
+      "frame": "According to the announcement, starting ___, ___ will be p.p. ~",
+      "meaning": "공지에 따르면, ~부터 ~가 ~될 거야",
+      "use": "Part 2 공지 요약 첫 문장 · 누구에게, 무엇이, 언제부터 바뀌는지(Main Idea)",
+      "tip": "첫 문장에 '누구·무엇·언제부터'를 다 넣어. will be p.p.(수동태)로 공지 말투를 살리고, 원문 단어는 동의어로 바꿔 말해.",
+      "more": [
+        "starting Monday = beginning Monday = as of Monday. ✗ from starting Monday (중복). 날짜 March 1은 March first로 읽어.",
+        "요약에는 내 의견(I think)을 넣지 않아. 공지 내용만."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 2 사내 공지",
+          "en": "According to the announcement, starting next Monday, all visitors will be asked to register online before entering the building.",
+          "ko": "공지에 따르면 다음 주 월요일부터 모든 방문객은 건물에 들어오기 전에 온라인으로 등록해야 해요.",
+          "key": "According to the announcement, starting next Monday"
+        },
+        {
+          "tag": "SPA · Part 2 공지 요약",
+          "en": "According to the notice, as of March 1, employees will be required to book meeting rooms through the new app.",
+          "ko": "공지에 따르면 3월 1일부터 직원들은 새 앱으로 회의실을 예약해야 해요.",
+          "key": "According to the notice, as of March 1",
+          "note": "변형: as of + 날짜"
+        },
+        {
+          "tag": "회화",
+          "en": "According to the weather app, it's supposed to snow starting tonight.",
+          "ko": "날씨 앱에 따르면 오늘 밤부터 눈이 온대.",
+          "key": "According to the weather app"
+        }
+      ]
+    },
+    {
+      "frame": "___ that ~ will still be kept at ___ (as usual)",
+      "meaning": "~하는 것(예외)은 전처럼 ~에 보관될 거야",
+      "use": "Part 2 요약 · 바뀌는 것과 그대로인 것(예외)을 구분할 때 (교재가 짚은 흔한 실수 포인트)",
+      "tip": "공지는 보통 '원칙 + 예외'야. that절로 예외의 조건을 붙이고 still·as usual로 '그대로'를 표시하면 세부 정확도가 올라.",
+      "more": [
+        "be kept at = be held at(보관되다, 교재 Level 5+). hold는 '회의·행사를 열다' 뜻도 있으니 문맥으로 구분.",
+        "예외를 말하는 다른 틀: The only exception is ~ / ~, except for anything that ~."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 2 사내 공지",
+          "en": "Laptops that need major repairs will still be sent to the main IT center, just as they were before the new help desk opened.",
+          "ko": "큰 수리가 필요한 노트북은 새 헬프데스크가 생기기 전처럼 여전히 중앙 IT센터로 보내질 거예요.",
+          "key": "that need major repairs will still be sent",
+          "note": "변형: will still be sent to"
+        },
+        {
+          "tag": "SPA · Part 2 공지 요약",
+          "en": "Regular mail will go into the new mailboxes, while anything that needs a signature will still be kept at the front desk.",
+          "ko": "일반 우편은 새 우편함에 들어가고, 서명이 필요한 건 여전히 프런트에 보관돼요.",
+          "key": "will still be kept at the front desk"
+        },
+        {
+          "tag": "회화",
+          "en": "Anything that doesn't fit in the car will have to stay here.",
+          "ko": "차에 안 들어가는 건 여기 두고 가야 해.",
+          "key": "Anything that doesn't fit in the car"
+        }
+      ]
+    },
+    {
+      "frame": "Any ___ left ___ will be moved to ___ to free up ___",
+      "meaning": "~ 남아 있는 ~는 ~를 비우려고 ~로 옮겨질 거야",
+      "use": "Part 2 요약 마무리(Conclusion/Result) · 기한을 넘기면 어떻게 되는지. free up은 Part 1·4에도",
+      "tip": "과거분사 left(남겨진)가 명사를 뒤에서 꾸며서 관계대명사 없이 짧게 말할 수 있어. 결과 + 목적(to free up)까지 말하면 요약이 완결돼.",
+      "more": [
+        "free up = (시간·공간·자원을) 비워 다른 데 쓰게 하다: free up time for ~, free up memory, free up a parking spot.",
+        "left + 형용사/p.p.: left unclaimed(찾아가지 않은), left unpaid(미납된), left unattended(방치된)."
+      ],
+      "examples": [
+        {
+          "tag": "SPA · Part 2 사내 공지",
+          "en": "Any bikes left in the rack after Friday will be moved to the basement to free up space for the new EV chargers.",
+          "ko": "금요일 이후에도 거치대에 남아 있는 자전거는 새 전기차 충전기 자리를 마련하려고 지하로 옮겨질 거예요.",
+          "key": "Any bikes left in the rack"
+        },
+        {
+          "tag": "SPA · Part 1 업무 습관",
+          "en": "Automating our test reports has freed up about five hours a week for me, which lets me focus on actual design work.",
+          "ko": "테스트 보고서를 자동화했더니 일주일에 다섯 시간쯤 생겨서, 실제 설계 일에 집중할 수 있게 됐어요.",
+          "key": "has freed up about five hours a week",
+          "note": "변형: free up + 시간"
+        },
+        {
+          "tag": "회화",
+          "en": "I deleted some old videos to free up space on my phone.",
+          "ko": "폰 용량 좀 확보하려고 옛날 영상 몇 개 지웠어.",
+          "key": "to free up space on my phone"
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "tag": "Part 1 · 단골 가게",
+      "en": "A small family-run noodle shop near my office is one of my favorite neighborhood spots, and I stop by for lunch at least twice a week.",
+      "ko": "회사 근처에 있는, 가족이 운영하는 작은 칼국수집은 제가 제일 좋아하는 동네 맛집 중 하나라서, 일주일에 적어도 두 번은 점심 먹으러 들러요.",
+      "key": "is one of my favorite neighborhood spots",
+      "frame": "___ is one of my favorite + 복수명사 (+ 빈도)",
+      "examples": [
+        {
+          "tag": "Part 1 · 여가 장소",
+          "en": "The walking trail behind my apartment complex is one of my favorite places to unwind, especially after a long week of meetings.",
+          "ko": "우리 아파트 단지 뒤 산책로는 제가 제일 좋아하는 쉼터 중 하나예요. 특히 회의로 꽉 찬 한 주를 보낸 뒤에요.",
+          "key": "is one of my favorite places to unwind"
+        },
+        {
+          "tag": "Part 4 · 기술",
+          "en": "Smartphone navigation has been one of the most useful inventions of the past twenty years, since it has made driving in unfamiliar cities far less stressful.",
+          "ko": "스마트폰 내비게이션은 지난 20년간 가장 유용한 발명품 중 하나였어요. 낯선 도시에서 운전하는 게 훨씬 덜 부담스러워졌거든요.",
+          "key": "has been one of the most useful inventions",
+          "note": "변형: one of the most + 형용사 + 복수명사"
+        },
+        {
+          "tag": "Part 5 · 인물 사진",
+          "en": "This café seems to be one of the most popular spots in the area, since almost every table is taken.",
+          "ko": "이 카페는 이 동네에서 제일 인기 있는 곳 중 하나 같아요. 테이블이 거의 다 찼거든요.",
+          "key": "one of the most popular spots",
+          "note": "변형: one of the most + 형용사 + 복수명사"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 단골 가게",
+      "en": "One thing I love about this place is that the owner makes the noodles by hand every morning, so they're always perfectly chewy.",
+      "ko": "이 가게에서 제가 좋아하는 점 하나는 사장님이 매일 아침 면을 직접 손으로 뽑으셔서 늘 딱 알맞게 쫄깃하다는 거예요.",
+      "key": "One thing I love about this place",
+      "frame": "One thing I love about ___ is that + 주어 + 동사",
+      "examples": [
+        {
+          "tag": "Part 1 · 회사",
+          "en": "One thing I love about my team is that everyone is open about their mistakes, so nobody has to struggle alone.",
+          "ko": "우리 팀에서 제가 좋아하는 점 하나는 다들 실수를 숨기지 않고 공유해서 아무도 혼자 끙끙대지 않는다는 거예요.",
+          "key": "One thing I love about my team"
+        },
+        {
+          "tag": "Part 4 · 도시 생활",
+          "en": "One great thing about city life is that public transportation lets you get almost anywhere without a car.",
+          "ko": "도시 생활의 좋은 점 하나는 대중교통 덕분에 차 없이도 거의 어디든 갈 수 있다는 거예요.",
+          "key": "One great thing about city life"
+        },
+        {
+          "tag": "Part 1 · 과거 경험",
+          "en": "One thing I loved about my college dorm was that it was only a five-minute walk from the library.",
+          "ko": "대학 기숙사에서 좋았던 점 하나는 도서관까지 걸어서 5분밖에 안 걸렸다는 거예요.",
+          "key": "One thing I loved about my college dorm"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 단골 가게",
+      "en": "Their cold soybean noodles are so popular in summer that people start lining up before the shop even opens.",
+      "ko": "여름에는 콩국수가 너무 인기라서 가게 문을 열기도 전에 사람들이 줄을 서기 시작해요.",
+      "key": "are so popular in summer that",
+      "frame": "so + 형용사 + that + 결과",
+      "examples": [
+        {
+          "tag": "Part 5 · 그래프",
+          "en": "Online sales grew so fast in 2024 that they overtook in-store sales for the first time.",
+          "ko": "2024년에는 온라인 판매가 너무 빠르게 늘어서 처음으로 매장 판매를 앞질렀어요.",
+          "key": "grew so fast in 2024 that",
+          "note": "변형: so + 부사 + that"
+        },
+        {
+          "tag": "Part 1 · 업무",
+          "en": "Last quarter, our test schedule was so tight that my team had to run simulations over the weekend.",
+          "ko": "지난 분기에는 테스트 일정이 너무 빠듯해서 우리 팀이 주말에도 시뮬레이션을 돌려야 했어요.",
+          "key": "was so tight that"
+        },
+        {
+          "tag": "Part 4 · 스마트폰",
+          "en": "Some apps are so addictive that people end up checking their phones dozens of times a day.",
+          "ko": "어떤 앱은 중독성이 너무 강해서 사람들이 결국 하루에 수십 번씩 휴대폰을 확인하게 돼요.",
+          "key": "are so addictive that"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 회사 공간",
+      "en": "At our R&D center, the small lounge next to our simulation lab is the place where people naturally gather.",
+      "ko": "우리 연구소에서는 시뮬레이션 랩 옆 작은 라운지가 사람들이 자연스럽게 모이는 곳이에요.",
+      "key": "the place where people naturally gather",
+      "frame": "the place where + 주어 + 동사 (관계부사)",
+      "examples": [
+        {
+          "tag": "Part 1 · 동네",
+          "en": "The park near my apartment is the place where I go to clear my head after a stressful day.",
+          "ko": "집 근처 공원은 스트레스 받은 날 머리를 식히러 가는 곳이에요.",
+          "key": "the place where I go"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "The small garage where the founders built their first prototype has since become a museum that attracts thousands of visitors.",
+          "ko": "창업자들이 첫 시제품을 만든 작은 차고는 그 뒤로 수천 명이 찾는 박물관이 됐어요.",
+          "key": "The small garage where the founders built",
+          "note": "변형: 명사 + where ~"
+        },
+        {
+          "tag": "Part 5 · 배경 사진",
+          "en": "It looks like a neighborhood market where locals shop for fresh vegetables, since several people are carrying baskets full of greens.",
+          "ko": "동네 사람들이 신선한 채소를 사러 오는 동네 시장처럼 보여요. 채소가 가득 담긴 바구니를 든 사람이 여럿 보이거든요.",
+          "key": "a neighborhood market where locals shop",
+          "note": "변형: 명사 + where ~"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 회사 공간",
+      "en": "One great thing about this lounge is that it lets engineers from different teams make small talk and get to know each other.",
+      "ko": "이 라운지의 좋은 점 하나는 다른 팀 엔지니어들이 가볍게 이야기를 나누며 서로 알아 가게 해 준다는 거예요.",
+      "key": "lets engineers from different teams make small talk",
+      "frame": "let + 사람 + 동사원형",
+      "examples": [
+        {
+          "tag": "Part 4 · 근무 제도",
+          "en": "Flexible hours let working parents drop their kids off at school without worrying about being late.",
+          "ko": "유연근무제 덕분에 일하는 부모들이 지각 걱정 없이 아이를 학교에 데려다줄 수 있어요.",
+          "key": "let working parents drop their kids off"
+        },
+        {
+          "tag": "Part 1 · 과거 경험",
+          "en": "My first team leader let me present our results to the executives, which helped me build a lot of confidence.",
+          "ko": "첫 팀장님이 임원들 앞에서 결과를 발표하게 해 주셔서 자신감이 많이 생겼어요.",
+          "key": "let me present our results"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This smartwatch lets you check messages and track your sleep without ever taking out your phone.",
+          "ko": "이 스마트워치가 있으면 휴대폰을 꺼내지 않고도 메시지를 확인하고 수면을 기록할 수 있어요.",
+          "key": "lets you check messages and track your sleep"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 회사 공간",
+      "en": "Last month, a casual chat by the coffee machine led us to discover a timing bug in our PLC logic.",
+      "ko": "지난달에는 커피 머신 옆에서 가볍게 나눈 대화 덕분에 PLC 로직의 타이밍 버그를 찾아내기도 했어요.",
+      "key": "led us to discover a timing bug",
+      "frame": "lead + 사람 + to 동사원형 (~하게 이끌다)",
+      "examples": [
+        {
+          "tag": "Part 4 · 직장 문화",
+          "en": "Long working hours often lead young employees to burn out and leave the company within a few years.",
+          "ko": "긴 근무 시간 때문에 젊은 직원들이 지쳐서 몇 년 안에 회사를 떠나는 경우가 많아요.",
+          "key": "lead young employees to burn out"
+        },
+        {
+          "tag": "Part 2 · 설명형 요약",
+          "en": "The speaker explains that rising fuel prices have led many commuters to switch to public transportation.",
+          "ko": "화자는 기름값이 오르면서 많은 통근자가 대중교통으로 갈아탔다고 설명해요.",
+          "key": "have led many commuters to switch"
+        },
+        {
+          "tag": "Part 5 · 그래프",
+          "en": "The steady drop in battery prices is likely to lead more people to buy electric cars next year.",
+          "ko": "배터리 가격이 꾸준히 떨어지고 있어서, 내년에는 전기차를 사는 사람이 더 많아질 것 같아요.",
+          "key": "lead more people to buy"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 가족 전통",
+      "en": "One long-standing tradition in my family is driving to the east coast to watch the first sunrise of the new year.",
+      "ko": "우리 가족의 오래된 전통 하나는 새해 첫 해돋이를 보러 동해안까지 차를 타고 가는 거예요.",
+      "key": "One long-standing tradition in my family is",
+      "frame": "One long-standing tradition in ___ is V-ing ~ (동명사 보어)",
+      "examples": [
+        {
+          "tag": "Part 1 · 팀 문화",
+          "en": "One long-standing tradition on my team is having lunch together on the last Friday of every month.",
+          "ko": "우리 팀의 오래된 전통 하나는 매달 마지막 금요일에 다 같이 점심을 먹는 거예요.",
+          "key": "One long-standing tradition on my team is"
+        },
+        {
+          "tag": "Part 2 · 이야기형",
+          "en": "One tradition the company has kept since the 1970s is having every new employee spend a week on the assembly line.",
+          "ko": "그 회사가 1970년대부터 지켜 온 전통 하나는 신입사원 모두가 조립 라인에서 일주일을 보내게 하는 거예요.",
+          "key": "One tradition the company has kept",
+          "note": "변형: One tradition + 주어 + has kept ~ is V-ing"
+        },
+        {
+          "tag": "Part 4 · 문화",
+          "en": "One time-honored custom in Korea is bowing to elders on Lunar New Year's Day, which teaches children to respect their families.",
+          "ko": "한국의 유서 깊은 풍습 하나는 설날 어른들께 세배하는 건데, 아이들에게 가족을 공경하는 법을 가르쳐 줘요.",
+          "key": "One time-honored custom in Korea is bowing"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 단골 가게",
+      "en": "The owner always saves me a seat by the window, which makes my hectic workdays a lot less stressful.",
+      "ko": "사장님이 늘 창가 자리를 맡아 주시는데, 그 덕분에 정신없는 근무일이 훨씬 덜 힘들어요.",
+      "key": "makes my hectic workdays a lot less stressful",
+      "frame": "make + 목적어 + 비교급 형용사 (+ save + 사람 + 사물)",
+      "examples": [
+        {
+          "tag": "Part 4 · 기술",
+          "en": "Video calls have made working with overseas teams much easier, but they haven't made meetings any shorter.",
+          "ko": "화상 회의 덕분에 해외 팀과 일하기는 훨씬 쉬워졌지만, 회의가 조금도 짧아지지는 않았어요.",
+          "key": "made working with overseas teams much easier"
+        },
+        {
+          "tag": "Part 1 · 출퇴근",
+          "en": "Listening to podcasts on the subway makes my hour-long commute feel much shorter than it actually is.",
+          "ko": "지하철에서 팟캐스트를 들으면 한 시간짜리 출근길이 실제보다 훨씬 짧게 느껴져요.",
+          "key": "makes my hour-long commute feel much shorter",
+          "note": "변형: make + O + feel + 형용사"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "The foldable design makes this stroller easier to carry than any other model in its price range.",
+          "ko": "접이식 디자인 덕분에 이 유모차는 같은 가격대의 어떤 모델보다 들고 다니기 편해요.",
+          "key": "makes this stroller easier to carry"
+        }
+      ]
+    },
+    {
+      "tag": "Part 1 · 가족 전통",
+      "en": "Watching the first light together gives us all the feeling of a fresh start, so I'd love to carry on this tradition for years to come.",
+      "ko": "새해 첫 햇살을 함께 보고 나면 우리 모두 정말 새로 시작하는 기분이 들어서, 앞으로도 오래오래 이 전통을 이어 가고 싶어요.",
+      "key": "gives us all the feeling",
+      "frame": "give + 사람 + 사물 (4형식)",
+      "examples": [
+        {
+          "tag": "Part 1 · 자기계발",
+          "en": "Taking an online Python course last year gave me the confidence to automate a lot of my daily tasks.",
+          "ko": "작년에 파이썬 온라인 강의를 들은 덕분에 일상 업무를 많이 자동화할 자신감이 생겼어요.",
+          "key": "gave me the confidence to automate"
+        },
+        {
+          "tag": "Part 4 · 재택근무",
+          "en": "Working from home a few days a week gives employees more time to rest, which often leads to better focus.",
+          "ko": "일주일에 며칠 재택근무를 하면 직원들에게 쉴 시간이 더 생기고, 그게 집중력 향상으로 이어지는 경우가 많아요.",
+          "key": "gives employees more time to rest"
+        },
+        {
+          "tag": "Part 5 · 판매하기",
+          "en": "This membership offers you free delivery and a 10 percent discount on every order for a full year.",
+          "ko": "이 멤버십은 1년 내내 모든 주문에 무료 배송과 10% 할인을 제공해요.",
+          "key": "offers you free delivery",
+          "note": "변형: offer + 사람 + 사물"
+        }
+      ]
+    },
+    {
+      "tag": "Part 2 · 공지 요약",
+      "en": "After that, any packages left unclaimed will be taken to the management office to free up room for new deliveries.",
+      "ko": "그 뒤에도 찾아가지 않은 택배는 새 택배 둘 자리를 마련하려고 관리사무소로 옮겨져요.",
+      "key": "any packages left unclaimed",
+      "frame": "명사 + left + 형용사/p.p. (뒤에서 꾸밈) + to free up ~",
+      "examples": [
+        {
+          "tag": "Part 2 · 사내 공지",
+          "en": "Any personal items left in the meeting rooms overnight will be taken to the security office on the first floor.",
+          "ko": "밤새 회의실에 두고 간 개인 물품은 1층 보안실로 옮겨져요.",
+          "key": "Any personal items left in the meeting rooms"
+        },
+        {
+          "tag": "Part 1 · 업무",
+          "en": "Last year, I cleared out thousands of old simulation files to free up space on our shared server.",
+          "ko": "작년에 공유 서버 공간을 확보하려고 오래된 시뮬레이션 파일 수천 개를 정리했어요.",
+          "key": "to free up space on our shared server",
+          "note": "변형: to free up + 공간"
+        },
+        {
+          "tag": "Part 4 · 환경",
+          "en": "Food left uneaten at buffets creates a huge amount of waste, so some restaurants now charge customers extra for what they don't finish.",
+          "ko": "뷔페에서 손대지 않고 남긴 음식이 엄청난 쓰레기가 돼서, 요즘은 남긴 음식에 추가 요금을 받는 식당도 있어요.",
+          "key": "Food left uneaten at buffets"
+        }
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "label": "Part 1 · 단골 가게 (Skill Acquisition)",
+      "scope": "Part 1 Describing · 전체 답변 · 네 버전(가게·메뉴는 예시야, 네 실제로 바꿔) · 오늘 문장 ①②③⑧",
+      "question": {
+        "en": "Describe a local shop or business you visit regularly.",
+        "ko": "자주 찾는 동네 가게나 업체를 설명해 보세요."
+      },
+      "lines": [
+        {
+          "en": "A small family-run noodle shop near my office is one of my favorite neighborhood spots, and I stop by for lunch at least twice a week.",
+          "ko": "회사 근처에 있는, 가족이 운영하는 작은 칼국수집은 제가 제일 좋아하는 동네 맛집 중 하나라서, 일주일에 적어도 두 번은 점심 먹으러 들러요.",
+          "key": "is one of my favorite neighborhood spots"
+        },
+        {
+          "en": "One thing I love about this place is that the owner makes the noodles by hand every morning, so they're always perfectly chewy.",
+          "ko": "이 가게에서 제가 좋아하는 점 하나는 사장님이 매일 아침 면을 직접 손으로 뽑으셔서 늘 딱 알맞게 쫄깃하다는 거예요.",
+          "key": "One thing I love about this place"
+        },
+        {
+          "en": "The short menu also changes with the seasons.",
+          "ko": "단출한 메뉴도 계절마다 바뀌어요.",
+          "key": "changes with the seasons"
+        },
+        {
+          "en": "Their cold soybean noodles are so popular in summer that people start lining up before the shop even opens.",
+          "ko": "여름에는 콩국수가 너무 인기라서 가게 문을 열기도 전에 사람들이 줄을 서기 시작해요.",
+          "key": "are so popular in summer that"
+        },
+        {
+          "en": "The owner always saves me a seat by the window, which makes my hectic workdays a lot less stressful.",
+          "ko": "사장님이 늘 창가 자리를 맡아 주시는데, 그 덕분에 정신없는 근무일이 훨씬 덜 힘들어요.",
+          "key": "makes my hectic workdays a lot less stressful"
+        }
+      ],
+      "flow": "소개(단골 + 빈도) → 특징 1 손칼국수 → 특징 2 계절 메뉴 → 특징 2 자세히(여름 콩국수 줄) → 개인 경험 + 효과",
+      "points": [
+        "소개를 한 문장(빈도 포함)으로 끝내고 바로 특징 2개로 넘어가. 교재가 짚은 '소개에 시간 쓰기' 실수를 피하는 구조야.",
+        "교재 Level 4 답처럼 메뉴·서비스를 형용사로 나열하고 끝내지 않고, so ~ that 결과(개점 전 줄)와 개인 경험(자리 맡아 주기)으로 구체화했어.",
+        "saves me a seat(4형식), makes ~ a lot less stressful(5형식 + 비교급)로 문장구성 점수. 교재 어휘 neighborhood spot, stop by, change with the seasons도 자연스럽게 들어가."
+      ]
+    },
+    {
+      "label": "Part 1 · 사람들이 모이는 회사 공간 (Skill Practice 1)",
+      "scope": "Part 1 Describing · 전체 답변 · 네 버전(라운지·버그 에피소드는 예시야, 네 실제로 바꿔) · 오늘 문장 ④⑤⑥",
+      "question": {
+        "en": "Describe a place at work where people often gather.",
+        "ko": "직장에서 사람들이 자주 모이는 장소를 설명해 보세요."
+      },
+      "lines": [
+        {
+          "en": "At our R&D center, the small lounge next to our simulation lab is the place where people naturally gather.",
+          "ko": "우리 연구소에서는 시뮬레이션 랩 옆 작은 라운지가 사람들이 자연스럽게 모이는 곳이에요.",
+          "key": "the place where people naturally gather"
+        },
+        {
+          "en": "It's a laid-back space with a coffee machine and comfortable sofas, and we often hold quick debriefs there after long test runs.",
+          "ko": "커피 머신과 편한 소파가 있는 느긋한 공간이고, 긴 테스트를 마친 뒤에는 거기서 짧게 결과를 공유하기도 해요.",
+          "key": "a laid-back space"
+        },
+        {
+          "en": "One great thing about this lounge is that it lets engineers from different teams make small talk and get to know each other.",
+          "ko": "이 라운지의 좋은 점 하나는 다른 팀 엔지니어들이 가볍게 이야기를 나누며 서로 알아 가게 해 준다는 거예요.",
+          "key": "lets engineers from different teams make small talk"
+        },
+        {
+          "en": "Last month, a casual chat by the coffee machine led us to discover a timing bug in our PLC logic.",
+          "ko": "지난달에는 커피 머신 옆에서 가볍게 나눈 대화 덕분에 PLC 로직의 타이밍 버그를 찾아내기도 했어요.",
+          "key": "led us to discover a timing bug"
+        },
+        {
+          "en": "Moments like that remind me how valuable this space is.",
+          "ko": "그런 순간이 있을 때마다 이 공간이 얼마나 소중한지 새삼 느껴요.",
+          "key": "remind me how valuable"
+        }
+      ],
+      "flow": "소개(연구소 라운지, the place where) → 특징 1 분위기 + 디브리프 → 특징 2 팀 간 교류(lets) → 구체적인 에피소드(PLC 버그) → 의미",
+      "points": [
+        "장소를 the place where ~로 한 문장에 정의하고, lets ~ make small talk(5형식)로 특징을 '사람들이 거기서 하는 일'로 보여 줘.",
+        "Step 3에 구체적인 에피소드(커피 머신 옆 대화로 PLC 버그 발견)를 넣어 네 직무와 연결했어. 네가 실제로 겪은 일로 바꾸면 follow-up 질문에도 안 막혀.",
+        "led us to discover(lead + 사람 + to V), remind me how ~는 네 반복 오류를 교정하는 포인트야. 교재 어휘 laid-back, comfortable, make small talk, get to know, debrief, naturally 포함."
+      ]
+    },
+    {
+      "label": "Part 1 · 소중한 가족 전통 (Skill Practice 2)",
+      "scope": "Part 1 Describing · 전체 답변 · 네 버전(새해 해돋이는 예시야, 네 실제로 바꿔) · 오늘 문장 ⑦⑨",
+      "question": {
+        "en": "Describe a family tradition that is important to you.",
+        "ko": "당신이 중요하게 여기는 가족 전통을 설명해 보세요."
+      },
+      "lines": [
+        {
+          "en": "One long-standing tradition in my family is driving to the east coast to watch the first sunrise of the new year.",
+          "ko": "우리 가족의 오래된 전통 하나는 새해 첫 해돋이를 보러 동해안까지 차를 타고 가는 거예요.",
+          "key": "One long-standing tradition in my family is"
+        },
+        {
+          "en": "Every New Year's Eve, we pile into my dad's car around midnight, and the drive takes ages because of the holiday traffic.",
+          "ko": "매년 12월 31일 자정쯤 아버지 차에 우르르 올라타는데, 연휴 교통 체증 때문에 가는 데 한참 걸려요.",
+          "key": "pile into my dad's car"
+        },
+        {
+          "en": "To pass the time, we play old songs and look back on the year.",
+          "ko": "시간을 보내려고 옛날 노래를 틀고 한 해를 돌아봐요.",
+          "key": "To pass the time"
+        },
+        {
+          "en": "The best part is when the sun finally comes up and everyone goes quiet.",
+          "ko": "가장 좋은 순간은 마침내 해가 떠오르고 다들 말없이 바라볼 때예요.",
+          "key": "The best part is when"
+        },
+        {
+          "en": "Watching the first light together gives us all the feeling of a fresh start, so I'd love to carry on this tradition for years to come.",
+          "ko": "새해 첫 햇살을 함께 보고 나면 우리 모두 정말 새로 시작하는 기분이 들어서, 앞으로도 오래오래 이 전통을 이어 가고 싶어요.",
+          "key": "gives us all the feeling"
+        }
+      ],
+      "flow": "소개(어떤 전통) → 특징 1 한밤 출발·긴 길 → 특징 2 가는 길 보내기 → 자세히(해 뜨는 순간) → 의미 + 이어 가고 싶은 마음",
+      "points": [
+        "교재 어휘 long-standing, pile into, take ages, pass the time, first light, fresh start, carry on a tradition을 한 답에 엮어 어휘 점수.",
+        "시간 순서(출발 → 가는 길 → 해 뜨는 순간 → 의미)라 외우기 쉽고, gives us all the feeling of a fresh start(4형식)로 의미까지 닫아.",
+        "다른 전통이어도 틀은 그대로 두고 장면만 바꿔: 추석에 송편 빚기, 생일마다 가는 가족 여행 같은 것."
+      ]
+    },
+    {
+      "label": "Part 2 · 공지 요약 — 택배 보관함 (Lesson 02)",
+      "scope": "Part 2 Announcement · 요약 전체 + Check-up 한 줄 · 오늘 문장 ⑩",
+      "question": {
+        "en": "Please listen carefully to the announcement about package lockers and summarize it in your own words.",
+        "ko": "택배 보관함에 관한 공지를 잘 듣고 자기 말로 요약해 보세요."
+      },
+      "lines": [
+        {
+          "en": "The announcement informs residents that, as of Monday, standard-sized packages will be delivered to new lockers next to the main entrance.",
+          "ko": "공지는 주민들에게 월요일부터 일반 크기 택배가 주 출입구 옆 새 보관함으로 배송된다고 알려요.",
+          "key": "as of Monday"
+        },
+        {
+          "en": "However, items that are too big for the lockers will still be kept at the management office, just like before.",
+          "ko": "하지만 보관함에 안 들어가는 큰 물건은 전처럼 관리사무소에 보관돼요.",
+          "key": "will still be kept at the management office"
+        },
+        {
+          "en": "Each time a package arrives, residents will be sent a six-digit pickup code by text message.",
+          "ko": "택배가 올 때마다 주민들은 문자로 여섯 자리 수령 번호를 받아요.",
+          "key": "Each time a package arrives"
+        },
+        {
+          "en": "They then have five days to pick up their packages from the lockers.",
+          "ko": "그러면 5일 안에 보관함에서 택배를 찾아가야 해요.",
+          "key": "have five days to pick up"
+        },
+        {
+          "en": "After that, any packages left unclaimed will be taken to the management office to free up room for new deliveries.",
+          "ko": "그 뒤에도 찾아가지 않은 택배는 새 택배 둘 자리를 마련하려고 관리사무소로 옮겨져요.",
+          "key": "any packages left unclaimed"
+        }
+      ],
+      "checkup": {
+        "q": {
+          "en": "What will happen to packages that are too large for the lockers?",
+          "ko": "보관함에 들어가지 않는 큰 택배는 어떻게 되나요?"
+        },
+        "a": {
+          "en": "They'll still be kept at the management office, just as they are now.",
+          "ko": "지금처럼 계속 관리사무소에 보관돼요.",
+          "key": "still be kept at the management office"
+        }
+      },
+      "flow": "누구에게·무엇이 바뀌나(Main Idea) → 예외(큰 택배) → 세부 1 수령 번호 → 세부 2 5일 기한 → 결과(관리사무소로 이동)",
+      "points": [
+        "바꿔 말하기: Starting Monday → as of Monday, regular package deliveries → standard-sized packages, beside → next to, large items that do not fit → items that are too big, moved / make space → taken / free up room.",
+        "원칙(보관함)과 예외(큰 택배는 관리사무소)를 분리했어. 5일 기한은 보관함 택배에만 해당한다는 게 교재가 짚은 포인트야.",
+        "Each time ~(접속사), any packages left unclaimed(과거분사 수식), will be p.p.(수동태)로 문장 구조를 다양하게."
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "scrumptious",
+      "ko": "맛이 기막힌",
+      "more": [
+        "발음 '스크럼(프)셔스', 강세는 맨 앞 SCRUMP. delicious보다 구어적이고 감탄이 담긴 말이야: The dumplings were scrumptious."
+      ]
+    },
+    {
+      "en": "pick-me-up",
+      "ko": "기운 나게 해 주는 것(커피·간식)",
+      "more": [
+        "발음 '픽미업', 한 단어처럼 이어서. 명사야: Coffee is my afternoon pick-me-up."
+      ]
+    },
+    {
+      "en": "buzz",
+      "ko": "화제, 입소문",
+      "more": [
+        "발음 '버즈'. get a lot of buzz(화제가 되다), There's a lot of buzz about ~(요즘 ~가 화제다)."
+      ]
+    },
+    {
+      "en": "errand",
+      "ko": "볼일, 심부름",
+      "more": [
+        "발음 '에런드', 강세는 앞. run errands(이것저것 볼일을 보다)로 가장 많이 써: I ran a few errands on my lunch break."
+      ]
+    },
+    {
+      "en": "hidden gem",
+      "ko": "숨은 명소",
+      "more": [
+        "gem은 '젬'(보석). 잘 알려지지 않았지만 좋은 곳·물건·영화에 다 써."
+      ]
+    },
+    {
+      "en": "debrief",
+      "ko": "(일 끝난 뒤) 결과 공유·검토",
+      "more": [
+        "발음 '디브리프'. 동사는 뒤(BRIEF)에 강세, 명사는 앞(DE)을 세게 말하는 사람도 많아. We debriefed after the test. / a quick debrief."
+      ]
+    },
+    {
+      "en": "blow off steam",
+      "ko": "스트레스를 풀다",
+      "more": [
+        "= let off steam. 운동·수다·노래방처럼 쌓인 걸 푸는 활동에: I go running to blow off steam."
+      ]
+    },
+    {
+      "en": "laid-back",
+      "ko": "느긋한, 편안한 분위기의",
+      "more": [
+        "발음 '레이드백'. 사람(a laid-back manager)과 장소(a laid-back café) 둘 다 꾸며. easygoing은 주로 사람."
+      ]
+    },
+    {
+      "en": "take ages",
+      "ko": "한참 걸리다",
+      "more": [
+        "구어야: It took ages to find parking. 미국에서는 take forever도 많이 써. 격식 있게는 take a long time."
+      ]
+    },
+    {
+      "en": "pile into",
+      "ko": "(차에) 우르르 올라타다",
+      "more": [
+        "반대는 pile out of. 여럿이 한꺼번에 타는 장면이라 가족 여행 묘사에 딱이야."
+      ]
+    },
+    {
+      "en": "unclaimed",
+      "ko": "주인이 찾아가지 않은",
+      "more": [
+        "발음 '언클레임드'. unclaimed packages / baggage / prizes. left unclaimed(찾아가지 않은 채 남은)로도 자주 써."
+      ]
+    }
+  ]
+}
