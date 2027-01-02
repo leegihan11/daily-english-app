@@ -12,6 +12,7 @@ from pathlib import Path
 CONTENT = Path(__file__).resolve().parent.parent / "content"
 TYPES = ("report", "spa", "mine")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+SWAPS_FROM = "2027-01-03"  # 이날부터 SPA 매일 패턴에도 바꿔 말하기가 꼭 있어야 한다(교재 날은 언제나)
 
 errors = []
 
@@ -121,18 +122,49 @@ def check_strings(where, obj, field):
         fail(where, f"'{field}'는 비어 있지 않은 문자열 배열이어야 함")
 
 
-def check_sentences(where, doc):
-    """외울 문장: 문장 + 틀 + 응용 예문. spa와 mine(교재 날)이 같이 쓴다."""
+def check_swaps(where, owner, count, base_lines, required):
+    """바꿔 말하기: 바꿀 것(change)과 모범 답(lines). 답변은 원래 답변과 줄 수가 모두 같아야 줄마다 짝이 맞는다."""
+    swaps = owner.get("swaps")
+    if swaps is None:
+        if required:
+            fail(where, "'swaps'(바꿔 말하기) 없음")
+        return
+    if not isinstance(swaps, list) or len(swaps) != count:
+        fail(where, f"'swaps'는 {count}개여야 함")
+        return
+    for i, swap in enumerate(swaps, 1):
+        at = f"{where}.swaps[{i}]"
+        if not isinstance(swap, dict):
+            fail(at, "객체가 아님")
+            continue
+        has_text(at, swap, "title")
+        change, lines = check_list(at, swap, "change"), check_list(at, swap, "lines")
+        for j, row in enumerate(change, 1):
+            has_text(f"{at}.change[{j}]", row, "from")
+            has_text(f"{at}.change[{j}]", row, "to")
+        for j, line in enumerate(lines, 1):
+            check_line(f"{at}.lines[{j}]", line)
+        if len(lines) != len(base_lines):
+            fail(at, f"'lines'는 원래와 같은 {len(base_lines)}줄이어야 함 (지금 {len(lines)}줄)")
+        if count == 1 and len(change) > 3:
+            fail(at, "문장의 'change'는 1~3개여야 함")
+        if count > 1 and len(change) != len(base_lines):
+            fail(at, f"답변의 'change'는 줄마다 하나씩 {len(base_lines)}개여야 함 (지금 {len(change)}개)")
+
+
+def check_sentences(where, doc, swaps_required=False):
+    """외울 문장: 문장 + 틀 + 응용 예문 + 바꿔 말하기 1개. spa와 mine(교재 날)이 같이 쓴다."""
     for i, sentence in enumerate(check_list(where, doc, "sentences"), 1):
         check_line(f"{where} sentences[{i}]", sentence)
         if isinstance(sentence, dict):
             has_text(f"{where} sentences[{i}]", sentence, "frame")
             for j, example in enumerate(check_list(f"{where} sentences[{i}]", sentence, "examples"), 1):
                 check_line(f"{where} sentences[{i}].examples[{j}]", example)
+            check_swaps(f"{where} sentences[{i}]", sentence, 1, [sentence], swaps_required)
 
 
-def check_answer(where, answer):
-    """답변 하나: spa의 answer, mine의 answers[] 항목."""
+def check_answer(where, answer, swaps_required=False):
+    """답변 하나: spa의 answer, mine의 answers[] 항목. 바꿔 말하기는 2개."""
     if not isinstance(answer, dict):
         fail(where, "답변이 객체가 아님")
         return
@@ -140,6 +172,10 @@ def check_answer(where, answer):
     check_pair(f"{where}.question", answer.get("question"))
     for i, line in enumerate(check_list(where, answer, "lines"), 1):
         check_line(f"{where}.lines[{i}]", line, key_required=False)
+    check_swaps(where, answer, 2, answer.get("lines") or [], swaps_required)
+    check_strings(where, answer, "frames")
+    if answer.get("swaps") is not None and len(answer.get("frames") or []) != len(answer.get("lines") or []):
+        fail(where, "바꿔 말하기가 있는 답변은 'frames'(줄마다 쓸 틀)가 lines와 같은 수여야 함")
     for field in ("scope", "flow"):
         if answer.get(field) is not None:
             has_text(where, answer, field)
@@ -159,11 +195,12 @@ def check_answer(where, answer):
 
 
 def check_spa(where, doc):
-    check_sentences(where, doc)
+    swaps_required = str(doc.get("date")) >= SWAPS_FROM
+    check_sentences(where, doc, swaps_required)
     if not isinstance(doc.get("answer"), dict):
         fail(where, "'answer' 객체 없음")
         return
-    check_answer(f"{where} answer", doc["answer"])
+    check_answer(f"{where} answer", doc["answer"], swaps_required)
     if doc.get("review") is not None and not DATE.match(str(doc["review"])):
         fail(where, "'review'는 복습한 교재 날짜(YYYY-MM-DD)여야 함")
     sources = doc.get("sources", [])
@@ -218,11 +255,12 @@ def check_mine(where, doc):
     if doc.get("words") is not None:
         for i, word in enumerate(check_list(where, doc, "words"), 1):
             check_pair(f"{where} words[{i}]", word)
-    if doc.get("sentences") is not None:
-        check_sentences(where, doc)
-    if doc.get("answers") is not None:
+    is_book = isinstance(book, dict)
+    if is_book or doc.get("sentences") is not None:
+        check_sentences(where, doc, is_book)
+    if is_book or doc.get("answers") is not None:
         for i, answer in enumerate(check_list(where, doc, "answers"), 1):
-            check_answer(f"{where} answers[{i}]", answer)
+            check_answer(f"{where} answers[{i}]", answer, is_book)
     if doc.get("answer") is not None:
         check_answer(f"{where} answer", doc["answer"])
 
@@ -271,6 +309,8 @@ def check_type(kind):
         CHECKS[kind](file_where, doc)
         if kind == "mine" and entry.get("count") != len(doc.get("patterns") or []):
             fail(where, f"{entry['date']}의 'count'가 그날 patterns 개수({len(doc.get('patterns') or [])})와 다름")
+        if kind == "mine" and bool(entry.get("book")) != isinstance(doc.get("book"), dict):
+            fail(where, f"{entry['date']}: 교재 날(파일에 'book'이 있는 날)에만 \"book\": true를 적을 것")
     listed = {f"{d}.json" for d in dates}
     for path in folder.glob("*.json"):
         if path.name != "index.json" and path.name not in listed:

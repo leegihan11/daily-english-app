@@ -4,6 +4,7 @@
    #/                          home      오늘 콘텐츠, 연속 학습, 지난 학습
    #/<종류>/<날짜>             read      읽고 듣기
    #/<종류>/<날짜>/quiz        quiz      그날 빈칸 퀴즈
+   #/<종류>/<날짜>/swap        swap      그날 바꿔 말하기
    #/patterns                  patterns  내 패턴 자산(대화에서 모은 패턴 전체)
    #/patterns/quiz             quiz      모은 패턴 전체 퀴즈
    #/review[/saved]            review    틀린 문장 · 저장한 문장
@@ -19,7 +20,7 @@
      onSetting?(name), onLinesChanged?(route), onClick?(event), onKey?(event)
    } */
 import { TYPES } from './types/index.js';
-import { refreshIndexes, indexesLoaded, loadDay, isDayLoaded, loadAll, isAllLoaded } from './content.js';
+import { refreshIndexes, indexesLoaded, kindName, loadDay, isDayLoaded, loadAll, isAllLoaded } from './content.js';
 import * as store from './store.js';
 import * as speech from './speech.js';
 import { app, ICON, resetLines, lineFor, selectSeg, toast, updateBadge, applySettings, speakLines } from './ui.js';
@@ -29,12 +30,14 @@ import { fadeIn } from './motion.js';
 import home from './views/home.js';
 import read from './views/read.js';
 import quiz from './views/quiz.js';
+import swap from './views/swap.js';
 import review, { REVIEW_SETS } from './views/review.js';
 import settings from './views/settings.js';
 import patterns from './views/patterns.js';
 
-const VIEWS = { home, read, quiz, review, settings, patterns };
+const VIEWS = { home, read, quiz, swap, review, settings, patterns };
 const TOP_LEVEL = new Set(['home', 'patterns', 'review', 'settings']);
+const DAY_VIEWS = { quiz: 'quiz', swap: 'swap' }; // 하루 주소의 마지막 칸 → 화면. 없으면 읽고 듣기
 const TOP_LABELS = { home: '홈', patterns: '패턴', review: '복습', settings: '설정' };
 const topbar = document.getElementById('topbar');
 const tabbar = document.getElementById('tabbar');
@@ -57,8 +60,8 @@ function parseRoute(hash) {
     return { view: 'review', set, hash: REVIEW_SETS[set].href };
   }
   if (TYPES[a] && /^\d{4}-\d{2}-\d{2}$/.test(b)) {
-    const view = c === 'quiz' ? 'quiz' : 'read';
-    return { view, type: a, date: b, hash: `#/${a}/${b}${view === 'quiz' ? '/quiz' : ''}` };
+    const view = DAY_VIEWS[c] ?? 'read';
+    return { view, type: a, date: b, hash: `#/${a}/${b}${view === 'read' ? '' : `/${view}`}` };
   }
   return { view: 'home', hash: '#/' };
 }
@@ -79,7 +82,7 @@ function setChrome(next) {
   } else {
     const back = backLink(next);
     const title = next.set ? `${REVIEW_SETS[next.set].label} 퀴즈`
-      : next.bank ? '모은 패턴 전체 퀴즈' : `${TYPES[next.type].name} · ${shortDate(next.date)}`;
+      : next.bank ? '모은 패턴 전체 퀴즈' : `${kindName(next.type, next.date)} · ${shortDate(next.date)}`;
     topbar.innerHTML = `<a class="back" href="${back.href}">${ICON.back}<span>${back.label}</span></a><span class="topbar-title">${title}</span>`;
   }
   for (const link of tabbar.querySelectorAll('a')) {
@@ -128,6 +131,7 @@ async function render() {
   }
   if (id !== renderId) return;
 
+  setChrome(next); // 목록을 받은 뒤라야 교재 날 이름을 안다
   resetLines();
   VIEWS[next.view].render(next, content);
   window.scrollTo(0, TOP_LEVEL.has(next.view) ? scrollByHash.get(next.hash) ?? 0 : 0);

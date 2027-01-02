@@ -1,6 +1,6 @@
 /* 콘텐츠 JSON 불러오기(형식은 content/README.md).
    목록(index.json)은 앱을 열 때와 다시 볼 때마다 새로 받고, 날짜별 파일은 한 번 받으면 메모리에 둔다. */
-import { TYPE_IDS } from './types/index.js';
+import { TYPES, TYPE_IDS } from './types/index.js';
 import { quizzable } from './ui.js';
 
 const indexes = Object.fromEntries(TYPE_IDS.map(type => [type, []]));
@@ -25,6 +25,9 @@ export const indexesLoaded = () => loaded;
 /** 그 종류의 목록, 최신 날짜부터. */
 export const entries = type => indexes[type];
 export const entry = (type, date) => indexes[type].find(item => item.date === date) ?? null;
+
+/** 화면에 보일 종류 이름. 교재 날처럼 그날만 다르게 부르는 이름이 있으면 그것을 쓴다. */
+export const kindName = (type, date) => TYPES[type].nameFor?.(entry(type, date)) ?? TYPES[type].name;
 
 export const isDayLoaded = (type, date) => days.has(`${type}/${date}`);
 

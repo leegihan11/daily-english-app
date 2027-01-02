@@ -157,7 +157,8 @@ html:not(.can-speak) [data-speech] { display: none !important; }
   outline: none;
 }
 [data-view="read"] .app,
-[data-view="quiz"] .app { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+[data-view="quiz"] .app,
+[data-view="swap"] .app { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
 
 /* 아래쪽 메뉴: 휴대폰은 화면 아래, 넓은 화면은 위쪽 막대 오른쪽. 공부 화면에서는 감춘다. */
 .tabbar {
@@ -168,7 +169,8 @@ html:not(.can-speak) [data-speech] { display: none !important; }
   border-top: 1px solid var(--border);
 }
 [data-view="read"] .tabbar,
-[data-view="quiz"] .tabbar { display: none; }
+[data-view="quiz"] .tabbar,
+[data-view="swap"] .tabbar { display: none; }
 .tabbar a {
   position: relative;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
@@ -195,7 +197,8 @@ html:not(.can-speak) [data-speech] { display: none !important; }
   font-size: 14px; font-weight: 600; text-align: center;
 }
 [data-view="read"] .toast,
-[data-view="quiz"] .toast { bottom: calc(16px + env(safe-area-inset-bottom)); }
+[data-view="quiz"] .toast,
+[data-view="swap"] .toast { bottom: calc(16px + env(safe-area-inset-bottom)); }
 .toast[hidden] { display: none; }
 
 /* ---------- 버튼·세그먼트 ---------- */
@@ -260,6 +263,8 @@ html:not(.can-speak) [data-speech] { display: none !important; }
 .tabs a:hover { color: var(--text); }
 .tabs a[aria-current="page"] { background: var(--text); color: var(--on-text); }
 
+.steps a { padding: 0 4px; font-size: 14px; white-space: nowrap; }
+
 .page-title { padding-top: 8px; font-size: 28px; font-weight: 700; line-height: 1.2; letter-spacing: -0.03em; }
 .page-help { margin-top: 14px; font-size: 15px; color: var(--muted); }
 
@@ -293,7 +298,9 @@ html:not(.can-speak) [data-speech] { display: none !important; }
 .today-card.waiting { min-height: 0; }
 .waiting .card-title { color: var(--muted); font-weight: 600; }
 .card-meta { display: flex; align-items: center; gap: 4px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.card-meta svg { color: var(--type); }
+.card-meta svg, .row-score svg { color: var(--type); }
+.card-meta { flex-wrap: wrap; column-gap: 10px; }
+.done { display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }
 .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 16px; }
 .today-card .btn:not(.primary) { background: var(--card-button); }
 .today-card .btn:not(.primary):hover { background: var(--ground); }
@@ -340,7 +347,7 @@ html:not(.can-speak) [data-speech] { display: none !important; }
   grid-area: score; justify-self: end; display: inline-flex; align-items: center; gap: 2px;
   font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums;
 }
-.row-score svg { color: var(--type); }
+.row-score { flex-wrap: wrap; justify-content: flex-end; column-gap: 8px; }
 
 /* ---------- 읽기 ---------- */
 
@@ -358,6 +365,23 @@ html:not(.can-speak) [data-speech] { display: none !important; }
 .block { margin-top: 28px; }
 .sub-block { margin-top: 20px; }
 .sub-block h3 { margin-bottom: 8px; font-size: 14px; font-weight: 700; color: var(--muted); }
+
+.block-help { margin: -8px 0 12px; font-size: 14px; color: var(--muted); }
+
+/* 접는 묶음(교재 날의 답변·참고) */
+.folds { display: grid; gap: 8px; }
+.fold { border: 1px solid var(--border); border-radius: var(--radius-card); }
+.fold > summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 56px; padding: 12px 18px; cursor: pointer; list-style: none;
+}
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: "+"; flex: none; font-size: 20px; color: var(--muted); }
+.fold[open] > summary::after { content: "−"; }
+.fold-title { font-size: 16px; font-weight: 700; line-height: 1.45; }
+.fold-title small { display: block; margin-top: 2px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.fold-body { padding: 0 12px 14px; }
+.fold-tools { display: flex; justify-content: flex-end; margin-bottom: 8px; }
 
 .lines { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .line {
@@ -598,6 +622,31 @@ mark {
 .result .lines { text-align: left; }
 .result .line.ex { background: var(--surface); }
 .perfect { margin-top: 32px; color: var(--muted); }
+
+/* ---------- 바꿔 말하기 ---------- */
+
+.swap-title { font-size: calc(21px * var(--scale)); font-weight: 700; line-height: 1.4; letter-spacing: -0.02em; }
+.swap-label { margin-top: 20px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.base-line { margin-top: 6px; font-size: calc(17px * var(--scale)); line-height: 1.6; }
+.base { margin-top: 16px; }
+.base-text { display: grid; gap: 8px; margin-top: 10px; font-size: calc(16px * var(--scale)); line-height: 1.6; }
+.changes { display: grid; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; counter-reset: change; }
+.changes li { position: relative; padding: 12px 16px; border-radius: var(--radius-line); background: var(--ground); counter-increment: change; }
+.by-line li { padding-left: 42px; }
+.by-line li::before {
+  content: counter(change); position: absolute; left: 16px; top: 13px;
+  font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.change-from { font-size: calc(14px * var(--scale)); color: var(--muted); }
+.change-to { display: flex; align-items: flex-start; gap: 2px; margin-left: -4px; font-size: calc(17px * var(--scale)); font-weight: 700; line-height: 1.45; }
+.change-to svg { margin-top: 3px; color: var(--type); }
+.change-frame { display: inline-block; margin-top: 6px; padding: 1px 6px; border-radius: 6px; background: var(--mark); font-size: calc(14px * var(--scale)); font-weight: 500; }
+.swap-open { margin-top: 20px; }
+.reveal { margin-top: 24px; padding-top: 4px; border-top: 1px solid var(--border); }
+.reveal-head { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 8px; }
+.swap-ask { margin-top: 16px; font-size: 15px; font-weight: 600; }
+.swap-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.swap-actions .btn { min-height: 52px; }
 
 /* ---------- 복습 ---------- */
 

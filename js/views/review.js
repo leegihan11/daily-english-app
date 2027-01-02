@@ -1,5 +1,6 @@
 /* 복습: 퀴즈에서 틀린 문장과 직접 저장한 문장을 모아 보고, 그 문장들로 퀴즈를 푼다. */
 import { TYPES } from '../types/index.js';
+import { kindName } from '../content.js';
 import * as store from '../store.js';
 import { esc, shortDate } from '../util.js';
 import { app, ICON, lineHtml, quizzable, updateBadge } from '../ui.js';
@@ -10,8 +11,8 @@ export const REVIEW_SETS = {
   mistakes: {
     label: '틀린 문장',
     href: '#/review',
-    help: '퀴즈에서 틀린 문장이 모여요. 다시 맞히면 목록에서 빠져요.',
-    empty: '틀린 문장이 없어요. 빈칸 퀴즈에서 틀린 문장이 여기 모여요.',
+    help: '퀴즈에서 틀리거나 바꿔 말하기에서 막힌 문장이 모여요. 다시 맞히면 목록에서 빠져요.',
+    empty: '틀린 문장이 없어요. 퀴즈에서 틀리거나 바꿔 말하기에서 막힌 문장이 여기 모여요.',
     perfect: '모두 맞혔어요. 맞힌 문장은 틀린 문장 목록에서 빠졌어요.',
     items: store.mistakes,
   },
@@ -27,7 +28,7 @@ export const REVIEW_SETS = {
 
 function sourceLink(from) {
   const [type, date] = from.split('/');
-  return TYPES[type] && date ? `<a href="#/${from}">${TYPES[type].name} · ${shortDate(date)}</a>` : '';
+  return TYPES[type] && date ? `<a href="#/${from}">${kindName(type, date)} · ${shortDate(date)}</a>` : '';
 }
 
 function itemHtml(item, set) {

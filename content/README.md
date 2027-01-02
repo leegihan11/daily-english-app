@@ -100,15 +100,37 @@ content/
 - `answer.lines`: 모범 답변(Part 2는 모범 요약)을 문장 단위로 나누고 `ko`를 1:1로 붙인다. 오늘 문장에서 온 패턴이 든 문장에는 그 부분을 `key`로 단다.
 - `passage`·`checkup`은 Part 2 날만, `scenes`는 Part 5 사진 날만, `chart`는 Part 5 그래프 날만 넣고, 그 밖의 날은 키를 빼거나 `null`로 둔다.
 - `answer.points`(선택): 고득점 포인트, 한국어 문자열 배열. 답변 아래 목록으로 보인다.
+- `swaps`·`answer.frames`: 바꿔 말하기(아래). 2027-01-03부터 문장마다 1개, 답변에 2개가 꼭 있어야 한다.
 - `review`(선택): 교재 복습판일 때, 재료로 쓴 교재 날(`content/mine`에서 `book`이 있는 파일)의 날짜. 앱이 그 교재로 가는 링크를 보여 준다. 복습 문장의 `tag`는 `"복습 · Part 4 · 원격근무"`, 새 문장은 `"새 · Part 1 · 출퇴근"`처럼 앞에 붙인다.
 - `chart.series`는 1~3개, 각 `values`는 `labels`와 개수가 같은 숫자 배열.
 - `sources`: 실제 사실·통계를 쓴 날의 출처. 없으면 `[]`.
+
+## 🔁 바꿔 말하기 (swaps)
+
+앱의 3단계. 외운 문장·답변의 틀은 그대로 두고 대상만 바꿔 소리 내어 말한 뒤 모범 답과 견준다. spa와 교재 날(mine)이 같은 형식을 쓴다.
+
+```json
+{
+  "sentences": [ { "en": "...", "swaps": [
+    { "title": "24시간 헬스장", "change": [ { "from": "이 가게", "to": "이 헬스장" }, { "from": "매일 아침 손으로 면을 뽑음", "to": "문을 닫지 않음" } ], "lines": [ { "en": "...", "ko": "...", "key": "..." } ] }
+  ] } ],
+  "answer": { "lines": [ "…5줄…" ], "frames": [ "___ is one of my favorite neighborhood spots, and I stop by ~", "…5개…" ], "swaps": [
+    { "title": "미용실", "change": [ "…5개, 줄마다 하나…" ], "lines": [ "…5줄…" ] },
+    { "title": "24시간 헬스장", "change": [ "…" ], "lines": [ "…" ] }
+  ] }
+}
+```
+
+- 개수는 늘 같다: 문장마다 1개, 답변마다 2개.
+- `title`: 무엇으로 바꾸는지. `change`: 바꿀 것을 짧은 한국어로(`from` → `to`, 안에 화살표를 또 쓰지 않는다). `lines`: 모범 답, 모두 `key`.
+- 문장: `lines` 1줄, `change` 1~3개. 답변: `lines`·`change`·`frames`의 수가 모두 `answer.lines`와 같아 줄마다 짝이 맞는다.
+- `frames`: 답변 줄마다 그대로 쓸 틀. 바뀌는 곳은 `___`·`~`로 비운다.
 
 ## mine — 내 패턴 자산
 
 사용자가 대화에서 물어본 패턴, 그리고 사용자가 보낸 SPA 교재 사진으로 만든 학습 세트. 하루에 한 파일이고, 같은 날 또 물어보면 그 파일의 `patterns`에 이어 붙인다. 앱의 '패턴' 탭(`#/patterns`)이 모든 날을 합쳐 한 목록으로 보여 준다.
 
-`index.json` 항목에는 그날 패턴 수 `count`가 더 있다: `{ "date": "2026-12-21", "title": "...", "count": 5 }`.
+`index.json` 항목에는 그날 패턴 수 `count`가 더 있다: `{ "date": "2026-12-21", "title": "...", "count": 5 }`. 교재 날에는 `"book": true`도 적는다(홈의 '최근 교재' 카드와 종류 이름이 이걸 본다).
 
 ```json
 {
@@ -149,7 +171,8 @@ content/
 ```
 
 - `book`: `unit`(교재 단원·Part·유형), `pages`(선택), `points`(선택, 이 페이지의 요점을 내 말로 쓴 한국어 문자열 배열).
-- `sentences`: 외울 문장. spa의 `sentences`와 같은 형식(문장·`frame`·응용 예문, 모두 `key`).
-- `answers`: 교재 Make Your Answer 질문마다 모범 답변 하나. spa의 `answer`와 같은 형식(`label`, `scope`, `question`, `passage`, `scenes`, `chart`, `lines`, `checkup`, `flow`, `points`).
+- `sentences`: 외울 문장. spa의 `sentences`와 같은 형식(문장·`frame`·응용 예문, 모두 `key`). 문장마다 `swaps` 1개.
+- `answers`: 교재 Make Your Answer 질문마다 모범 답변 하나. 답변마다 `frames`와 `swaps` 2개. spa의 `answer`와 같은 형식(`label`, `scope`, `question`, `passage`, `scenes`, `chart`, `lines`, `checkup`, `flow`, `points`).
+- 앱은 교재 날을 외울 문장 → 외울 답변 → 참고(교재 요점·활용 패턴·단어, 접어 둠) 순서로 보여 준다.
 - 교재 패턴이 모두 이미 다른 날에 있어서 그날 새 패턴이 없으면 `patterns`는 `[]`로 둘 수 있다(`count`는 0).
 - 저장소가 공개이므로 교재의 지문·예문·예시 답변 원문은 옮기지 않는다. 교재의 질문과 패턴 틀만 그대로 쓰고, 예문·답변은 모두 새로 쓴다.

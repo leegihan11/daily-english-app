@@ -1,11 +1,11 @@
 /* 빈칸 퀴즈: 하루 콘텐츠(#/type/date/quiz), 복습 묶음(#/review/<묶음>/quiz), 모은 패턴 전체(#/patterns/quiz)의 문장으로 문제를 낸다.
    틀린 문장은 복습의 '틀린 문장'에 모이고, 어디서든 다시 맞히면 빠진다. */
-import { TYPES } from '../types/index.js';
-import { uniqueQuizLines } from '../content.js';
+import { TYPES, hasSwaps } from '../types/index.js';
+import { uniqueQuizLines, kindName } from '../content.js';
 import * as store from '../store.js';
 import * as speech from '../speech.js';
 import { esc, shuffle, normalize, shortDate } from '../util.js';
-import { app, ICON, seg, studyTabs, lineHtml, moreBox, remember, quizzable, updateBadge } from '../ui.js';
+import { app, ICON, seg, studyTabs, nextStep, lineHtml, moreBox, remember, quizzable, updateBadge } from '../ui.js';
 import { animateIn, moveProgress, fadeIn, pulse, shake, countUp, motionOn } from '../motion.js';
 import { REVIEW_SETS } from './review.js';
 
@@ -15,7 +15,7 @@ let round = null;
 let last = { route: null, content: null };
 
 /* 문제를 낼 문장 묶음. items: [{ line, from }], keys: 오답 선택지로 쓸 표현들.
-   review: 점수를 남기지 않는 복습 묶음. showFrom: 문제마다 어느 날 문장인지 보여 준다. */
+   core: 먼저 낼 문장(외울 문장·답변)의 en. 한 판이 그보다 길 때만 나머지를 섞는다. review: 점수를 남기지 않는 복습 묶음. showFrom: 문제마다 어느 날 문장인지 보여 준다. */
 function sourceFor(route, content) {
   if (route.set) {
     const set = REVIEW_SETS[route.set];
@@ -36,7 +36,7 @@ function sourceFor(route, content) {
   const id = `${route.type}/${route.date}`;
   const lines = uniqueQuizLines(TYPES[route.type].quizLines(content));
   return {
-    id, review: false, showFrom: false, items: lines.map(line => ({ line, from: id })), keys: lines.map(line => line.key),
+    id, review: false, showFrom: false, core: new Set(TYPES[route.type].coreLines?.(content).map(line => line?.en)), items: lines.map(line => ({ line, from: id })), keys: lines.map(line => line.key),
     back: `#/${id}`, backLabel: '읽고 듣기로', perfect: '모두 맞혔어요. 내일 콘텐츠로 이어서 공부해요.',
   };
 }
@@ -49,7 +49,9 @@ function distinctKeys(keys) {
 /** 새 판. retry가 있으면 그 문제들만 다시 낸다(점수는 남기지 않는다). */
 function newRound(source, retry = null) {
   const size = store.setting('quizSize');
-  const picked = retry ? shuffle(retry) : shuffle(source.items).slice(0, size || source.items.length);
+  const isCore = item => source.core?.has(item.line.en) ?? false;
+  const inOrder = shuffle(source.items).sort((a, b) => isCore(b) - isCore(a));
+  const picked = shuffle(retry ?? inOrder.slice(0, size || source.items.length));
   const keys = distinctKeys(source.keys);
   return {
     source, full: !retry, index: 0, answer: null, correct: 0, wrong: [], finished: false,
@@ -66,7 +68,7 @@ const mode = () => (round.canChoose ? store.setting('quizMode') : 'type');
 
 function fromLabel(from) {
   const [type, date] = from.split('/');
-  return TYPES[type] ? `${TYPES[type].name} · ${shortDate(date)}` : '';
+  return TYPES[type] ? `${kindName(type, date)} · ${shortDate(date)}` : '';
 }
 
 function questionHtml() {
@@ -120,12 +122,15 @@ function resultHtml() {
   const wrong = round.wrong.length;
   const { source } = round;
   const more = sourceFor(last.route, last.content).items.length > 0; // 복습 문장을 다 맞히면 낼 문제가 없다
+  const { route, content } = last;
+  const nextUp = route.type ? nextStep(route, 'quiz', hasSwaps(route, content), `btn${wrong ? '' : ' primary'}`) : '';
   return `<section class="result">
     <p class="score"><span class="score-num">${round.correct}</span><span class="score-total"> / ${total}</span></p>
     <p class="score-sub">정답률 ${Math.round((round.correct / total) * 100)}%${round.full ? '' : ' · 틀린 문제 다시 풀기'}</p>
     <div class="result-actions">
       ${wrong ? `<button class="btn primary" type="button" data-action="retry-wrong">틀린 ${wrong}문제 다시</button>` : ''}
-      ${more ? `<button class="btn${wrong ? '' : ' primary'}" type="button" data-action="restart">새 문제로 다시</button>` : ''}
+      ${nextUp}
+      ${more ? `<button class="btn${wrong || nextUp ? '' : ' primary'}" type="button" data-action="restart">새 문제로 다시</button>` : ''}
       <a class="btn" href="${source.back}">${source.backLabel}</a>
     </div>
     ${wrong
@@ -205,7 +210,7 @@ export default {
     if (!round || round.source.id !== source.id || round.finished) round = newRound(source);
     const head = route.set ? `<h1 class="page-title">${REVIEW_SETS[route.set].label} 퀴즈</h1>`
       : route.bank ? '<h1 class="page-title">모은 패턴 전체 퀴즈</h1>'
-        : `<h1 class="sr-only">${TYPES[route.type].title} 빈칸 퀴즈</h1>${studyTabs(route, 'quiz')}`;
+        : `<h1 class="sr-only">${TYPES[route.type].title} 빈칸 퀴즈</h1>${studyTabs(route, 'quiz', hasSwaps(route, content))}`;
     app.innerHTML = `${head}<div id="quiz" class="quiz"></div>`;
     draw('enter');
   },

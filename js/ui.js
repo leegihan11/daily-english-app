@@ -96,6 +96,12 @@ export function block(title, body, { play = false } = {}) {
   </section>`;
 }
 
+/** 접는 묶음. note는 제목 아래 작은 글씨, play면 펼친 안쪽에 '전체 듣기'를 둔다. title·note는 HTML. */
+export const fold = (title, body, { open = false, play = false, note = '' } = {}) => `<details class="fold"${open ? ' open' : ''}>
+    <summary><span class="fold-title">${title}${note ? `<small>${note}</small>` : ''}</span></summary>
+    <div class="fold-body">${play ? `<div class="fold-tools" data-speech>${playButton()}</div>` : ''}${body}</div>
+  </details>`;
+
 export const subBlock = (title, body) => `<div class="sub-block"><h3>${title}</h3>${body}</div>`;
 
 /**
@@ -111,12 +117,22 @@ export function selectSeg(button) {
   button.closest('.seg').querySelectorAll('[role="radio"]').forEach(b => b.setAttribute('aria-checked', String(b === button)));
 }
 
-/** 하루 콘텐츠의 '읽고 듣기 / 빈칸 퀴즈' 전환. */
-export function studyTabs(route, active) {
-  const base = `#/${route.type}/${route.date}`;
-  const current = name => (name === active ? ' aria-current="page"' : '');
-  return `<nav class="tabs" aria-label="학습 방법">
-    <a href="${base}"${current('read')}>읽고 듣기</a><a href="${base}/quiz"${current('quiz')}>빈칸 퀴즈</a></nav>`;
+/* 하루 공부 순서. 어느 종류든 이 순서와 이름을 그대로 쓴다. 바꿔 말하기는 카드가 있는 날만 나온다. */
+const STEPS = [['read', '읽고 듣기', ''], ['quiz', '빈칸 퀴즈', '/quiz'], ['swap', '바꿔 말하기', '/swap']];
+
+/** 그날의 단계 목록: [{ name, label, href }]. hasSwaps: 바꿔 말하기 카드가 있는지. */
+export const studySteps = (route, hasSwaps) => STEPS
+  .filter(([name]) => name !== 'swap' || hasSwaps)
+  .map(([name, text, path], i) => ({ name, label: `${i + 1} ${text}`, href: `#/${route.type}/${route.date}${path}` }));
+
+export const studyTabs = (route, active, hasSwaps) => `<nav class="tabs steps" aria-label="공부 순서">${studySteps(route, hasSwaps).map(step =>
+  `<a href="${step.href}"${step.name === active ? ' aria-current="page"' : ''}>${step.label}</a>`).join('')}</nav>`;
+
+/** 다음 단계로 가는 버튼. 마지막 단계면 빈 문자열. */
+export function nextStep(route, active, hasSwaps, cls = 'btn primary wide') {
+  const steps = studySteps(route, hasSwaps);
+  const next = steps[steps.findIndex(step => step.name === active) + 1];
+  return next ? `<a class="${cls}" href="${next.href}">다음 · ${next.label}</a>` : '';
 }
 
 /* ---------- 알림·전역 상태 ---------- */

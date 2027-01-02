@@ -1,6 +1,6 @@
-/* 홈: 오늘 날짜, 연속 학습, 오늘 콘텐츠 카드(매일 도착하는 종류만), 복습·내 패턴 안내, 지난 학습 목록. */
+/* 홈: 오늘 날짜, 연속 학습, 오늘 콘텐츠 카드(매일 도착하는 종류), 최근 교재 카드, 복습·내 패턴 안내, 지난 학습 목록. */
 import { TYPES, TYPE_IDS, DAILY_IDS } from '../types/index.js';
-import { entries, entry } from '../content.js';
+import { entries, entry, kindName } from '../content.js';
 import * as store from '../store.js';
 import { esc, todayKey, longDate, shortDate, weekday } from '../util.js';
 import { app, ICON, seg, selectSeg } from '../ui.js';
@@ -8,9 +8,15 @@ import { animateIn } from '../motion.js';
 
 const state = { filter: 'all' };
 
+/* 그날 한 것: 퀴즈 점수와 바꿔 말하기(문장·답변을 더한 수). */
 function resultText(id) {
-  const result = store.result(id);
-  return result ? `${ICON.check}<span>퀴즈 ${result.last.correct} / ${result.last.total}</span>` : '';
+  const quiz = store.result(id);
+  const swaps = Object.values(store.swapResult(id) ?? {});
+  const sum = field => swaps.reduce((total, item) => total + item[field], 0);
+  return [
+    quiz ? `퀴즈 ${quiz.last.correct} / ${quiz.last.total}` : '',
+    swaps.length ? `바꿔 말하기 ${sum('said')} / ${sum('total')}` : '',
+  ].filter(Boolean).map(text => `<span class="done">${ICON.check}${text}</span>`).join('');
 }
 
 function streakHtml(today) {
@@ -42,11 +48,27 @@ function todayCard(type, today) {
   return `<article class="today-card" data-type="${type}">
     <h2 class="card-kind">${info.title}</h2>
     <p class="card-title">${esc(item.title)}</p>
-    <p class="card-meta">${resultText(id) || '아직 퀴즈를 풀지 않았어요'}</p>
-    <div class="card-actions">
-      <a class="btn primary" href="#/${id}">읽고 듣기</a>
-      <a class="btn" href="#/${id}/quiz">빈칸 퀴즈</a>
-    </div>
+    ${cardFoot(id)}
+  </article>`;
+}
+
+/* 카드의 버튼은 하나뿐이다. 누르면 1단계(읽고 듣기)부터 번호 순서대로 이어진다. */
+function cardFoot(id) {
+  const done = resultText(id);
+  return `<p class="card-meta">${done || '아직 시작하지 않았어요'}</p>
+    <div class="card-actions"><a class="btn primary" href="#/${id}">${done ? '다시 공부하기' : '공부 시작'}</a></div>`;
+}
+
+const latestBook = () => entries('mine').find(item => item.book);
+
+/* 가장 최근 교재. 새 교재 사진을 보낼 때까지 아침 SPA도 이 교재를 복습하므로 늘 보여 준다. */
+function bookCard() {
+  const item = latestBook();
+  if (!item) return '';
+  return `<article class="today-card" data-type="mine">
+    <h2 class="card-kind">최근 교재 · ${shortDate(item.date)}</h2>
+    <p class="card-title">${esc(item.title)}</p>
+    ${cardFoot(`mine/${item.date}`)}
   </article>`;
 }
 
@@ -67,14 +89,16 @@ function patternsPrompt() {
 }
 
 function archiveRows(today) {
+  const book = latestBook();
+  const onCard = (type, item) => (DAILY_IDS.includes(type) ? item.date === today : item === book); // 위 카드에 이미 있는 것
   const rows = TYPE_IDS
     .filter(type => state.filter === 'all' || state.filter === type)
-    .flatMap(type => entries(type).filter(item => item.date !== today).map(item => ({ type, ...item })))
+    .flatMap(type => entries(type).filter(item => !onCard(type, item)).map(item => ({ type, ...item })))
     .sort((a, b) => b.date.localeCompare(a.date) || TYPE_IDS.indexOf(a.type) - TYPE_IDS.indexOf(b.type));
   if (!rows.length) return '<li class="empty">아직 지난 콘텐츠가 없어요.</li>';
   return rows.map(row => `<li><a class="row" href="#/${row.type}/${row.date}" data-type="${row.type}">
       <span class="row-date">${shortDate(row.date)}</span>
-      <span class="row-kind">${TYPES[row.type].name}</span>
+      <span class="row-kind">${kindName(row.type, row.date)}</span>
       <span class="row-title">${esc(row.title)}</span>
       <span class="row-score">${resultText(`${row.type}/${row.date}`)}</span>
     </a></li>`).join('');
@@ -95,7 +119,7 @@ export default {
         <p class="sub">${message}</p>
         ${streakHtml(today)}
       </section>
-      <div class="today">${DAILY_IDS.map(type => todayCard(type, today)).join('')}</div>
+      <div class="today">${DAILY_IDS.map(type => todayCard(type, today)).join('')}${bookCard()}</div>
       ${reviewPrompt()}
       ${patternsPrompt()}
       <section class="archive" data-anim>

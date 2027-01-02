@@ -30,6 +30,20 @@ export function sentencesHtml(list) {
   return `<ol class="lines numbered">${items}</ol>`;
 }
 
+/**
+ * 바꿔 말하기 카드. 외운 문장·답변(base)에서 무엇을 바꿀지(change) 보고 말한 뒤 모범 답(lines)을 연다.
+ * 답변은 change가 줄마다 하나라서, 줄마다 그대로 쓸 틀(answer.frames)을 붙인다.
+ */
+export function swapSets(sentences = [], answers = []) {
+  return {
+    sentences: sentences.flatMap(s => (s.swaps ?? []).map(swap => ({ ...swap, kind: 'sentences', tag: s.tag, base: [s] }))),
+    answers: answers.flatMap(a => (a.swaps ?? []).map(swap => ({
+      ...swap, kind: 'answers', tag: a.label, base: a.lines,
+      change: swap.change.map((row, i) => ({ ...row, frame: a.frames?.[i] })),
+    }))),
+  };
+}
+
 /** 답변에서 빈칸 퀴즈가 될 문장. */
 export const answerQuizLines = a => [...a.lines, a.checkup?.a];
 
@@ -68,4 +82,6 @@ export default {
   },
 
   quizLines: c => [...c.sentences.flatMap(s => [s, ...s.examples]), ...answerQuizLines(c.answer)],
+  coreLines: c => [...c.sentences, ...answerQuizLines(c.answer)],
+  swaps: c => swapSets(c.sentences, [c.answer]),
 };

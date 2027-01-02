@@ -28,7 +28,7 @@ function isValidSetting(name, value) {
 
 function blank() {
   const settings = Object.fromEntries(Object.entries(SETTINGS).map(([name, spec]) => [name, spec.default]));
-  return { version: VERSION, settings, results: {}, studyDays: [], mistakes: {}, saved: {} };
+  return { version: VERSION, settings, results: {}, swaps: {}, studyDays: [], mistakes: {}, saved: {} };
 }
 
 /* 저장된 값(또는 백업 파일)에서 알아보는 칸만 받아들이고, 나머지는 기본값으로 둔다. */
@@ -40,6 +40,9 @@ function read(raw) {
   }
   for (const [id, result] of Object.entries(isObject(raw.results) ? raw.results : {})) {
     if (isObject(result?.last)) data.results[id] = result;
+  }
+  for (const [id, result] of Object.entries(isObject(raw.swaps) ? raw.swaps : {})) {
+    if (isObject(result?.sentences) || isObject(result?.answers)) data.swaps[id] = result;
   }
   data.studyDays = Array.isArray(raw.studyDays) ? [...new Set(raw.studyDays.filter(isDateKey))] : [];
   for (const field of ['mistakes', 'saved']) {
@@ -95,6 +98,15 @@ export function recordRound(id, correct, total) {
 }
 
 export const result = id => data.results[id] ?? null;
+
+/** 바꿔 말하기 한 묶음(kind: sentences · answers)을 끝까지 했을 때. */
+export function recordSwaps(id, kind, said, total) {
+  data.swaps[id] = { ...data.swaps[id], [kind]: { said, total, at: Date.now() } };
+  persist();
+  markStudied();
+}
+
+export const swapResult = id => data.swaps[id] ?? null;
 
 /** 오늘(또는 어제)까지 이어진 학습일 수. 오늘 아직 안 했어도 어제까지 이어졌으면 끊기지 않는다. */
 export function streak(today = todayKey()) {

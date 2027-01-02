@@ -1,10 +1,10 @@
 /* 읽고 듣기: 하루 콘텐츠 전체. 가리기(누르면 그 줄만 보임), 문장·섹션 듣기, 문장 저장, 앞뒤 날짜 이동. */
-import { TYPES } from '../types/index.js';
-import { neighbors } from '../content.js';
+import { TYPES, hasSwaps } from '../types/index.js';
+import { neighbors, kindName } from '../content.js';
 import * as store from '../store.js';
 import * as speech from '../speech.js';
 import { esc, safeUrl, longDate, shortDate } from '../util.js';
-import { app, seg, studyTabs, speakLines } from '../ui.js';
+import { app, seg, studyTabs, nextStep, speakLines } from '../ui.js';
 import { animateIn, growBars } from '../motion.js';
 
 function docHead(route, content) {
@@ -12,7 +12,7 @@ function docHead(route, content) {
   const source = type.source?.(content);
   return `<header class="doc-head" data-anim>
     <h1>${esc(content.title)}</h1>
-    <p class="doc-meta">${type.title} · ${longDate(route.date)}</p>
+    <p class="doc-meta">${content.book ? kindName(route.type, route.date) : type.title} · ${longDate(route.date)}</p>
     ${source ? `<p class="doc-source">${esc(source.label)} · <a href="${esc(safeUrl(source.url))}" target="_blank" rel="noopener">${esc(source.title)}</a>${source.publisher ? ` · ${esc(source.publisher)}` : ''}</p>` : ''}
   </header>`;
 }
@@ -30,22 +30,23 @@ export default {
   render(route, content) {
     const id = `${route.type}/${route.date}`;
     const hide = store.setting('hide');
+    const swaps = hasSwaps(route, content);
     app.innerHTML = `
       ${docHead(route, content)}
-      ${studyTabs(route, 'read')}
+      ${studyTabs(route, 'read', swaps)}
       <div class="study-bar">${seg({ name: 'hide', options: store.SETTINGS.hide.options, current: hide, label: '가리기' })}</div>
       <div class="reader hide-${hide}" data-from="${id}">${TYPES[route.type].body(content)}</div>
-      <div class="cta"><a class="btn primary wide" href="#/${id}/quiz">빈칸 퀴즈 풀기</a></div>
+      <div class="cta">${nextStep(route, 'read', swaps)}</div>
       ${dayNav(route)}`;
     animateIn(app.querySelectorAll('[data-anim]'));
     growBars(app.querySelectorAll('.bar-fill'));
   },
 
   actions: {
-    /* 섹션 전체 듣기: 응용 예문(.ex)은 접혀 있으니 빼고, 읽는 줄을 따라 화면을 옮긴다. */
+    /* 묶음 전체 듣기: 응용 예문(.ex)은 접혀 있으니 빼고, 읽는 줄을 따라 화면을 옮긴다. */
     play(target) {
       if (target.classList.contains('playing')) { speech.stop(); return; }
-      speakLines([...target.closest('.block').querySelectorAll('.line:not(.ex)')], { button: target, follow: true });
+      speakLines([...target.closest('.fold, .block').querySelectorAll('.line:not(.ex)')], { button: target, follow: true });
     },
   },
 
