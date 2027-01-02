@@ -9,8 +9,8 @@ https://leegihan11.github.io/daily-english-app/
 | 종류 | 폴더 | 만드는 곳 |
 | --- | --- | --- |
 | 상무님 보고 스크립트 | `content/report/` | 클라우드 예약 작업 「아침 상무님 보고 영어 스크립트」 |
-| SPA 매일 패턴 | `content/spa/` | 클라우드 예약 작업 「SPA 매일 패턴 (출퇴근용)」 |
-| 내 패턴 자산 | `content/mine/` | 대화에서 패턴을 물어볼 때마다 Claude가 더함([CLAUDE.md](CLAUDE.md)) |
+| SPA 매일 패턴 | `content/spa/` | 클라우드 예약 작업 「SPA 매일 패턴 (출퇴근용)」. 교재 사진을 한 번이라도 보낸 뒤로는 가장 최근 교재의 복습판(복습 50% + 새 문장 50%) |
+| 내 패턴 자산 | `content/mine/` | 대화에서 패턴을 물어보거나 교재 사진을 보낼 때마다 Claude가 더함([CLAUDE.md](CLAUDE.md)) |
 
 예약 작업이 매일 오전 6시 무렵 그날 콘텐츠를 JSON으로 추가하고 `main`에 푸시하면, Pages가 다시 배포되어 앱에 나타납니다. 형식은 [content/README.md](content/README.md)에 있고, 커밋 전에 `python3 scripts/check_content.py`로 검사합니다.
 

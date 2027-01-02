@@ -490,6 +490,10 @@ mark {
 .scene-text { margin-top: 4px; white-space: pre-line; font-size: 15px; }
 .flow { margin-top: 16px; font-size: 14px; color: var(--muted); }
 .flow b { margin-right: 4px; color: var(--text); }
+.points { margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.6; }
+.sub-block .points { margin-top: 0; }
+.points li + li { margin-top: 4px; }
+.scope.from a { color: inherit; text-underline-offset: 3px; }
 .sources a { font-size: 15px; text-underline-offset: 3px; }
 
 .chart { margin: 0; padding: 16px; border-radius: var(--radius-line); background: var(--surface); }

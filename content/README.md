@@ -1,6 +1,6 @@
 # 콘텐츠 형식
 
-앱(`index.html`)은 이 폴더의 JSON만 읽는다. 클라우드 예약 작업이 매일 아래 형식으로 파일을 추가하고 `main`에 푸시한다. `mine/`은 예약 작업이 아니라, 사용자가 대화에서 패턴을 물어볼 때마다 Claude가 더한다(저장소 맨 위 `CLAUDE.md`).
+앱(`index.html`)은 이 폴더의 JSON만 읽는다. 클라우드 예약 작업이 매일 아래 형식으로 파일을 추가하고 `main`에 푸시한다. `mine/`은 예약 작업이 아니라, 사용자가 대화에서 패턴을 물어보거나 교재 사진을 보낼 때마다 Claude가 더한다(저장소 맨 위 `CLAUDE.md`).
 
 ```
 content/
@@ -99,12 +99,14 @@ content/
 - `sentences`: 오늘 외울 문장. `key`는 굵게·주황 배경으로 칠한 패턴 부분. `examples`는 응용 예문 3개, 각각 `key`(같은 틀 부분).
 - `answer.lines`: 모범 답변(Part 2는 모범 요약)을 문장 단위로 나누고 `ko`를 1:1로 붙인다. 오늘 문장에서 온 패턴이 든 문장에는 그 부분을 `key`로 단다.
 - `passage`·`checkup`은 Part 2 날만, `scenes`는 Part 5 사진 날만, `chart`는 Part 5 그래프 날만 넣고, 그 밖의 날은 키를 빼거나 `null`로 둔다.
+- `answer.points`(선택): 고득점 포인트, 한국어 문자열 배열. 답변 아래 목록으로 보인다.
+- `review`(선택): 교재 복습판일 때, 재료로 쓴 교재 날(`content/mine`에서 `book`이 있는 파일)의 날짜. 앱이 그 교재로 가는 링크를 보여 준다. 복습 문장의 `tag`는 `"복습 · Part 4 · 원격근무"`, 새 문장은 `"새 · Part 1 · 출퇴근"`처럼 앞에 붙인다.
 - `chart.series`는 1~3개, 각 `values`는 `labels`와 개수가 같은 숫자 배열.
 - `sources`: 실제 사실·통계를 쓴 날의 출처. 없으면 `[]`.
 
 ## mine — 내 패턴 자산
 
-사용자가 대화에서 물어본 패턴. 하루에 한 파일이고, 같은 날 또 물어보면 그 파일의 `patterns`에 이어 붙인다. 앱의 '패턴' 탭(`#/patterns`)이 모든 날을 합쳐 한 목록으로 보여 준다.
+사용자가 대화에서 물어본 패턴, 그리고 사용자가 보낸 SPA 교재 사진으로 만든 학습 세트. 하루에 한 파일이고, 같은 날 또 물어보면 그 파일의 `patterns`에 이어 붙인다. 앱의 '패턴' 탭(`#/patterns`)이 모든 날을 합쳐 한 목록으로 보여 준다.
 
 `index.json` 항목에는 그날 패턴 수 `count`가 더 있다: `{ "date": "2026-12-21", "title": "...", "count": 5 }`.
 
@@ -133,3 +135,21 @@ content/
 - `patterns`: `frame`(틀, `___`·`~`로 빈자리), `meaning`(뜻), `use`(선택, 언제 쓰나), `tip`(선택, 고득점 요령), `more`(선택), `examples`(SPA 예문 2~3개 + 회화 1개, 모두 `key`).
 - 같은 패턴은 한 번만 모은다. `frame`이 이미 다른 날에 있으면(대소문자·문장부호 무시) 검사가 실패한다. 새로 만들지 말고 그 패턴의 `examples`나 `more`에 더한다.
 - `words`(선택): 단어·표현 `{en, ko, more?}`. `answer`(선택): 그날 패턴을 엮은 모범 답변. `lines`의 `key`는 선택.
+
+### 교재 날 (book)
+
+사용자가 SPA 교재 사진을 보낸 날은 아래 필드가 더 있다(만드는 법은 `CLAUDE.md`). 다음 날 아침부터 예약 작업 「SPA 매일 패턴」이 `book`이 있는 가장 최근 날을 교재 복습판의 재료로 쓴다.
+
+```json
+{
+  "book": { "unit": "Unit 7 · Part 4 찬반 의견", "pages": "p.88–91", "points": ["첫 문장에 입장을 분명히 말한다.", "..."] },
+  "sentences": [ { "tag": "Part 4 · 원격근무", "en": "...", "ko": "...", "key": "...", "frame": "let + O + 동사원형", "examples": [ { "tag": "...", "en": "...", "ko": "...", "key": "..." } ] } ],
+  "answers": [ { "label": "Part 4 · 찬반", "scope": "...", "question": { "en": "...", "ko": "..." }, "lines": [ { "en": "...", "ko": "...", "key": "..." } ], "flow": "...", "points": ["..."] } ]
+}
+```
+
+- `book`: `unit`(교재 단원·Part·유형), `pages`(선택), `points`(선택, 이 페이지의 요점을 내 말로 쓴 한국어 문자열 배열).
+- `sentences`: 외울 문장. spa의 `sentences`와 같은 형식(문장·`frame`·응용 예문, 모두 `key`).
+- `answers`: 교재 Make Your Answer 질문마다 모범 답변 하나. spa의 `answer`와 같은 형식(`label`, `scope`, `question`, `passage`, `scenes`, `chart`, `lines`, `checkup`, `flow`, `points`).
+- 교재 패턴이 모두 이미 다른 날에 있어서 그날 새 패턴이 없으면 `patterns`는 `[]`로 둘 수 있다(`count`는 0).
+- 저장소가 공개이므로 교재의 지문·예문·예시 답변 원문은 옮기지 않는다. 교재의 질문과 패턴 틀만 그대로 쓰고, 예문·답변은 모두 새로 쓴다.

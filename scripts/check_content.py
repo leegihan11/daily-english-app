@@ -112,33 +112,60 @@ def check_chart(where, chart):
             fail(f"{where} series[{i}]", "'values'는 labels와 개수가 같은 숫자 배열이어야 함")
 
 
-def check_spa(where, doc):
+def check_strings(where, obj, field):
+    """선택 문자열 배열(예: points). 있으면 비어 있지 않은 문자열만."""
+    if not isinstance(obj, dict) or obj.get(field) is None:
+        return
+    value = obj[field]
+    if not isinstance(value, list) or not value or not all(isinstance(x, str) and x.strip() for x in value):
+        fail(where, f"'{field}'는 비어 있지 않은 문자열 배열이어야 함")
+
+
+def check_sentences(where, doc):
+    """외울 문장: 문장 + 틀 + 응용 예문. spa와 mine(교재 날)이 같이 쓴다."""
     for i, sentence in enumerate(check_list(where, doc, "sentences"), 1):
         check_line(f"{where} sentences[{i}]", sentence)
         if isinstance(sentence, dict):
             has_text(f"{where} sentences[{i}]", sentence, "frame")
             for j, example in enumerate(check_list(f"{where} sentences[{i}]", sentence, "examples"), 1):
                 check_line(f"{where} sentences[{i}].examples[{j}]", example)
-    answer = doc.get("answer")
+
+
+def check_answer(where, answer):
+    """답변 하나: spa의 answer, mine의 answers[] 항목."""
     if not isinstance(answer, dict):
-        fail(where, "'answer' 객체 없음")
+        fail(where, "답변이 객체가 아님")
         return
-    has_text(f"{where} answer", answer, "label")
-    check_pair(f"{where} answer.question", answer.get("question"))
-    for i, line in enumerate(check_list(f"{where} answer", answer, "lines"), 1):
-        check_line(f"{where} answer.lines[{i}]", line, key_required=False)
+    has_text(where, answer, "label")
+    check_pair(f"{where}.question", answer.get("question"))
+    for i, line in enumerate(check_list(where, answer, "lines"), 1):
+        check_line(f"{where}.lines[{i}]", line, key_required=False)
+    for field in ("scope", "flow"):
+        if answer.get(field) is not None:
+            has_text(where, answer, field)
+    check_strings(where, answer, "points")
     if answer.get("passage") is not None:
-        check_pair(f"{where} answer.passage", answer["passage"])
+        check_pair(f"{where}.passage", answer["passage"])
     if answer.get("checkup") is not None:
         checkup = answer["checkup"] if isinstance(answer["checkup"], dict) else {}
-        check_pair(f"{where} answer.checkup.q", checkup.get("q"))
-        check_line(f"{where} answer.checkup.a", checkup.get("a"), key_required=False)
+        check_pair(f"{where}.checkup.q", checkup.get("q"))
+        check_line(f"{where}.checkup.a", checkup.get("a"), key_required=False)
     if answer.get("scenes") is not None:
-        for i, scene in enumerate(check_list(f"{where} answer", answer, "scenes"), 1):
-            has_text(f"{where} answer.scenes[{i}]", scene, "label")
-            has_text(f"{where} answer.scenes[{i}]", scene, "text")
+        for i, scene in enumerate(check_list(where, answer, "scenes"), 1):
+            has_text(f"{where}.scenes[{i}]", scene, "label")
+            has_text(f"{where}.scenes[{i}]", scene, "text")
     if answer.get("chart") is not None:
-        check_chart(f"{where} answer.chart", answer["chart"])
+        check_chart(f"{where}.chart", answer["chart"])
+
+
+def check_spa(where, doc):
+    check_sentences(where, doc)
+    if not isinstance(doc.get("answer"), dict):
+        fail(where, "'answer' 객체 없음")
+        return
+    check_answer(f"{where} answer", doc["answer"])
+    if doc.get("review") is not None and not DATE.match(str(doc["review"])):
+        fail(where, "'review'는 복습한 교재 날짜(YYYY-MM-DD)여야 함")
     sources = doc.get("sources", [])
     if not isinstance(sources, list):
         fail(where, "'sources'는 배열이어야 함")
@@ -157,7 +184,20 @@ def frame_key(frame):
 def check_mine(where, doc):
     if "from" in doc and not (isinstance(doc["from"], str) and doc["from"].strip()):
         fail(where, "'from'은 비어 있지 않은 문자열이어야 함")
-    for i, pattern in enumerate(check_list(where, doc, "patterns"), 1):
+    book = doc.get("book")
+    if book is not None:
+        if not isinstance(book, dict):
+            fail(where, "'book'은 객체여야 함")
+        else:
+            has_text(f"{where} book", book, "unit")
+            if book.get("pages") is not None:
+                has_text(f"{where} book", book, "pages")
+            check_strings(f"{where} book", book, "points")
+    if isinstance(book, dict) and doc.get("patterns") == []:
+        patterns = []  # 교재 날: 교재 패턴이 모두 다른 날에 이미 있으면 그날 새 패턴이 없을 수 있다
+    else:
+        patterns = check_list(where, doc, "patterns")
+    for i, pattern in enumerate(patterns, 1):
         at = f"{where} patterns[{i}]"
         if not isinstance(pattern, dict):
             fail(at, "객체가 아님")
@@ -178,15 +218,13 @@ def check_mine(where, doc):
     if doc.get("words") is not None:
         for i, word in enumerate(check_list(where, doc, "words"), 1):
             check_pair(f"{where} words[{i}]", word)
-    answer = doc.get("answer")
-    if answer is not None:
-        if not isinstance(answer, dict):
-            fail(where, "'answer'는 객체여야 함")
-            return
-        has_text(f"{where} answer", answer, "label")
-        check_pair(f"{where} answer.question", answer.get("question"))
-        for i, line in enumerate(check_list(f"{where} answer", answer, "lines"), 1):
-            check_line(f"{where} answer.lines[{i}]", line, key_required=False)
+    if doc.get("sentences") is not None:
+        check_sentences(where, doc)
+    if doc.get("answers") is not None:
+        for i, answer in enumerate(check_list(where, doc, "answers"), 1):
+            check_answer(f"{where} answers[{i}]", answer)
+    if doc.get("answer") is not None:
+        check_answer(f"{where} answer", doc["answer"])
 
 
 CHECKS = {"report": check_report, "spa": check_spa, "mine": check_mine}
